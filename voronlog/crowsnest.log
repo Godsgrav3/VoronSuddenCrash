@@ -1,0 +1,464 @@
+[13/07/26 17:49:19] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 17:49:20] Version: v5.0.5-1-g0d233f0
+[13/07/26 17:49:20] Prepare Startup ...
+[13/07/26 17:49:20] INFO: Host Information:
+[13/07/26 17:49:20]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 17:49:20]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 17:49:20]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 17:49:20]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 17:49:20]       Available CPU Cores: 4
+[13/07/26 17:49:20]       Available Memory: 876612 kB
+[13/07/26 17:49:20]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 17:49:20] INFO: Found Streamer:
+[13/07/26 17:49:20]       ustreamer: /usr/bin/ustreamer
+[13/07/26 17:49:20]       spyglass: /usr/bin/spyglass
+[13/07/26 17:49:20]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 17:49:20] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 17:49:20]       [crowsnest]
+[13/07/26 17:49:20]       log_level: verbose
+[13/07/26 17:49:20]       rollover_on_start: false
+[13/07/26 17:49:20]       no_proxy: false
+[13/07/26 17:49:20]       
+[13/07/26 17:49:20]       [cam 1]
+[13/07/26 17:49:20]       mode: ustreamer
+[13/07/26 17:49:20]       port: 8080
+[13/07/26 17:49:20]       device: /dev/video0
+[13/07/26 17:49:20]       resolution: 640x480
+[13/07/26 17:49:20]       max_fps: 15
+[13/07/26 17:49:20] INFO: Detect available Devices
+[13/07/26 17:49:23] ERROR: No usable Devices Found. Stopping 
+[13/07/26 17:50:00] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 17:50:00] Version: v5.0.5-1-g0d233f0
+[13/07/26 17:50:00] Prepare Startup ...
+[13/07/26 17:50:00] INFO: Host Information:
+[13/07/26 17:50:00]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 17:50:00]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 17:50:00]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 17:50:00]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 17:50:00]       Available CPU Cores: 4
+[13/07/26 17:50:00]       Available Memory: 876612 kB
+[13/07/26 17:50:00]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 17:50:00] INFO: Found Streamer:
+[13/07/26 17:50:00]       ustreamer: /usr/bin/ustreamer
+[13/07/26 17:50:00]       spyglass: /usr/bin/spyglass
+[13/07/26 17:50:00]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 17:50:00] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 17:50:00]       [crowsnest]
+[13/07/26 17:50:00]       log_level: verbose
+[13/07/26 17:50:00]       rollover_on_start: false
+[13/07/26 17:50:00]       no_proxy: false
+[13/07/26 17:50:00]       
+[13/07/26 17:50:00]       [cam 1]
+[13/07/26 17:50:00]       mode: ustreamer
+[13/07/26 17:50:00]       port: 8080
+[13/07/26 17:50:00]       device: /dev/video0
+[13/07/26 17:50:00]       resolution: 640x480
+[13/07/26 17:50:00]       max_fps: 15
+[13/07/26 17:50:00] INFO: Detect available Devices
+[13/07/26 17:50:01] ERROR: No usable Devices Found. Stopping 
+[13/07/26 17:50:49] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 17:50:49] Version: v5.0.5-1-g0d233f0
+[13/07/26 17:50:49] Prepare Startup ...
+[13/07/26 17:50:49] INFO: Host Information:
+[13/07/26 17:50:49]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 17:50:49]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 17:50:49]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 17:50:49]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 17:50:49]       Available CPU Cores: 4
+[13/07/26 17:50:49]       Available Memory: 876612 kB
+[13/07/26 17:50:49]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 17:50:49] INFO: Found Streamer:
+[13/07/26 17:50:49]       ustreamer: /usr/bin/ustreamer
+[13/07/26 17:50:49]       spyglass: /usr/bin/spyglass
+[13/07/26 17:50:49]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 17:50:49] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 17:50:49]       [crowsnest]
+[13/07/26 17:50:49]       log_level: verbose
+[13/07/26 17:50:49]       rollover_on_start: false
+[13/07/26 17:50:49]       no_proxy: false
+[13/07/26 17:50:49]       
+[13/07/26 17:50:49]       [cam 1]
+[13/07/26 17:50:49]       mode: ustreamer
+[13/07/26 17:50:49]       port: 8080
+[13/07/26 17:50:49]       device: /dev/video0
+[13/07/26 17:50:49]       resolution: 640x480
+[13/07/26 17:50:49]       max_fps: 15
+[13/07/26 17:50:49] INFO: Detect available Devices
+[13/07/26 17:50:49] ERROR: No usable Devices Found. Stopping 
+[13/07/26 17:51:25] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 17:51:25] Version: v5.0.5-1-g0d233f0
+[13/07/26 17:51:25] Prepare Startup ...
+[13/07/26 17:51:25] INFO: Host Information:
+[13/07/26 17:51:25]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 17:51:25]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 17:51:25]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 17:51:25]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 17:51:25]       Available CPU Cores: 4
+[13/07/26 17:51:25]       Available Memory: 876612 kB
+[13/07/26 17:51:25]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 17:51:25] INFO: Found Streamer:
+[13/07/26 17:51:25]       ustreamer: /usr/bin/ustreamer
+[13/07/26 17:51:25]       spyglass: /usr/bin/spyglass
+[13/07/26 17:51:25]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 17:51:25] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 17:51:25]       [crowsnest]
+[13/07/26 17:51:25]       log_level: verbose
+[13/07/26 17:51:25]       rollover_on_start: false
+[13/07/26 17:51:25]       no_proxy: false
+[13/07/26 17:51:25]       
+[13/07/26 17:51:25]       [cam 1]
+[13/07/26 17:51:25]       mode: ustreamer
+[13/07/26 17:51:25]       port: 8080
+[13/07/26 17:51:25]       device: /dev/video0
+[13/07/26 17:51:25]       resolution: 640x480
+[13/07/26 17:51:25]       max_fps: 15
+[13/07/26 17:51:25] INFO: Detect available Devices
+[13/07/26 17:51:26] ERROR: No usable Devices Found. Stopping 
+[13/07/26 18:02:22] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 18:02:22] Version: v5.0.5-1-g0d233f0
+[13/07/26 18:02:22] Prepare Startup ...
+[13/07/26 18:02:22] INFO: Host Information:
+[13/07/26 18:02:22]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 18:02:22]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 18:02:22]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 18:02:22]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 18:02:22]       Available CPU Cores: 4
+[13/07/26 18:02:22]       Available Memory: 876612 kB
+[13/07/26 18:02:22]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 18:02:22] INFO: Found Streamer:
+[13/07/26 18:02:22]       ustreamer: /usr/bin/ustreamer
+[13/07/26 18:02:22]       spyglass: /usr/bin/spyglass
+[13/07/26 18:02:22]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 18:02:22] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 18:02:22]       [crowsnest]
+[13/07/26 18:02:22]       log_level: verbose
+[13/07/26 18:02:22]       rollover_on_start: false
+[13/07/26 18:02:22]       no_proxy: false
+[13/07/26 18:02:22]       
+[13/07/26 18:02:22]       [cam 1]
+[13/07/26 18:02:22]       mode: ustreamer
+[13/07/26 18:02:22]       port: 8080
+[13/07/26 18:02:22]       device: /dev/video0
+[13/07/26 18:02:22]       resolution: 640x480
+[13/07/26 18:02:22]       max_fps: 15
+[13/07/26 18:02:22] INFO: Detect available Devices
+[13/07/26 18:02:24] ERROR: No usable Devices Found. Stopping 
+[13/07/26 18:03:13] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 18:03:13] Version: v5.0.5-1-g0d233f0
+[13/07/26 18:03:13] Prepare Startup ...
+[13/07/26 18:03:13] INFO: Host Information:
+[13/07/26 18:03:13]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 18:03:13]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 18:03:13]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 18:03:13]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 18:03:13]       Available CPU Cores: 4
+[13/07/26 18:03:13]       Available Memory: 876612 kB
+[13/07/26 18:03:13]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 18:03:13] INFO: Found Streamer:
+[13/07/26 18:03:13]       ustreamer: /usr/bin/ustreamer
+[13/07/26 18:03:13]       spyglass: /usr/bin/spyglass
+[13/07/26 18:03:13]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 18:03:13] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 18:03:13]       [crowsnest]
+[13/07/26 18:03:13]       log_level: verbose
+[13/07/26 18:03:13]       rollover_on_start: false
+[13/07/26 18:03:13]       no_proxy: false
+[13/07/26 18:03:13]       
+[13/07/26 18:03:13]       [cam 1]
+[13/07/26 18:03:13]       mode: ustreamer
+[13/07/26 18:03:13]       port: 8080
+[13/07/26 18:03:13]       device: /dev/video0
+[13/07/26 18:03:13]       resolution: 640x480
+[13/07/26 18:03:13]       max_fps: 15
+[13/07/26 18:03:13] INFO: Detect available Devices
+[13/07/26 18:03:13] ERROR: No usable Devices Found. Stopping 
+[13/07/26 18:03:49] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 18:03:49] Version: v5.0.5-1-g0d233f0
+[13/07/26 18:03:49] Prepare Startup ...
+[13/07/26 18:03:49] INFO: Host Information:
+[13/07/26 18:03:49]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 18:03:49]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 18:03:49]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 18:03:49]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 18:03:49]       Available CPU Cores: 4
+[13/07/26 18:03:49]       Available Memory: 876612 kB
+[13/07/26 18:03:49]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 18:03:49] INFO: Found Streamer:
+[13/07/26 18:03:49]       ustreamer: /usr/bin/ustreamer
+[13/07/26 18:03:49]       spyglass: /usr/bin/spyglass
+[13/07/26 18:03:49]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 18:03:49] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 18:03:49]       [crowsnest]
+[13/07/26 18:03:49]       log_level: verbose
+[13/07/26 18:03:49]       rollover_on_start: false
+[13/07/26 18:03:49]       no_proxy: false
+[13/07/26 18:03:49]       
+[13/07/26 18:03:49]       [cam 1]
+[13/07/26 18:03:49]       mode: ustreamer
+[13/07/26 18:03:49]       port: 8080
+[13/07/26 18:03:49]       device: /dev/video0
+[13/07/26 18:03:49]       resolution: 640x480
+[13/07/26 18:03:49]       max_fps: 15
+[13/07/26 18:03:49] INFO: Detect available Devices
+[13/07/26 18:03:49] ERROR: No usable Devices Found. Stopping 
+[13/07/26 19:22:50] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 19:22:50] Version: v5.0.5-1-g0d233f0
+[13/07/26 19:22:50] Prepare Startup ...
+[13/07/26 19:22:50] INFO: Host Information:
+[13/07/26 19:22:50]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 19:22:50]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 19:22:50]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 19:22:50]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 19:22:50]       Available CPU Cores: 4
+[13/07/26 19:22:50]       Available Memory: 876612 kB
+[13/07/26 19:22:50]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 19:22:50] INFO: Found Streamer:
+[13/07/26 19:22:50]       ustreamer: /usr/bin/ustreamer
+[13/07/26 19:22:50]       spyglass: /usr/bin/spyglass
+[13/07/26 19:22:50]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 19:22:50] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 19:22:50]       [crowsnest]
+[13/07/26 19:22:50]       log_level: verbose
+[13/07/26 19:22:50]       rollover_on_start: false
+[13/07/26 19:22:50]       no_proxy: false
+[13/07/26 19:22:50]       
+[13/07/26 19:22:50]       [cam 1]
+[13/07/26 19:22:50]       mode: ustreamer
+[13/07/26 19:22:50]       port: 8080
+[13/07/26 19:22:50]       device: /dev/video0
+[13/07/26 19:22:50]       resolution: 640x480
+[13/07/26 19:22:50]       max_fps: 15
+[13/07/26 19:22:50] INFO: Detect available Devices
+[13/07/26 19:22:52] ERROR: No usable Devices Found. Stopping 
+[13/07/26 19:26:34] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 19:26:34] Version: v5.0.5-1-g0d233f0
+[13/07/26 19:26:34] Prepare Startup ...
+[13/07/26 19:26:34] INFO: Host Information:
+[13/07/26 19:26:34]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 19:26:34]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 19:26:34]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 19:26:34]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 19:26:34]       Available CPU Cores: 4
+[13/07/26 19:26:34]       Available Memory: 876612 kB
+[13/07/26 19:26:34]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 19:26:34] INFO: Found Streamer:
+[13/07/26 19:26:34]       ustreamer: /usr/bin/ustreamer
+[13/07/26 19:26:34]       spyglass: /usr/bin/spyglass
+[13/07/26 19:26:34]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 19:26:34] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 19:26:34]       [crowsnest]
+[13/07/26 19:26:34]       log_level: verbose
+[13/07/26 19:26:34]       rollover_on_start: false
+[13/07/26 19:26:34]       no_proxy: false
+[13/07/26 19:26:34]       
+[13/07/26 19:26:34]       [cam 1]
+[13/07/26 19:26:34]       mode: ustreamer
+[13/07/26 19:26:34]       port: 8080
+[13/07/26 19:26:34]       device: /dev/video0
+[13/07/26 19:26:34]       resolution: 640x480
+[13/07/26 19:26:34]       max_fps: 15
+[13/07/26 19:26:34] INFO: Detect available Devices
+[13/07/26 19:26:34] ERROR: No usable Devices Found. Stopping 
+[13/07/26 19:27:10] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 19:27:10] Version: v5.0.5-1-g0d233f0
+[13/07/26 19:27:10] Prepare Startup ...
+[13/07/26 19:27:10] INFO: Host Information:
+[13/07/26 19:27:10]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 19:27:10]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 19:27:10]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 19:27:10]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 19:27:10]       Available CPU Cores: 4
+[13/07/26 19:27:10]       Available Memory: 876612 kB
+[13/07/26 19:27:10]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 19:27:10] INFO: Found Streamer:
+[13/07/26 19:27:10]       ustreamer: /usr/bin/ustreamer
+[13/07/26 19:27:10]       spyglass: /usr/bin/spyglass
+[13/07/26 19:27:10]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 19:27:10] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 19:27:10]       [crowsnest]
+[13/07/26 19:27:10]       log_level: verbose
+[13/07/26 19:27:10]       rollover_on_start: false
+[13/07/26 19:27:10]       no_proxy: false
+[13/07/26 19:27:10]       
+[13/07/26 19:27:10]       [cam 1]
+[13/07/26 19:27:10]       mode: ustreamer
+[13/07/26 19:27:10]       port: 8080
+[13/07/26 19:27:10]       device: /dev/video0
+[13/07/26 19:27:10]       resolution: 640x480
+[13/07/26 19:27:10]       max_fps: 15
+[13/07/26 19:27:10] INFO: Detect available Devices
+[13/07/26 19:27:10] ERROR: No usable Devices Found. Stopping 
+[13/07/26 19:27:26] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 19:27:26] Version: v5.0.5-1-g0d233f0
+[13/07/26 19:27:26] Prepare Startup ...
+[13/07/26 19:27:26] INFO: Host Information:
+[13/07/26 19:27:26]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 19:27:26]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 19:27:26]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 19:27:26]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 19:27:26]       Available CPU Cores: 4
+[13/07/26 19:27:26]       Available Memory: 876612 kB
+[13/07/26 19:27:26]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 19:27:26] INFO: Found Streamer:
+[13/07/26 19:27:26]       ustreamer: /usr/bin/ustreamer
+[13/07/26 19:27:26]       spyglass: /usr/bin/spyglass
+[13/07/26 19:27:26]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 19:27:26] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 19:27:26]       [crowsnest]
+[13/07/26 19:27:26]       log_level: verbose
+[13/07/26 19:27:26]       rollover_on_start: false
+[13/07/26 19:27:26]       no_proxy: false
+[13/07/26 19:27:26]       
+[13/07/26 19:27:26]       [cam 1]
+[13/07/26 19:27:26]       mode: ustreamer
+[13/07/26 19:27:26]       port: 8080
+[13/07/26 19:27:26]       device: /dev/video0
+[13/07/26 19:27:26]       resolution: 640x480
+[13/07/26 19:27:26]       max_fps: 15
+[13/07/26 19:27:26] INFO: Detect available Devices
+[13/07/26 19:27:28] ERROR: No usable Devices Found. Stopping 
+[13/07/26 19:37:16] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 19:37:16] Version: v5.0.5-1-g0d233f0
+[13/07/26 19:37:16] Prepare Startup ...
+[13/07/26 19:37:16] INFO: Host Information:
+[13/07/26 19:37:16]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 19:37:16]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 19:37:16]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 19:37:16]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 19:37:16]       Available CPU Cores: 4
+[13/07/26 19:37:16]       Available Memory: 876612 kB
+[13/07/26 19:37:16]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 19:37:16] INFO: Found Streamer:
+[13/07/26 19:37:16]       ustreamer: /usr/bin/ustreamer
+[13/07/26 19:37:16]       spyglass: /usr/bin/spyglass
+[13/07/26 19:37:16]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 19:37:16] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 19:37:16]       [crowsnest]
+[13/07/26 19:37:16]       log_level: verbose
+[13/07/26 19:37:16]       rollover_on_start: false
+[13/07/26 19:37:16]       no_proxy: false
+[13/07/26 19:37:16]       
+[13/07/26 19:37:16]       [cam 1]
+[13/07/26 19:37:16]       mode: ustreamer
+[13/07/26 19:37:16]       port: 8080
+[13/07/26 19:37:16]       device: /dev/video0
+[13/07/26 19:37:16]       resolution: 640x480
+[13/07/26 19:37:16]       max_fps: 15
+[13/07/26 19:37:16] INFO: Detect available Devices
+[13/07/26 19:37:16] ERROR: No usable Devices Found. Stopping 
+[13/07/26 19:37:52] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 19:37:52] Version: v5.0.5-1-g0d233f0
+[13/07/26 19:37:52] Prepare Startup ...
+[13/07/26 19:37:52] INFO: Host Information:
+[13/07/26 19:37:52]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 19:37:52]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 19:37:52]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 19:37:52]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 19:37:52]       Available CPU Cores: 4
+[13/07/26 19:37:52]       Available Memory: 876612 kB
+[13/07/26 19:37:52]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 19:37:52] INFO: Found Streamer:
+[13/07/26 19:37:52]       ustreamer: /usr/bin/ustreamer
+[13/07/26 19:37:52]       spyglass: /usr/bin/spyglass
+[13/07/26 19:37:52]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 19:37:52] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 19:37:52]       [crowsnest]
+[13/07/26 19:37:52]       log_level: verbose
+[13/07/26 19:37:52]       rollover_on_start: false
+[13/07/26 19:37:52]       no_proxy: false
+[13/07/26 19:37:52]       
+[13/07/26 19:37:52]       [cam 1]
+[13/07/26 19:37:52]       mode: ustreamer
+[13/07/26 19:37:52]       port: 8080
+[13/07/26 19:37:52]       device: /dev/video0
+[13/07/26 19:37:52]       resolution: 640x480
+[13/07/26 19:37:52]       max_fps: 15
+[13/07/26 19:37:52] INFO: Detect available Devices
+[13/07/26 19:37:52] ERROR: No usable Devices Found. Stopping 
+[13/07/26 21:16:18] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 21:16:18] Version: v5.0.5-1-g0d233f0
+[13/07/26 21:16:18] Prepare Startup ...
+[13/07/26 21:16:18] INFO: Host Information:
+[13/07/26 21:16:18]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 21:16:18]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 21:16:18]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 21:16:18]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 21:16:18]       Available CPU Cores: 4
+[13/07/26 21:16:18]       Available Memory: 876612 kB
+[13/07/26 21:16:18]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 21:16:18] INFO: Found Streamer:
+[13/07/26 21:16:18]       ustreamer: /usr/bin/ustreamer
+[13/07/26 21:16:18]       spyglass: /usr/bin/spyglass
+[13/07/26 21:16:18]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 21:16:18] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 21:16:18]       [crowsnest]
+[13/07/26 21:16:18]       log_level: verbose
+[13/07/26 21:16:18]       rollover_on_start: false
+[13/07/26 21:16:18]       no_proxy: false
+[13/07/26 21:16:18]       
+[13/07/26 21:16:18]       [cam 1]
+[13/07/26 21:16:18]       mode: ustreamer
+[13/07/26 21:16:18]       port: 8080
+[13/07/26 21:16:18]       device: /dev/video0
+[13/07/26 21:16:18]       resolution: 640x480
+[13/07/26 21:16:18]       max_fps: 15
+[13/07/26 21:16:18] INFO: Detect available Devices
+[13/07/26 21:16:20] ERROR: No usable Devices Found. Stopping 
+[13/07/26 21:17:35] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 21:17:35] Version: v5.0.5-1-g0d233f0
+[13/07/26 21:17:35] Prepare Startup ...
+[13/07/26 21:17:35] INFO: Host Information:
+[13/07/26 21:17:35]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 21:17:35]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 21:17:35]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 21:17:35]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 21:17:35]       Available CPU Cores: 4
+[13/07/26 21:17:35]       Available Memory: 876612 kB
+[13/07/26 21:17:35]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 21:17:35] INFO: Found Streamer:
+[13/07/26 21:17:35]       ustreamer: /usr/bin/ustreamer
+[13/07/26 21:17:35]       spyglass: /usr/bin/spyglass
+[13/07/26 21:17:35]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 21:17:35] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 21:17:35]       [crowsnest]
+[13/07/26 21:17:35]       log_level: verbose
+[13/07/26 21:17:35]       rollover_on_start: false
+[13/07/26 21:17:35]       no_proxy: false
+[13/07/26 21:17:35]       
+[13/07/26 21:17:35]       [cam 1]
+[13/07/26 21:17:35]       mode: ustreamer
+[13/07/26 21:17:35]       port: 8080
+[13/07/26 21:17:35]       device: /dev/video0
+[13/07/26 21:17:35]       resolution: 640x480
+[13/07/26 21:17:35]       max_fps: 15
+[13/07/26 21:17:35] INFO: Detect available Devices
+[13/07/26 21:17:35] ERROR: No usable Devices Found. Stopping 
+[13/07/26 21:18:11] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[13/07/26 21:18:11] Version: v5.0.5-1-g0d233f0
+[13/07/26 21:18:11] Prepare Startup ...
+[13/07/26 21:18:11] INFO: Host Information:
+[13/07/26 21:18:11]       Distribution: Debian GNU/Linux 13 (trixie)
+[13/07/26 21:18:11]       Release: MainsailOS release 3.0.0 (trixie)
+[13/07/26 21:18:11]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+[13/07/26 21:18:11]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[13/07/26 21:18:11]       Available CPU Cores: 4
+[13/07/26 21:18:11]       Available Memory: 876612 kB
+[13/07/26 21:18:11]       Diskspace (avail. / total): 104G / 117G
+[13/07/26 21:18:11] INFO: Found Streamer:
+[13/07/26 21:18:11]       ustreamer: /usr/bin/ustreamer
+[13/07/26 21:18:11]       spyglass: /usr/bin/spyglass
+[13/07/26 21:18:11]       camera-streamer: /usr/bin/camera-streamer
+[13/07/26 21:18:11] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+[13/07/26 21:18:11]       [crowsnest]
+[13/07/26 21:18:11]       log_level: verbose
+[13/07/26 21:18:11]       rollover_on_start: false
+[13/07/26 21:18:11]       no_proxy: false
+[13/07/26 21:18:11]       
+[13/07/26 21:18:11]       [cam 1]
+[13/07/26 21:18:11]       mode: ustreamer
+[13/07/26 21:18:11]       port: 8080
+[13/07/26 21:18:11]       device: /dev/video0
+[13/07/26 21:18:11]       resolution: 640x480
+[13/07/26 21:18:11]       max_fps: 15
+[13/07/26 21:18:11] INFO: Detect available Devices
+[13/07/26 21:18:11] ERROR: No usable Devices Found. Stopping 

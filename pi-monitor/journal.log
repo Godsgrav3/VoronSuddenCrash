@@ -1,0 +1,1204 @@
+2026-07-13T20:26:43+02:00 VoronBlue systemd[1]: Reloading finished in 1883 ms.
+2026-07-13T20:26:43+02:00 VoronBlue systemd[1]: pi-monitor.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T20:26:43+02:00 VoronBlue systemd[1]: pi-monitor.service: Failed with result 'exit-code'.
+2026-07-13T20:26:43+02:00 VoronBlue sudo[11575]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:26:43+02:00 VoronBlue sudo[11668]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl start journal-logger
+2026-07-13T20:26:43+02:00 VoronBlue sudo[11668]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:26:43+02:00 VoronBlue systemd[1]: pi-monitor.service: Scheduled restart job, restart counter is at 1.
+2026-07-13T20:26:43+02:00 VoronBlue systemd[1]: Started journal-logger.service - Journal Logger.
+2026-07-13T20:26:43+02:00 VoronBlue systemd[1]: Started pi-monitor.service - Pi System Monitor.
+2026-07-13T20:26:43+02:00 VoronBlue sudo[11668]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:26:44+02:00 VoronBlue sudo[11678]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl enable dmesg-logger
+2026-07-13T20:26:44+02:00 VoronBlue sudo[11678]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:26:44+02:00 VoronBlue systemd[1]: Reload requested from client PID 11681 ('systemctl') (unit session-2.scope)...
+2026-07-13T20:26:44+02:00 VoronBlue systemd[1]: Reloading...
+2026-07-13T20:26:44+02:00 VoronBlue python3[11675]: Traceback (most recent call last):
+2026-07-13T20:26:44+02:00 VoronBlue python3[11675]:   File "/opt/pi-monitor/monitor.py", line 7, in <module>
+2026-07-13T20:26:44+02:00 VoronBlue python3[11675]:     import psutil
+2026-07-13T20:26:44+02:00 VoronBlue python3[11675]: ModuleNotFoundError: No module named 'psutil'
+2026-07-13T20:26:45+02:00 VoronBlue systemd[1]: Reloading finished in 1869 ms.
+2026-07-13T20:26:45+02:00 VoronBlue systemd[1]: pi-monitor.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T20:26:45+02:00 VoronBlue sudo[11678]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:26:45+02:00 VoronBlue systemd[1]: pi-monitor.service: Failed with result 'exit-code'.
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: Starting man-db.service - Daily man-db regeneration...
+2026-07-13T20:26:46+02:00 VoronBlue sudo[11774]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl start dmesg-logger
+2026-07-13T20:26:46+02:00 VoronBlue sudo[11774]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: pi-monitor.service: Scheduled restart job, restart counter is at 2.
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: Started pi-monitor.service - Pi System Monitor.
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: Started dmesg-logger.service - Dmesg Logger.
+2026-07-13T20:26:46+02:00 VoronBlue sudo[11774]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:26:46+02:00 VoronBlue python3[11781]: Traceback (most recent call last):
+2026-07-13T20:26:46+02:00 VoronBlue python3[11781]:   File "/opt/pi-monitor/monitor.py", line 7, in <module>
+2026-07-13T20:26:46+02:00 VoronBlue python3[11781]:     import psutil
+2026-07-13T20:26:46+02:00 VoronBlue python3[11781]: ModuleNotFoundError: No module named 'psutil'
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: pi-monitor.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: pi-monitor.service: Failed with result 'exit-code'.
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: pi-monitor.service: Scheduled restart job, restart counter is at 3.
+2026-07-13T20:26:46+02:00 VoronBlue systemd[1]: Started pi-monitor.service - Pi System Monitor.
+2026-07-13T20:26:47+02:00 VoronBlue python3[11793]: Traceback (most recent call last):
+2026-07-13T20:26:47+02:00 VoronBlue python3[11793]:   File "/opt/pi-monitor/monitor.py", line 7, in <module>
+2026-07-13T20:26:47+02:00 VoronBlue python3[11793]:     import psutil
+2026-07-13T20:26:47+02:00 VoronBlue python3[11793]: ModuleNotFoundError: No module named 'psutil'
+2026-07-13T20:26:47+02:00 VoronBlue systemd[1]: pi-monitor.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T20:26:47+02:00 VoronBlue systemd[1]: pi-monitor.service: Failed with result 'exit-code'.
+2026-07-13T20:26:47+02:00 VoronBlue systemd[1]: pi-monitor.service: Scheduled restart job, restart counter is at 4.
+2026-07-13T20:26:47+02:00 VoronBlue systemd[1]: Started pi-monitor.service - Pi System Monitor.
+2026-07-13T20:26:47+02:00 VoronBlue python3[11795]: Traceback (most recent call last):
+2026-07-13T20:26:47+02:00 VoronBlue python3[11795]:   File "/opt/pi-monitor/monitor.py", line 7, in <module>
+2026-07-13T20:26:47+02:00 VoronBlue python3[11795]:     import psutil
+2026-07-13T20:26:47+02:00 VoronBlue python3[11795]: ModuleNotFoundError: No module named 'psutil'
+2026-07-13T20:26:47+02:00 VoronBlue systemd[1]: pi-monitor.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T20:26:47+02:00 VoronBlue systemd[1]: pi-monitor.service: Failed with result 'exit-code'.
+2026-07-13T20:26:48+02:00 VoronBlue systemd[1]: pi-monitor.service: Scheduled restart job, restart counter is at 5.
+2026-07-13T20:26:48+02:00 VoronBlue systemd[1]: pi-monitor.service: Start request repeated too quickly.
+2026-07-13T20:26:48+02:00 VoronBlue systemd[1]: pi-monitor.service: Failed with result 'exit-code'.
+2026-07-13T20:26:48+02:00 VoronBlue systemd[1]: Failed to start pi-monitor.service - Pi System Monitor.
+2026-07-13T20:26:48+02:00 VoronBlue systemd[1]: man-db.service: Deactivated successfully.
+2026-07-13T20:26:48+02:00 VoronBlue systemd[1]: Finished man-db.service - Daily man-db regeneration.
+2026-07-13T20:26:48+02:00 VoronBlue systemd[1]: man-db.service: Consumed 1.511s CPU time.
+2026-07-13T20:29:18+02:00 VoronBlue sudo[12512]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl status pi-monitor
+2026-07-13T20:29:18+02:00 VoronBlue sudo[12512]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:29:18+02:00 VoronBlue sudo[12512]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:30:11+02:00 VoronBlue sudo[12763]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/apt install psutil
+2026-07-13T20:30:11+02:00 VoronBlue sudo[12763]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:30:13+02:00 VoronBlue sudo[12763]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:31:26+02:00 VoronBlue sudo[13103]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/apt install python3-psutil
+2026-07-13T20:31:26+02:00 VoronBlue sudo[13103]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:31:41+02:00 VoronBlue python[1012]: [authorization.py:_prune_conn_handler()] - Trusted Connection Expired, IP: 127.0.0.1
+2026-07-13T20:31:41+02:00 VoronBlue dbus-daemon[626]: [system] Activating via systemd: service name='org.freedesktop.PackageKit' unit='packagekit.service' requested by ':1.29' (uid=0 pid=13225 comm="/usr/bin/gdbus call --system --dest org.freedeskto")
+2026-07-13T20:31:41+02:00 VoronBlue systemd[1]: Starting packagekit.service - PackageKit Daemon...
+2026-07-13T20:31:41+02:00 VoronBlue PackageKit[13229]: daemon start
+2026-07-13T20:31:42+02:00 VoronBlue dbus-daemon[626]: [system] Successfully activated service 'org.freedesktop.PackageKit'
+2026-07-13T20:31:42+02:00 VoronBlue systemd[1]: Started packagekit.service - PackageKit Daemon.
+2026-07-13T20:31:42+02:00 VoronBlue sudo[13103]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:32:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:33:58+02:00 VoronBlue sudo[13852]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/vi dmesg_logger.sh
+2026-07-13T20:33:58+02:00 VoronBlue sudo[13852]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:34:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:34:14+02:00 VoronBlue sudo[13852]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:34:15+02:00 VoronBlue sudo[13936]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/vi dmesg_logger.sh
+2026-07-13T20:34:15+02:00 VoronBlue sudo[13936]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:34:33+02:00 VoronBlue sudo[13936]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:34:35+02:00 VoronBlue sudo[14024]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/vi dmesg_logger.sh
+2026-07-13T20:34:35+02:00 VoronBlue sudo[14024]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:35:08+02:00 VoronBlue sudo[14024]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:35:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:35:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:35:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:35:39+02:00 VoronBlue sudo[14321]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/python3 monitor.py
+2026-07-13T20:35:39+02:00 VoronBlue sudo[14321]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:35:41+02:00 VoronBlue sudo[14321]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:01+02:00 VoronBlue sudo[14421]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl enable pi-monitor
+2026-07-13T20:36:01+02:00 VoronBlue sudo[14421]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:01+02:00 VoronBlue systemd[1]: Reload requested from client PID 14424 ('systemctl') (unit session-2.scope)...
+2026-07-13T20:36:01+02:00 VoronBlue systemd[1]: Reloading...
+2026-07-13T20:36:03+02:00 VoronBlue systemd[1]: Reloading finished in 2139 ms.
+2026-07-13T20:36:03+02:00 VoronBlue sudo[14421]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:07+02:00 VoronBlue sudo[14537]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl start pi-monitor
+2026-07-13T20:36:07+02:00 VoronBlue sudo[14537]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:07+02:00 VoronBlue systemd[1]: Started pi-monitor.service - Pi System Monitor.
+2026-07-13T20:36:07+02:00 VoronBlue sudo[14537]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:11+02:00 VoronBlue sudo[14562]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl status pi-monitor
+2026-07-13T20:36:11+02:00 VoronBlue sudo[14562]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:11+02:00 VoronBlue sudo[14562]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:36:24+02:00 VoronBlue sudo[14630]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl status dmesg-logger
+2026-07-13T20:36:24+02:00 VoronBlue sudo[14630]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:24+02:00 VoronBlue sudo[14630]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:28+02:00 VoronBlue sudo[14657]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl stop dmesg-logger
+2026-07-13T20:36:28+02:00 VoronBlue sudo[14657]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:28+02:00 VoronBlue systemd[1]: Stopping dmesg-logger.service - Dmesg Logger...
+2026-07-13T20:36:28+02:00 VoronBlue systemd[1]: dmesg-logger.service: Deactivated successfully.
+2026-07-13T20:36:28+02:00 VoronBlue systemd[1]: Stopped dmesg-logger.service - Dmesg Logger.
+2026-07-13T20:36:28+02:00 VoronBlue sudo[14657]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:33+02:00 VoronBlue sudo[14685]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/systemctl start dmesg-logger
+2026-07-13T20:36:33+02:00 VoronBlue sudo[14685]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:33+02:00 VoronBlue systemd[1]: Started dmesg-logger.service - Dmesg Logger.
+2026-07-13T20:36:33+02:00 VoronBlue sudo[14685]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:36:42+02:00 VoronBlue sudo[14732]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/cat /var/log/pi-monitor/dmesg.log
+2026-07-13T20:36:42+02:00 VoronBlue sudo[14732]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:42+02:00 VoronBlue sudo[14732]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:36:47+02:00 VoronBlue PackageKit[13229]: daemon quit
+2026-07-13T20:36:47+02:00 VoronBlue systemd[1]: packagekit.service: Deactivated successfully.
+2026-07-13T20:36:47+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:36:47,358 [screensaver.py:show] - Showing Screensaver
+2026-07-13T20:36:47+02:00 VoronBlue python[1012]: [common.py:build_error()] - JSON-RPC Request Error - Requested Method: machine.device_power.off, Code: -32601, Message: Method not found
+2026-07-13T20:36:47+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:36:47,486 [MoonrakerApi.py:power_device_off] - Sending machine.device_power.off: {}
+2026-07-13T20:36:56+02:00 VoronBlue sudo[14819]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/cat /var/log/pi-monitor/journal.log
+2026-07-13T20:36:56+02:00 VoronBlue sudo[14819]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:36:56+02:00 VoronBlue sudo[14819]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:37:11+02:00 VoronBlue sudo[14905]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/cat /var/log/pi-monitor/system.csv
+2026-07-13T20:37:11+02:00 VoronBlue sudo[14905]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:37:11+02:00 VoronBlue sudo[14905]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:37:18+02:00 VoronBlue sudo[14945]:    voron : TTY=pts/1 ; PWD=/opt/pi-monitor ; USER=root ; COMMAND=/usr/bin/cat /var/log/pi-monitor/system.csv
+2026-07-13T20:37:18+02:00 VoronBlue sudo[14945]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T20:37:18+02:00 VoronBlue sudo[14945]: pam_unix(sudo:session): session closed for user root
+2026-07-13T20:38:36+02:00 VoronBlue python[1012]: [websockets.py:on_close()] - Websocket Closed: ID: 547733673040 Close Code: 1001, Close Reason: None, Pong Time Elapsed: 8.48
+2026-07-13T20:38:37+02:00 VoronBlue python[1012]: [application.py:log_request()] - 101 GET /websocket (10.1.1.217) [_TRUSTED_USER_] 2.98ms
+2026-07-13T20:38:37+02:00 VoronBlue python[1012]: [websockets.py:open()] - Websocket Opened: ID: 547812540112, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0, Host Name: 10.1.0.137
+2026-07-13T20:38:37+02:00 VoronBlue python[1012]: [websockets.py:_handle_identify()] - Websocket 547812540112 Client Identified - Name: mainsail, Version: 2.17.0, Type: web
+2026-07-13T20:38:52+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:52,424 [screensaver.py:close] - Closing Screensaver
+2026-07-13T20:38:52+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:52,425 [screen.py:wake_screen] - Screen wake up
+2026-07-13T20:38:52+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:52,450 [MoonrakerApi.py:power_device_on] - Sending machine.device_power.on: {}
+2026-07-13T20:38:52+02:00 VoronBlue python[1012]: [common.py:build_error()] - JSON-RPC Request Error - Requested Method: machine.device_power.on, Code: -32601, Message: Method not found
+2026-07-13T20:38:52+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:52,987 [screensaver.py:close] - Closing Screensaver
+2026-07-13T20:38:52+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:52,988 [screen.py:wake_screen] - Screen wake up
+2026-07-13T20:38:53+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:53,006 [MoonrakerApi.py:power_device_on] - Sending machine.device_power.on: {}
+2026-07-13T20:38:53+02:00 VoronBlue python[1012]: [common.py:build_error()] - JSON-RPC Request Error - Requested Method: machine.device_power.on, Code: -32601, Message: Method not found
+2026-07-13T20:38:53+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:53,198 [screen.py:inhibit_idle] - Idle inhibit acquired: 0
+2026-07-13T20:38:53+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:38:53,200 [screensaver.py:delayed_wake] - Closed Screensaver
+2026-07-13T20:38:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:39:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:39:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:44:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:44:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:44:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:44:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:45:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:45:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:45:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:45:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:45:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:45:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:46:56+02:00 VoronBlue python[1012]: [klippy_apis.py:start_print()] - Requesting Job Start, filename = Voron-Dual.gcode
+2026-07-13T20:46:56+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:56,742 [screen.py:show_popup_message] - error: // Unknown command:"RUN_SHELL_COMMAND"
+2026-07-13T20:46:56+02:00 VoronBlue python[1012]: [job_state.py:_send_job_event()] - Job Started: Voron-Dual.gcode
+2026-07-13T20:46:56+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:56,839 [printer.py:change_state] - Changing state from 'ready' to 'printing'
+2026-07-13T20:46:56+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:56,840 [printer.py:change_state] - Adding callback for state: printing
+2026-07-13T20:46:56+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:56,923 [screen.py:set_dpms_timeout] - DPMS on :0 set to: 3600
+2026-07-13T20:46:56+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:56,923 [screen.py:set_screenblanking_timeout] - Blanking timeout: 3600
+2026-07-13T20:46:56+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:56,923 [screen.py:_remove_all_panels] - Removing all panels
+2026-07-13T20:46:57+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:57,030 [screen.py:_load_panel] - Loading panel: job_status
+2026-07-13T20:46:57+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:57,448 [screen.py:attach_panel] - Current panel hierarchy: job_status
+2026-07-13T20:46:57+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:57,459 [job_status.py:set_state] - Changing job_status state from 'standby' to 'printing'
+2026-07-13T20:46:57+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:57,499 [job_status.py:update_filename] - Updating filename to Voron-Dual.gcode
+2026-07-13T20:46:57+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:57,500 [job_status.py:_update_file_metadata] - Update Metadata. File: Voron-Dual.gcode Size: 3685588
+2026-07-13T20:46:57+02:00 VoronBlue KlipperScreen-start.sh[1135]: 20260713 20:46:57,512 [screen.py:set_titlebar_items] - set_titlebar_items
+2026-07-13T20:47:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:47:50+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:48:00+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:48:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:48:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:48:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:48:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:48:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:48:50+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:49:00+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:52:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:52:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:52:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:52:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:52:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:52:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:52:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:53:00+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:53:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:53:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:58:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:58:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:58:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:58:50+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:59:00+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:59:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:59:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:59:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:59:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T20:59:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:00:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:00:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:00:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:00:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:00:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:00:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:01:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:01:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:01:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:01:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:06:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:06:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:06:50+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:06:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:07:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:07:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:07:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:07:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:07:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:07:50+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:08:50+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:08:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:09:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:09:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:09:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:09:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:09:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:09:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:09:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:00+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:10:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:11:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:11:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:11:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:11:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:11:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:11:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:12:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:12:15+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:12:25+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:12:35+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:12:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:12:50+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:12:55+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:13:05+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:13:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:13:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:13:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:13:40+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:13:45+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:14:00+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:14:10+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:14:20+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:14:30+02:00 VoronBlue wpa_supplicant[661]: RRM: Ignoring radio measurement request: Not RRM network
+                                                                                                                  2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Starting sshswitch.service - Turn on SSH if /boot/ssh or /boot/firmware/ssh is present...
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Starting systemd-logind.service - User Login Management...
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: systemd-pcrphase.service - TPM PCR Barrier (User) skipped, unmet condition check ConditionSecurity=measured-uki
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Started systemd-networkd.service - Network Configuration.
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Finished alsa-restore.service - Save/Restore Sound Card State.
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Reached target sound.target - Sound Card.
+2026-07-13T21:15:53+02:00 VoronBlue avahi-daemon[623]: Found user 'avahi' (UID 101) and group 'avahi' (GID 104).
+2026-07-13T21:15:53+02:00 VoronBlue avahi-daemon[623]: Successfully dropped root privileges.
+2026-07-13T21:15:53+02:00 VoronBlue avahi-daemon[623]: avahi-daemon 0.8 starting up.
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Starting systemd-networkd-persistent-storage.service - Enable Persistent Storage in systemd-networkd...
+2026-07-13T21:15:53+02:00 VoronBlue rpi-eeprom-update[633]: Device does not a have a Raspberry Pi bootloader EEPROM (e.g. Pi 4 or Pi 5). Skipping bootloader update.
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Finished rpi-eeprom-update.service - Check for Raspberry Pi EEPROM updates.
+2026-07-13T21:15:53+02:00 VoronBlue systemd[1]: Finished systemd-networkd-persistent-storage.service - Enable Persistent Storage in systemd-networkd.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Started dbus.service - D-Bus System Message Bus.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Starting wpa_supplicant.service - WPA supplicant...
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: sshswitch.service: Deactivated successfully.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Finished sshswitch.service - Turn on SSH if /boot/ssh or /boot/firmware/ssh is present.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Successfully called chroot().
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Successfully dropped remaining capabilities.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Started avahi-daemon.service - Avahi mDNS/DNS-SD Stack.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: No service file found in /etc/avahi/services.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: e2scrub_reap.service: Deactivated successfully.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Finished e2scrub_reap.service - Remove Stale Online ext4 Metadata Check Snapshots.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Joining mDNS multicast group on interface lo.IPv6 with address ::1.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: New relevant interface lo.IPv6 for mDNS.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Joining mDNS multicast group on interface lo.IPv4 with address 127.0.0.1.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: New relevant interface lo.IPv4 for mDNS.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Network interface enumeration completed.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Registering new address record for ::1 on lo.*.
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Registering new address record for 127.0.0.1 on lo.IPv4.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: systemd-rfkill.service: Deactivated successfully.
+2026-07-13T21:15:54+02:00 VoronBlue systemd-logind[636]: New seat seat0.
+2026-07-13T21:15:54+02:00 VoronBlue systemd-logind[636]: Watching system buttons on /dev/input/event0 (vc4-hdmi)
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Started systemd-logind.service - User Login Management.
+2026-07-13T21:15:54+02:00 VoronBlue headless_nm[674]: Configuration file not found! Nothing to do, exiting
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: headless_nm.service: Deactivated successfully.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Finished headless_nm.service - Setup WiFi on headless machines using NetworkManager.
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Starting NetworkManager.service - Network Manager...
+2026-07-13T21:15:54+02:00 VoronBlue systemd[1]: Started wpa_supplicant.service - WPA supplicant.
+2026-07-13T21:15:54+02:00 VoronBlue wpa_supplicant[664]: Successfully initialized wpa_supplicant
+2026-07-13T21:15:54+02:00 VoronBlue avahi-daemon[623]: Server startup complete. Host name is VoronBlue.local. Local service cookie is 1503057818.
+2026-07-13T21:15:54+02:00 VoronBlue NetworkManager[675]: <info>  [1783970154.9619] NetworkManager (version 1.52.1) is starting... (boot:6d9e334d-f5f7-49ea-a688-327e65ad8bb1)
+2026-07-13T21:15:54+02:00 VoronBlue NetworkManager[675]: <info>  [1783970154.9621] Read config: /etc/NetworkManager/NetworkManager.conf, /usr/lib/NetworkManager/conf.d/{no-mac-addr-change.conf,rpi-no-scan-rand-mac-address.conf}, /run/NetworkManager/conf.d/{10-globally-managed-devices.conf,netplan.conf}
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.0371] manager[0x55af3a8630]: monitoring kernel firmware directory '/lib/firmware'.
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.0373] monitoring ifupdown state file '/run/network/ifstate'.
+2026-07-13T21:15:55+02:00 VoronBlue dbus-daemon[625]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.6' (uid=0 pid=675 comm="/usr/sbin/NetworkManager --no-daemon")
+2026-07-13T21:15:55+02:00 VoronBlue systemd[1]: Starting systemd-hostnamed.service - Hostname Service...
+2026-07-13T21:15:55+02:00 VoronBlue systemd[1]: Started systemd-hostnamed.service - Hostname Service.
+2026-07-13T21:15:55+02:00 VoronBlue dbus-daemon[625]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.2944] hostname: hostname: using hostnamed
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.2945] hostname: static hostname changed from (none) to "VoronBlue"
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.2995] dns-mgr: init: dns=default,systemd-resolved rc-manager=symlink (auto)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.3069] rfkill0: found Wi-Fi radio killswitch (at /sys/devices/platform/soc/3f300000.mmcnr/mmc_host/mmc1/mmc1:0001/mmc1:0001:1/ieee80211/phy0/rfkill0) (driver brcmfmac)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.3076] manager[0x55af3a8630]: rfkill: Wi-Fi hardware radio set enabled
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.3077] manager[0x55af3a8630]: rfkill: WWAN hardware radio set enabled
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.3410] Loaded device plugin: NMTeamFactory (/usr/lib/aarch64-linux-gnu/NetworkManager/1.52.1/libnm-device-plugin-team.so)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4047] Loaded device plugin: NMBluezManager (/usr/lib/aarch64-linux-gnu/NetworkManager/1.52.1/libnm-device-plugin-bluetooth.so)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4097] Loaded device plugin: NMWwanFactory (/usr/lib/aarch64-linux-gnu/NetworkManager/1.52.1/libnm-device-plugin-wwan.so)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4259] Loaded device plugin: NMWifiFactory (/usr/lib/aarch64-linux-gnu/NetworkManager/1.52.1/libnm-device-plugin-wifi.so)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4308] Loaded device plugin: NMAtmManager (/usr/lib/aarch64-linux-gnu/NetworkManager/1.52.1/libnm-device-plugin-adsl.so)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4318] manager: rfkill: Wi-Fi enabled by radio killswitch; enabled by state file
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4320] manager: rfkill: WWAN enabled by radio killswitch; enabled by state file
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4322] manager: Networking is enabled by state file
+2026-07-13T21:15:55+02:00 VoronBlue dbus-daemon[625]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.6' (uid=0 pid=675 comm="/usr/sbin/NetworkManager --no-daemon")
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4398] settings: Loaded settings plugin: ifupdown ("/usr/lib/aarch64-linux-gnu/NetworkManager/1.52.1/libnm-settings-plugin-ifupdown.so")
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4400] settings: Loaded settings plugin: keyfile (internal)
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4401] ifupdown: management mode: unmanaged
+2026-07-13T21:15:55+02:00 VoronBlue NetworkManager[675]: <info>  [1783970155.4410] ifupdown: interfaces file /etc/network/interfaces doesn't exist
+2026-07-13T21:15:55+02:00 VoronBlue systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+2026-07-13T21:15:55+02:00 VoronBlue dbus-daemon[625]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-07-13T21:15:55+02:00 VoronBlue systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-07-13T21:15:56+02:00 VoronBlue generate[689]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+2026-07-13T21:15:56+02:00 VoronBlue systemd[1]: Reload requested from client PID 692 ('systemctl') (unit NetworkManager.service)...
+2026-07-13T21:15:56+02:00 VoronBlue systemd[1]: Reloading...
+2026-07-13T21:15:57+02:00 VoronBlue systemd[1]: Reloading finished in 1398 ms.
+2026-07-13T21:15:58+02:00 VoronBlue generate[768]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+2026-07-13T21:15:59+02:00 VoronBlue systemd[1]: Reload requested from client PID 771 ('systemctl') (unit NetworkManager.service)...
+2026-07-13T21:15:59+02:00 VoronBlue systemd[1]: Reloading...
+2026-07-13T21:16:00+02:00 VoronBlue systemd[1]: Reloading finished in 1398 ms.
+2026-07-13T21:16:01+02:00 VoronBlue generate[849]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+2026-07-13T21:16:01+02:00 VoronBlue systemd[1]: Reload requested from client PID 852 ('systemctl') (unit NetworkManager.service)...
+2026-07-13T21:16:01+02:00 VoronBlue systemd[1]: Reloading...
+2026-07-13T21:16:02+02:00 VoronBlue systemd[1]: Reloading finished in 1392 ms.
+2026-07-13T21:16:03+02:00 VoronBlue generate[928]: Permissions for /lib/netplan/00-network-manager-all.yaml are too open. Netplan configuration should NOT be accessible by others.
+2026-07-13T21:16:04+02:00 VoronBlue systemd[1]: Reload requested from client PID 931 ('systemctl') (unit NetworkManager.service)...
+2026-07-13T21:16:04+02:00 VoronBlue systemd[1]: Reloading...
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Reloading finished in 1391 ms.
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.6569] dhcp: init: Using DHCP client 'internal'
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.6589] manager: (lo): new Loopback device (/org/freedesktop/NetworkManager/Devices/1)
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.6635] device (lo): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.6656] device (lo): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.6686] device (lo): Activation: starting connection 'lo' (06d5f2bd-0ff0-4b1e-9ccf-c52e39370bd1)
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.6730] manager: (eth0): new Ethernet device (/org/freedesktop/NetworkManager/Devices/2)
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.6745] device (eth0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue systemd-networkd[612]: eth0: Link UP
+2026-07-13T21:16:05+02:00 VoronBlue kernel: lan78xx 1-1.1.1:1.0 eth0: Link is Down
+2026-07-13T21:16:05+02:00 VoronBlue dbus-daemon[625]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.6' (uid=0 pid=675 comm="/usr/sbin/NetworkManager --no-daemon")
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.7900] device (wlan0): driver supports Access Point (AP) mode
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8010] manager: (wlan0): new 802.11 Wi-Fi device (/org/freedesktop/NetworkManager/Devices/3)
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8032] device (wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue systemd-networkd[612]: wlan0: Link UP
+2026-07-13T21:16:05+02:00 VoronBlue kernel: brcmfmac: brcmf_cfg80211_set_power_mgmt: power save disabled
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8190] failed to open /run/network/ifstate
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8215] bus-manager: acquired D-Bus service "org.freedesktop.NetworkManager"
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Started NetworkManager.service - Network Manager.
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Reached target network.target - Network.
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Starting NetworkManager-wait-online.service - Network Manager Wait Online...
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8616] device (lo): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8624] device (lo): state change: prepare -> config (reason 'none', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8630] device (lo): state change: config -> ip-config (reason 'none', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8645] device (lo): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.8676] modem-manager: oFono is not available
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Starting systemd-user-sessions.service - Permit User Sessions...
+2026-07-13T21:16:05+02:00 VoronBlue dbus-daemon[625]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.9321] device (lo): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.9329] device (lo): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+2026-07-13T21:16:05+02:00 VoronBlue NetworkManager[675]: <info>  [1783970165.9354] device (lo): Activation: successful, device activated.
+2026-07-13T21:16:05+02:00 VoronBlue systemd[1]: Finished systemd-user-sessions.service - Permit User Sessions.
+2026-07-13T21:16:06+02:00 VoronBlue systemd[1]: Started getty@tty1.service - Getty on tty1.
+2026-07-13T21:16:06+02:00 VoronBlue systemd[1]: Reached target getty.target - Login Prompts.
+2026-07-13T21:16:06+02:00 VoronBlue wpa_supplicant[664]: nl80211: kernel reports: Registration to specific type not supported
+2026-07-13T21:16:06+02:00 VoronBlue NetworkManager[675]: <info>  [1783970166.1107] device (wlan0): supplicant interface state: internal-starting -> disconnected
+2026-07-13T21:16:06+02:00 VoronBlue NetworkManager[675]: <info>  [1783970166.1110] Wi-Fi P2P device controlled by interface wlan0 created
+2026-07-13T21:16:06+02:00 VoronBlue NetworkManager[675]: <info>  [1783970166.1126] manager: (p2p-dev-wlan0): new 802.11 Wi-Fi P2P device (/org/freedesktop/NetworkManager/Devices/4)
+2026-07-13T21:16:06+02:00 VoronBlue NetworkManager[675]: <info>  [1783970166.1145] device (p2p-dev-wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+2026-07-13T21:16:06+02:00 VoronBlue NetworkManager[675]: <info>  [1783970166.1175] device (wlan0): state change: unavailable -> disconnected (reason 'supplicant-available', managed-type: 'full')
+2026-07-13T21:16:06+02:00 VoronBlue NetworkManager[675]: <info>  [1783970166.1207] device (p2p-dev-wlan0): state change: unavailable -> disconnected (reason 'none', managed-type: 'full')
+2026-07-13T21:16:06+02:00 VoronBlue sshd[1026]: Server listening on 0.0.0.0 port 22.
+2026-07-13T21:16:06+02:00 VoronBlue sshd[1026]: Server listening on :: port 22.
+2026-07-13T21:16:06+02:00 VoronBlue systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6115] policy: auto-activating connection 'netplan-wlan0-Drop it Like its Hotspot' (fabec4e4-be85-38f5-8080-73c2c0d6ad3f)
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6134] device (wlan0): Activation: starting connection 'netplan-wlan0-Drop it Like its Hotspot' (fabec4e4-be85-38f5-8080-73c2c0d6ad3f)
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6137] device (wlan0): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6145] manager: NetworkManager state is now CONNECTING
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6155] device (wlan0): state change: prepare -> config (reason 'none', managed-type: 'full')
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6168] device (wlan0): Activation: (wifi) access point 'netplan-wlan0-Drop it Like its Hotspot' has security, but secrets are required.
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6169] device (wlan0): state change: config -> need-auth (reason 'none', managed-type: 'full')
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6224] device (wlan0): state change: need-auth -> prepare (reason 'none', managed-type: 'full')
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6233] device (wlan0): state change: prepare -> config (reason 'none', managed-type: 'full')
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6252] device (wlan0): Activation: (wifi) connection 'netplan-wlan0-Drop it Like its Hotspot' has security, and secrets exist.  No new secrets needed.
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6258] Config: added 'ssid' value 'Drop it Like its Hotspot'
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6259] Config: added 'scan_ssid' value '1'
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6259] Config: added 'bgscan' value 'simple:30:-70:86400'
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6260] Config: added 'key_mgmt' value 'WPA-PSK WPA-PSK-SHA256 FT-PSK'
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6261] Config: added 'psk' value '<hidden>'
+2026-07-13T21:16:08+02:00 VoronBlue wpa_supplicant[664]: wlan0: Trying to associate with e8:9c:25:d7:d8:04 (SSID='Drop it Like its Hotspot' freq=5500 MHz)
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6604] device (wlan0): supplicant interface state: disconnected -> associating
+2026-07-13T21:16:08+02:00 VoronBlue NetworkManager[675]: <info>  [1783970168.6605] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> associating
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: wlan0: CTRL-EVENT-ASSOC-REJECT bssid=00:00:00:00:00:00 status_code=16
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: BSSID e8:9c:25:d7:d8:04 ignore list count incremented to 2, ignoring for 10 seconds
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.5919] device (wlan0): supplicant interface state: associating -> disconnected
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.5920] device (p2p-dev-wlan0): supplicant management interface state: associating -> disconnected
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.6939] device (wlan0): supplicant interface state: disconnected -> scanning
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.6940] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> scanning
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: wlan0: Trying to associate with e8:9c:25:d7:d8:00 (SSID='Drop it Like its Hotspot' freq=2437 MHz)
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.7751] device (wlan0): supplicant interface state: scanning -> associating
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.7752] device (p2p-dev-wlan0): supplicant management interface state: scanning -> associating
+2026-07-13T21:16:09+02:00 VoronBlue systemd-networkd[612]: wlan0: Connected WiFi access point: Drop it Like its Hotspot (e8:9c:25:d7:d8:00)
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: wlan0: Associated with e8:9c:25:d7:d8:00
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: wlan0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: wlan0: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=DE
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.9319] device (wlan0): supplicant interface state: associating -> 4way_handshake
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.9320] device (p2p-dev-wlan0): supplicant management interface state: associating -> 4way_handshake
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: wlan0: WPA: Key negotiation completed with e8:9c:25:d7:d8:00 [PTK=CCMP GTK=CCMP]
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: wlan0: CTRL-EVENT-CONNECTED - Connection to e8:9c:25:d7:d8:00 completed [id=0 id_str=]
+2026-07-13T21:16:09+02:00 VoronBlue wpa_supplicant[664]: bgscan simple: Failed to enable signal strength monitoring
+2026-07-13T21:16:09+02:00 VoronBlue systemd-networkd[612]: wlan0: Gained carrier
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.9502] device (wlan0): supplicant interface state: 4way_handshake -> completed
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.9503] device (wlan0): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "Drop it Like its Hotspot"
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.9504] device (p2p-dev-wlan0): supplicant management interface state: 4way_handshake -> completed
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.9508] device (wlan0): state change: config -> ip-config (reason 'none', managed-type: 'full')
+2026-07-13T21:16:09+02:00 VoronBlue NetworkManager[675]: <info>  [1783970169.9517] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+2026-07-13T21:16:11+02:00 VoronBlue avahi-daemon[623]: Joining mDNS multicast group on interface wlan0.IPv6 with address fe80::ba27:ebff:fe63:e166.
+2026-07-13T21:16:11+02:00 VoronBlue avahi-daemon[623]: New relevant interface wlan0.IPv6 for mDNS.
+2026-07-13T21:16:11+02:00 VoronBlue systemd-networkd[612]: wlan0: Gained IPv6LL
+2026-07-13T21:16:11+02:00 VoronBlue avahi-daemon[623]: Registering new address record for fe80::ba27:ebff:fe63:e166 on wlan0.*.
+2026-07-13T21:16:11+02:00 VoronBlue systemd-timesyncd[320]: Network configuration changed, trying to establish connection.
+2026-07-13T21:16:11+02:00 VoronBlue NetworkManager[675]: <info>  [1783970171.9788] dhcp4 (wlan0): state changed new lease, address=10.1.0.137, acd pending
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.1653] dhcp4 (wlan0): state changed new lease, address=10.1.0.137
+2026-07-13T21:16:12+02:00 VoronBlue avahi-daemon[623]: Joining mDNS multicast group on interface wlan0.IPv4 with address 10.1.0.137.
+2026-07-13T21:16:12+02:00 VoronBlue systemd-timesyncd[320]: Network configuration changed, trying to establish connection.
+2026-07-13T21:16:12+02:00 VoronBlue avahi-daemon[623]: New relevant interface wlan0.IPv4 for mDNS.
+2026-07-13T21:16:12+02:00 VoronBlue avahi-daemon[623]: Registering new address record for 10.1.0.137 on wlan0.IPv4.
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.1739] policy: set 'netplan-wlan0-Drop it Like its Hotspot' (wlan0) as default for IPv4 routing and DNS
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.2113] device (wlan0): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.2191] device (wlan0): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.2198] device (wlan0): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.2210] manager: NetworkManager state is now CONNECTED_SITE
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.2271] device (wlan0): Activation: successful, device activated.
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.2289] manager: NetworkManager state is now CONNECTED_GLOBAL
+2026-07-13T21:16:12+02:00 VoronBlue NetworkManager[675]: <info>  [1783970172.2301] manager: startup complete
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Finished NetworkManager-wait-online.service - Network Manager Wait Online.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Reached target network-online.target - Network is Online.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Starting cloud-config.service - Cloud-init: Config Stage...
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Started crowsnest.service - crowsnest - Multi Webcam/Streamer Control Deamon.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Started klipper.service - Klipper 3D Printer Firmware SV1.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Started moonraker.service - API Server for Klipper SV1.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Started KlipperScreen.service - KlipperScreen.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Starting sonar.service - Sonar - A WiFi Keepalive daemon...
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Started sonar.service - Sonar - A WiFi Keepalive daemon.
+2026-07-13T21:16:12+02:00 VoronBlue (start.sh)[1041]: pam_unix(root:session): session opened for user voron(uid=1000) by (uid=0)
+2026-07-13T21:16:12+02:00 VoronBlue cloud-init[609]: Cloud-init v. 25.2 running 'modules:config' at Mon, 13 Jul 2026 19:16:12 +0000. Up 34.06 seconds.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Created slice user-1000.slice - User Slice of UID 1000.
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Starting user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
+2026-07-13T21:16:12+02:00 VoronBlue systemd-logind[636]: New session c1 of user voron.
+2026-07-13T21:16:12+02:00 VoronBlue sh[1037]: Completed socket interaction for boot stage config
+2026-07-13T21:16:12+02:00 VoronBlue systemd[1]: Finished cloud-config.service - Cloud-init: Config Stage.
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13] Starting Sonar – WiFi Keepalive Daemon.
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13] Configuration loaded:
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13]   enable: False
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13]   debug_log: False
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13]   persistent_log: False
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13]   target: auto
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13]   count: 3
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13]   interval: 60
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13]   restart_threshold: 10
+2026-07-13T21:16:13+02:00 VoronBlue python3[1043]: [07/13/2026 21:16:13] Sonar is disabled in the configuration. Exiting.
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: Finished user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: Reached target multi-user.target - Multi-User System.
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: Starting cloud-final.service - Cloud-init: Final Stage...
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: Starting user@1000.service - User Manager for UID 1000...
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: sonar.service: Deactivated successfully.
+2026-07-13T21:16:13+02:00 VoronBlue (systemd)[1061]: pam_unix(systemd-user:session): session opened for user voron(uid=1000) by voron(uid=0)
+2026-07-13T21:16:13+02:00 VoronBlue systemd-logind[636]: New session 1 of user voron.
+2026-07-13T21:16:13+02:00 VoronBlue cloud-init[609]: Cloud-init v. 25.2 running 'modules:final' at Mon, 13 Jul 2026 19:16:13 +0000. Up 34.92 seconds.
+2026-07-13T21:16:13+02:00 VoronBlue cloud-init[609]: 2026-07-13 19:16:13,619 - modules.py[WARNING]: Could not find module named cc_netplan_nm_patch (searched ['cc_netplan_nm_patch', 'cloudinit.config.cc_netplan_nm_patch'])
+2026-07-13T21:16:13+02:00 VoronBlue cloud-init[609]: Cloud-init v. 25.2 finished at Mon, 13 Jul 2026 19:16:13 +0000. Datasource DataSourceNoCloud [seed=cmdline,ds_config_seedfrom,file:///boot/firmware][dsmode=local].  Up 35.31 seconds
+2026-07-13T21:16:13+02:00 VoronBlue sh[1064]: Completed socket interaction for boot stage final
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: Finished cloud-final.service - Cloud-init: Final Stage.
+2026-07-13T21:16:13+02:00 VoronBlue systemd[1]: Reached target cloud-init.target - Cloud-init target.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Queued start job for default target default.target.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Created slice app.slice - User Application Slice.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Reached target paths.target - Paths.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Reached target timers.target - Timers.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Starting gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1]: cloud-init-main.service: Deactivated successfully.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1]: cloud-init-main.service: Unit process 608 (sh) remains running after unit stopped.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Starting gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on keyboxd.socket - GnuPG public key management service.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on pk-debconf-helper.socket - debconf communication socket.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1]: cloud-init-main.service: Consumed 4.343s CPU time.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Starting ssh-agent.socket - OpenSSH Agent socket...
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Reached target sockets.target - Sockets.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Reached target basic.target - Basic System.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Started mpris-proxy.service - Bluetooth mpris proxy.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Reached target default.target - Main User Target.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Startup finished in 1.121s.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1]: Started user@1000.service - User Manager for UID 1000.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1]: Started session-c1.scope - Session c1 of User voron.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1]: Startup finished in 4.635s (kernel) + 31.522s (userspace) = 36.158s.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Created slice session.slice - User Core Session Slice.
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Starting dbus.service - D-Bus User Message Bus...
+2026-07-13T21:16:14+02:00 VoronBlue KlipperScreen-start.sh[1041]: Running KlipperScreen on X11
+2026-07-13T21:16:14+02:00 VoronBlue systemd[1061]: Started dbus.service - D-Bus User Message Bus.
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: Application Info:
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: platform: Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: data_path: /home/voron/printer_data
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: is_default_data_path: False
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: config_file: /home/voron/printer_data/config/moonraker.conf
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: backup_config: /home/voron/printer_data/config/.moonraker.conf.bkp
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: startup_warnings: []
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: verbose: False
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: debug: False
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: asyncio_debug: False
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: is_backup_config: False
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: is_python_package: True
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: instance_uuid: 23242515760f49fd84889e50d3668107
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: unix_socket_path: /home/voron/printer_data/comms/moonraker.sock
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: structured_logging: False
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: software_version: v0.10.0-19-g1ed102e
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: git_branch: master
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: git_remote: origin
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: git_repo_url: https://github.com/Arksine/moonraker.git
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: modified_files: []
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: unofficial_components: []
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: log_file: /home/voron/printer_data/logs/moonraker.log
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: python_version: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: launch_args: /home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/__main__.py
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: msgspec_enabled: True
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: uvloop_enabled: True
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [confighelper.py:read_file()] - Configuration File '/home/voron/printer_data/config/moonraker.conf' parsed, total size: 2248 B
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] -
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: #################### Moonraker Configuration ####################
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [server]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: host = 0.0.0.0
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: port = 7125
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: max_upload_size = 1024
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: klippy_uds_address = ~/printer_data/comms/klippy.sock
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [file_manager]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: enable_object_processing = true
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [authorization]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: cors_domains =
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         https://my.mainsail.xyz
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         http://my.mainsail.xyz
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         http://*.local
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         http://*.lan
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: trusted_clients =
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         10.0.0.0/8
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         127.0.0.0/8
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         169.254.0.0/16
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         172.16.0.0/12
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         192.168.0.0/16
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         FE80::/10
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         ::1/128
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [octoprint_compat]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [history]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [announcements]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: subscriptions =
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]:         mainsail
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [update_manager]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: refresh_interval = 168
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: enable_auto_refresh = True
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [update_manager mainsail]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: type = web
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: channel = stable
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: repo = mainsail-crew/mainsail
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: path = ~/mainsail
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [update_manager mainsail-config]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: type = git_repo
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: primary_branch = master
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: path = ~/mainsail-config
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: origin = https://github.com/mainsail-crew/mainsail-config.git
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: managed_services = klipper
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [update_manager crowsnest]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: type = git_repo
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: path = ~/crowsnest
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: origin = https://github.com/mainsail-crew/crowsnest.git
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: primary_branch = v5
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: managed_services = crowsnest
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: system_dependencies = system-dependencies.json
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: virtualenv = ~/crowsnest-env
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: requirements = requirements.txt
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: [update_manager sonar]
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: type = git_repo
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: path = ~/sonar
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: origin = https://github.com/mainsail-crew/sonar.git
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: primary_branch = main
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: managed_services = sonar
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: system_dependencies = resources/system-dependencies.json
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: #################################################################
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: All Configuration Files:
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: /home/voron/printer_data/config/moonraker.conf
+2026-07-13T21:16:14+02:00 VoronBlue python[1039]: #################################################################
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: X.Org X Server 1.21.1.16
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: X Protocol Version 11, Revision 0
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: Current Operating System: Linux VoronBlue 6.12.75+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.12.75-1+rpt1 (2026-03-11) aarch64
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: Kernel command line: coherent_pool=1M 8250.nr_uarts=1 snd_bcm2835.enable_headphones=0 cgroup_disable=memory snd_bcm2835.enable_headphones=1 snd_bcm2835.enable_hdmi=1 snd_bcm2835.enable_hdmi=0  vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000  console=tty1 root=PARTUUID=7860e9f3-02 rootfstype=ext4 fsck.repair=yes rootwait ds=nocloud;i=rpi-imager-1783955949927 cfg80211.ieee80211_regdom=NL
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: xorg-server 2:21.1.16-1.3+rpt1+deb13u1 (https://www.debian.org/support)
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: Current version of pixman: 0.46.4
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]:         Before reporting problems, check http://wiki.x.org
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]:         to make sure that you have the latest version.
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: Markers: (--) probed, (**) from config file, (==) default setting,
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]:         (++) from command line, (!!) notice, (II) informational,
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]:         (WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: (==) Log file: "/var/log/Xorg.0.log", Time: Mon Jul 13 21:16:15 2026
+2026-07-13T21:16:15+02:00 VoronBlue KlipperScreen-start.sh[1106]: (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+2026-07-13T21:16:15+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (secrets) loaded
+2026-07-13T21:16:15+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (template) loaded
+2026-07-13T21:16:15+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (klippy_connection) loaded
+2026-07-13T21:16:15+02:00 VoronBlue systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-07-13T21:16:18+02:00 VoronBlue python[1039]: [application.py:__init__()] - Detected Tornado Version 6.5.5
+2026-07-13T21:16:18+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (application) loaded
+2026-07-13T21:16:18+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (websockets) loaded
+2026-07-13T21:16:18+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.46.1
+2026-07-13T21:16:18+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 3
+2026-07-13T21:16:18+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (database) loaded
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18] crowsnest - A webcam Service for multiple Cams and Stream Services.
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18] Version: v5.0.5-1-g0d233f0
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18] Prepare Startup ...
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18] INFO: Host Information:
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       Distribution: Debian GNU/Linux 13 (trixie)
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       Release: MainsailOS release 3.0.0 (trixie)
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       Available CPU Cores: 4
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       Available Memory: 876612 kB
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       Diskspace (avail. / total): 104G / 117G
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18] INFO: Found Streamer:
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       ustreamer: /usr/bin/ustreamer
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       spyglass: /usr/bin/spyglass
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       camera-streamer: /usr/bin/camera-streamer
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       [crowsnest]
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       log_level: verbose
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       rollover_on_start: false
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       no_proxy: false
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       [cam 1]
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       mode: ustreamer
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       port: 8080
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       device: /dev/video0
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       resolution: 640x480
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18]       max_fps: 15
+2026-07-13T21:16:18+02:00 VoronBlue python3[1034]: [13/07/26 21:16:18] INFO: Detect available Devices
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (dbus_manager) loaded
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: [file_manager.py:__init__()] - Using File System Observer: inotify
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (file_manager) loaded
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: [database.py:register_table()] - Found registered table authorized_users
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: [authorization.py:__init__()] - Authorization Configuration Loaded
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: Trusted Clients:
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: 10.0.0.0/8
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: 127.0.0.0/8
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: 169.254.0.0/16
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: 172.16.0.0/12
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: 192.168.0.0/16
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: fe80::/10
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: ::1/128
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: CORS Domains:
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: https://my\.mainsail\.xyz
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: http://my\.mainsail\.xyz
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: http://.*\.local
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: http://.*\.lan
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (authorization) loaded
+2026-07-13T21:16:19+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (klippy_apis) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] -
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: System Info:
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***python***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   version: (3, 13, 5, 'final', 0)
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   version_string: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***cpu_info***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   cpu_count: 4
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   bits: 64bit
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   processor: aarch64
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   cpu_desc:
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   serial_number: cc36b433
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   hardware_desc:
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   model: Raspberry Pi 3 Model B Plus Rev 1.3
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   total_memory: 876612
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   memory_units: kB
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***sd_info***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   manufacturer_id: 03
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   manufacturer: Sandisk
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   oem_id: 5344
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   product_name: SM128
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   product_revision: 8.7
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   serial_number: ad7eaf47
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   manufacturer_date: 1/2026
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   capacity: 119.2 GiB
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   total_bytes: 127999672320
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***distribution***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   name: Debian GNU/Linux 13 (trixie)
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   id: debian
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   version: 13
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   version_parts: {'major': '13', 'minor': '', 'build_number': ''}
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   like:
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   codename: trixie
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   release_info: {'name': 'MainsailOS', 'version_id': '3.0.0', 'codename': 'trixie', 'id': 'mainsailos'}
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   kernel_version: 6.12.75+rpt-rpi-v8
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***virtualization***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   virt_type: none
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   virt_identifier: none
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***network***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***canbus***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: ***Allowed Services***
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   klipper_mcu
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   webcamd
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   MoonCord
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   KlipperScreen
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   moonraker-telegram-bot
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   moonraker-obico
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   sonar
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   crowsnest
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   octoeverywhere
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]:   ratos-configurator
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (shell_command) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [machine.py:__init__()] - Using System Provider: systemd_dbus
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [0:00:41.981985660] [1039]  INFO Camera camera_manager.cpp:340 libcamera v0.7.0+rpt20260205
+2026-07-13T21:16:20+02:00 VoronBlue python3[1034]: [13/07/26 21:16:20] ERROR: No usable Devices Found. Stopping
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] - Found libcamera Python module, version: v0.7.0+rpt20260205
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (machine) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (data_store) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [proc_stats.py:__init__()] - Detected 'vcgencmd', throttle checking enabled
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [proc_stats.py:_get_cpu_thermal_file()] - Monitoring temperature for Raspberry Pi CPU
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (proc_stats) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (job_state) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (job_queue) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [database.py:register_table()] - Found registered table job_history
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [database.py:register_table()] - Found registered table job_totals
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (history) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (http_client) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (announcements) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (webcam) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (extensions) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (octoprint_compat) loaded
+2026-07-13T21:16:20+02:00 VoronBlue systemd[1]: crowsnest.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T21:16:20+02:00 VoronBlue systemd[1]: crowsnest.service: Failed with result 'exit-code'.
+2026-07-13T21:16:20+02:00 VoronBlue systemd[1]: crowsnest.service: Consumed 1.193s CPU time.
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo moonraker: Detected virtualenv: /home/voron/moonraker-env
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo klipper: Detected virtualenv: /home/voron/klippy-env
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo crowsnest: Detected virtualenv: /home/voron/crowsnest-env
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:load_component()] - Component (update_manager) loaded
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [database]
+2026-07-13T21:16:20+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [dbus_manager]
+2026-07-13T21:16:20+02:00 VoronBlue dbus-daemon[625]: [system] Activating via systemd: service name='org.freedesktop.PolicyKit1' unit='polkit.service' requested by ':1.17' (uid=1000 pid=1039 comm="/home/voron/moonraker-env/bin/python -m moonraker")
+2026-07-13T21:16:20+02:00 VoronBlue systemd[1]: Starting polkit.service - Authorization Manager...
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Started polkitd version 126
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Loading rules from directory /etc/polkit-1/rules.d
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Loading rules from directory /run/polkit-1/rules.d
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Error opening rules directory: Error opening directory “/run/polkit-1/rules.d”: No such file or directory (g-file-error-quark, 4)
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Loading rules from directory /usr/local/share/polkit-1/rules.d
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Error opening rules directory: Error opening directory “/usr/local/share/polkit-1/rules.d”: No such file or directory (g-file-error-quark, 4)
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Finished loading, compiling and executing 6 rules
+2026-07-13T21:16:21+02:00 VoronBlue systemd[1]: Started polkit.service - Authorization Manager.
+2026-07-13T21:16:21+02:00 VoronBlue dbus-daemon[625]: [system] Successfully activated service 'org.freedesktop.PolicyKit1'
+2026-07-13T21:16:21+02:00 VoronBlue polkitd[1163]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [authorization]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [machine]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [machine.py:validation_init()] - Installation version in database up to date
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [machine.py:check_virt_status()] - No Virtualization Detected
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [machine.py:_find_public_ip()] - Detected Local IP: 10.1.0.137
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] -
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: Systemd unit moonraker.service:
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: unit_name: moonraker.service
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: is_default: True
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: manager: systemd
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: Properties:
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **Requires=['network-online.target', 'sysinit.target', 'system.slice']
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **After=['network-online.target', 'basic.target', 'sysinit.target', 'klipper.service', 'system.slice', 'systemd-journald.socket']
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **SupplementaryGroups=['moonraker-admin']
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **EnvironmentFiles=/home/voron/printer_data/systemd/moonraker.env
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **ExecStart=/home/voron/moonraker-env/bin/python $MOONRAKER_ARGS
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **WorkingDirectory=
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **FragmentPath=/etc/systemd/system/moonraker.service
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **Description=API Server for Klipper SV1
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **User=voron
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [proc_stats]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [history]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] - The following jobs were detected as interrupted: [2]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [announcements]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [webcam]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [klippy_connection]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] -
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: Systemd unit klipper.service:
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: unit_name: klipper.service
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: is_default: True
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: manager: systemd
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: Properties:
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **Requires=['sysinit.target', 'system.slice', '-.mount']
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **After=['systemd-journald.socket', 'basic.target', 'sysinit.target', '-.mount', 'system.slice', 'network-online.target']
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **SupplementaryGroups=[]
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **WorkingDirectory=/home/voron/klipper
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **FragmentPath=/etc/systemd/system/klipper.service
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **Description=Klipper 3D Printer Firmware SV1
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: **User=voron
+2026-07-13T21:16:21+02:00 VoronBlue python[1039]: [server.py:_initialize_component()] - Performing Component Post Init: [update_manager]
+2026-07-13T21:16:21+02:00 VoronBlue dbus-daemon[625]: [system] Activating via systemd: service name='org.freedesktop.PackageKit' unit='packagekit.service' requested by ':1.17' (uid=1000 pid=1039 comm="/home/voron/moonraker-env/bin/python -m moonraker")
+2026-07-13T21:16:21+02:00 VoronBlue systemd[1]: Starting packagekit.service - PackageKit Daemon...
+2026-07-13T21:16:21+02:00 VoronBlue PackageKit[1199]: daemon start
+2026-07-13T21:16:22+02:00 VoronBlue dbus-daemon[625]: [system] Successfully activated service 'org.freedesktop.PackageKit'
+2026-07-13T21:16:22+02:00 VoronBlue systemd[1]: Started packagekit.service - PackageKit Daemon.
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - PackageDeploy: PackageKit Provider Configured
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [git_deploy.py:log_repo_info()] - Git Repo moonraker Detected:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Owner: Arksine
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Repository Name: moonraker
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Path: /home/voron/moonraker
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote: origin
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Branch: master
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote URL: https://github.com/Arksine/moonraker.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Recovery URL: https://github.com/Arksine/moonraker.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Commit SHA: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Commit SHA: d5ee17128bb88434aacdab90c2e9e990e2b64e4a
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Version: v0.10.0-19-g1ed102ed
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Version: v0.10.0-31-gd5ee1712
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Commit: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Branch: master
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Version: v0.10.0-19-g1ed102ed
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Dirty: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Detached: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Shallow: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Commits Behind Count: 12
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Diverged: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Pinned Commit: None
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Repo Warnings:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]:   Repo has untracked source files: ['moonraker/components/timelapse.py']
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [git_deploy.py:log_repo_info()] - Git Repo klipper Detected:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Owner: Klipper3d
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Repository Name: klipper
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Path: /home/voron/klipper
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote: origin
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Branch: master
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote URL: https://github.com/Klipper3d/klipper.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Recovery URL: https://github.com/Klipper3d/klipper.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Commit SHA: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Commit SHA: f604aeeea3398b70df0456851931f955d981cfc4
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Version: v0.13.0-642-g77d5d942
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Version: v0.13.0-707-gf604aeee
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Commit: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Branch: master
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Version: v0.13.0-642-g77d5d942
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Dirty: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Detached: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Shallow: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Commits Behind Count: 65
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Diverged: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Pinned Commit: None
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Web Client mainsail: Detected
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Repo: mainsail-crew/mainsail
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Channel: stable
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Path: /home/voron/mainsail
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Local Version: v2.17.0
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote Version: v2.18.2
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Valid: True
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Fallback Detected: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Pre-release: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Download Url: https://github.com/mainsail-crew/mainsail/releases/download/v2.18.2/mainsail.zip
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Download Size: 3133520
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Content Type: application/zip
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Version: v2.17.0
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Repo: mainsail-crew/mainsail
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [git_deploy.py:log_repo_info()] - Git Repo mainsail-config Detected:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Owner: mainsail-crew
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Repository Name: mainsail-config
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Path: /home/voron/mainsail-config
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote: origin
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Branch: master
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote URL: https://github.com/mainsail-crew/mainsail-config.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Recovery URL: https://github.com/mainsail-crew/mainsail-config.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Version: v1.2.1-1-gff3869a6
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Version: v1.2.1-1-gff3869a6
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Commit: ff3869a621db17ce3ef660adbbd3fa321995ac42
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Branch: master
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Version: v1.2.1-1-gff3869a6
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Dirty: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Detached: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Shallow: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Commits Behind Count: 0
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Diverged: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Pinned Commit: None
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [git_deploy.py:log_repo_info()] - Git Repo crowsnest Detected:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Owner: mainsail-crew
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Repository Name: crowsnest
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Path: /home/voron/crowsnest
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote: origin
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Branch: v5
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote URL: https://github.com/mainsail-crew/crowsnest.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Recovery URL: https://github.com/mainsail-crew/crowsnest.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Commit SHA: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Commit SHA: f92045ac36ab42c9d3770251dcffbaabc6e1fdf2
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Version: v5.0.5-1-g0d233f05
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Version: v5.0.9-1-gf92045ac
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Commit: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Branch: v5
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Version: v5.0.5-1-g0d233f05
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Dirty: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Detached: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Shallow: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Commits Behind Count: 8
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Diverged: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Pinned Commit: None
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [git_deploy.py:log_repo_info()] - Git Repo sonar Detected:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Owner: mainsail-crew
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Repository Name: sonar
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Path: /home/voron/sonar
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote: origin
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Branch: main
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Remote URL: https://github.com/mainsail-crew/sonar.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Recovery URL: https://github.com/mainsail-crew/sonar.git
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Current Version: v0.2.0-1-g0d1d7c89
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Upstream Version: v0.2.0-1-g0d1d7c89
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Commit: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Branch: main
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Rollback Version: v0.2.0-1-g0d1d7c89
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Dirty: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Detached: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Is Shallow: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Commits Behind Count: 0
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Diverged: False
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Pinned Commit: None
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - PackageKit: Next refresh in: 6 Days, 20 Hours, 33 Minutes, 56 Seconds
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo moonraker: Next refresh in: 6 Days, 20 Hours, 33 Minutes, 58 Seconds
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo klipper: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 14 Seconds
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Web Client mainsail: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 14 Seconds
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo mainsail-config: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 16 Seconds
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo crowsnest: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 17 Seconds
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [base_deploy.py:log_info()] - Git Repo sonar: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 19 Seconds
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [extensions.py:start_unix_server()] - Creating Unix Domain Socket at '/home/voron/printer_data/comms/moonraker.sock'
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [server.py:start_server()] - Starting Moonraker on (0.0.0.0, 7125), Hostname: VoronBlue
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [application.py:listen()] - SSL Certificate/Key not configured, aborting HTTPS Server startup
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] -
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Systemd unit klipper.service:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: unit_name: klipper.service
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: is_default: True
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: manager: systemd
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: Properties:
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **Requires=['system.slice', '-.mount', 'sysinit.target']
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **After=['basic.target', 'sysinit.target', '-.mount', 'network-online.target', 'system.slice', 'systemd-journald.socket']
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **SupplementaryGroups=[]
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **WorkingDirectory=/home/voron/klipper
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **FragmentPath=/etc/systemd/system/klipper.service
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **Description=Klipper 3D Printer Firmware SV1
+2026-07-13T21:16:22+02:00 VoronBlue python[1039]: **User=voron
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: [server.py:add_log_rollover_item()] - Klipper Version: v0.13.0-642-g77d5d942e
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: [klippy_connection.py:_check_ready()] -
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: Can not update MCU 'mcu' config as it is shutdown
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: Once the underlying issue is corrected, use the
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: "FIRMWARE_RESTART" command to reset the firmware, reload the
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: config, and restart the host software.
+2026-07-13T21:16:23+02:00 VoronBlue python[1039]: Error configuring printer
+2026-07-13T21:16:23+02:00 VoronBlue dbus-daemon[1098]: [session uid=1000 pid=1098 pidfd=5] Activating via systemd: service name='org.a11y.Bus' unit='at-spi-dbus-bus.service' requested by ':1.2' (uid=1000 pid=1166 comm="/home/voron/.KlipperScreen-env/bin/python /home/vo")
+2026-07-13T21:16:23+02:00 VoronBlue systemd[1061]: Starting at-spi-dbus-bus.service - Accessibility services bus...
+2026-07-13T21:16:23+02:00 VoronBlue dbus-daemon[1098]: [session uid=1000 pid=1098 pidfd=5] Successfully activated service 'org.a11y.Bus'
+2026-07-13T21:16:23+02:00 VoronBlue systemd[1061]: Started at-spi-dbus-bus.service - Accessibility services bus.
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,503 [functions.py:log_start] - --------------------KlipperScreen Log Start--------------------
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,504 [functions.py:log_start] - KlipperScreen Version: v0.4.7-126-g625fe79
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,504 [functions.py:log_start] - Python version: 3.13
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,756 [config.py:get_config_file_location] - Passed config (-c): .
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,757 [config.py:__init__] - Config path location: /home/voron/printer_data/config/KlipperScreen.conf
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,821 [config.py:log_config] - ===== Config File =====
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: =======================
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,823 [config.py:__init__] -
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: ====== Saved ======
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:24,824 [config.py:__init__] - Configured printers: [
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:   {
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:     "Printer": {
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:       "moonraker_host": "127.0.0.1",
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:       "moonraker_port": "7125",
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:       "moonraker_path": "",
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:       "moonraker_ssl": null,
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:       "moonraker_api_key": ""
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:     }
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]:   }
+2026-07-13T21:16:24+02:00 VoronBlue KlipperScreen-start.sh[1166]: ]
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,028 [config.py:create_translations] - Selected lang: system_lang OS lang: en_GB
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,028 [config.py:install_language] - Using lang en
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,051 [screen.py:__init__] - Display for xset: :0
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,053 [screen.py:__init__] - Screen 0: 800x480
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,053 [screen.py:__init__] - Monitors: 1 using number: 0
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,054 [screen.py:__init__] - Wayland: False Display name: :0
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,057 [screen.py:__init__] - Screen resolution: 800x480
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,324 [KlippyGtk.py:update_layout] - Font size: 17.8 (medium)
+2026-07-13T21:16:25+02:00 VoronBlue systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-07-13T21:16:25+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:25,831 [base_panel.py:battery_percentage] - Battery information not available.
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,164 [screen.py:set_dpms_timeout] - DPMS on :0 set to: 3600
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,165 [screen.py:set_screenblanking_timeout] - Blanking timeout: 3600
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,166 [screen.py:initial_connection] - Default printer: None
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,166 [screen.py:_remove_all_panels] - Removing all panels
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,257 [screen.py:_load_panel] - Loading panel: splash_screen
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,327 [screen.py:attach_panel] - Current panel hierarchy: splash_screen
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,337 [screen.py:set_titlebar_items] - set_titlebar_items
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,344 [screen.py:printer_initializing] - Initializing KlipperScreen
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,433 [screen.py:printer_initializing] - Connecting to Printer
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,434 [KlippyWebsocket.py:initial_connect] - Starting connection
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,434 [KlippyWebsocket.py:connect] - Attempting to connect
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,434 [KlippyWebsocket.py:connect] - Starting websocket thread
+2026-07-13T21:16:26+02:00 VoronBlue python[1039]: [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 127.0.0.1
+2026-07-13T21:16:26+02:00 VoronBlue python[1039]: [application.py:log_request()] - 101 GET /websocket?token= (127.0.0.1) [_TRUSTED_USER_] 6.90ms
+2026-07-13T21:16:26+02:00 VoronBlue python[1039]: [websockets.py:open()] - Websocket Opened: ID: 547780328960, Proxied: False, User Agent: , Host Name: 127.0.0.1
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,450 [_logging.py:info] - Websocket connected
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,460 [screen.py:set_dpms_timeout] - DPMS on :0 set to: 3600
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,461 [screen.py:set_screenblanking_timeout] - Blanking timeout: 3600
+2026-07-13T21:16:26+02:00 VoronBlue at-spi-bus-launcher[1212]: dbus-daemon[1212]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=1166 comm="/home/voron/.KlipperScreen-env/bin/python /home/vo")
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,482 [screen.py:printer_initializing] - Moonraker Connected
+2026-07-13T21:16:26+02:00 VoronBlue at-spi-bus-launcher[1212]: dbus-daemon[1212]: Successfully activated service 'org.a11y.atspi.Registry'
+2026-07-13T21:16:26+02:00 VoronBlue at-spi-bus-launcher[1237]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,529 [MoonrakerApi.py:identify_client] - Sending server.connection.identify
+2026-07-13T21:16:26+02:00 VoronBlue python[1039]: [websockets.py:_handle_identify()] - Websocket 547780328960 Client Identified - Name: KlipperScreen, Version: v0.4.7-126-g625fe79, Type: display
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,730 [screen.py:printer_initializing] - Initializing Klipper Connection
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,731 [printer.py:configure_cameras] - Cameras: []
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,973 [printer.py:log_counts] - Klipper version: v0.13.0-642-g77d5d942e
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,973 [printer.py:log_counts] - # Extruders: 1
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,973 [printer.py:log_counts] - # Temperature devices: 1
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,973 [printer.py:log_counts] - # Fans: 4
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,973 [printer.py:log_counts] - # Output pins: 0
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,973 [printer.py:log_counts] - # PWM tools: 0
+2026-07-13T21:16:26+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:26,973 [printer.py:log_counts] - # Leds: 0
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,235 [printer.py:change_state] - Changing state from 'disconnected' to 'error'
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,236 [printer.py:change_state] - Adding callback for state: error
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,240 [MoonrakerApi.py:object_subscription] - Sending printer.objects.subscribe
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,242 [files.py:set_gcodes_path] - Gcodes path: /home/voron/printer_data/gcodes
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,243 [screen.py:_finish_init] - Printer initialized
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,273 [screen.py:set_dpms_timeout] - DPMS on :0 set to: 3600
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,273 [screen.py:set_screenblanking_timeout] - Blanking timeout: 3600
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,273 [screen.py:show_panel] - Panel is already is in view
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,280 [screen.py:printer_initializing] - Klipper has encountered an error.
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: A FIRMWARE_RESTART may fix the issue.
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: Can not update MCU 'mcu' config as it is shutdown
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: Once the underlying issue is corrected, use the
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: "FIRMWARE_RESTART" command to reset the firmware, reload the
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: config, and restart the host software.
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: Error configuring printer
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,282 [screen.py:set_server_config] - Temperature store size: 1200
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,282 [screen.py:set_tempstore] - Moonraker tempstore not yet available
+2026-07-13T21:16:27+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:16:27,283 [printer.py:init_temp_store] - Temp store: ['extruder', 'heater_bed']
+2026-07-13T21:16:38+02:00 VoronBlue wpa_supplicant[664]: wlan0: WNM: Preferred List Available
+2026-07-13T21:16:39+02:00 VoronBlue wpa_supplicant[664]: wlan0: Trying to associate with e8:9c:25:d7:d8:04 (SSID='Drop it Like its Hotspot' freq=5500 MHz)
+2026-07-13T21:16:39+02:00 VoronBlue systemd-networkd[612]: wlan0: Lost carrier
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.0435] device (wlan0): supplicant interface state: completed -> associating
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.0436] device (p2p-dev-wlan0): supplicant management interface state: completed -> associating
+2026-07-13T21:16:39+02:00 VoronBlue systemd-networkd[612]: wlan0: Connected WiFi access point: Drop it Like its Hotspot (e8:9c:25:d7:d8:04)
+2026-07-13T21:16:39+02:00 VoronBlue wpa_supplicant[664]: wlan0: Associated with e8:9c:25:d7:d8:04
+2026-07-13T21:16:39+02:00 VoronBlue wpa_supplicant[664]: wlan0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+2026-07-13T21:16:39+02:00 VoronBlue wpa_supplicant[664]: wlan0: WPA: Key negotiation completed with e8:9c:25:d7:d8:04 [PTK=CCMP GTK=CCMP]
+2026-07-13T21:16:39+02:00 VoronBlue wpa_supplicant[664]: wlan0: CTRL-EVENT-CONNECTED - Connection to e8:9c:25:d7:d8:04 completed [id=0 id_str=]
+2026-07-13T21:16:39+02:00 VoronBlue wpa_supplicant[664]: bgscan simple: Failed to enable signal strength monitoring
+2026-07-13T21:16:39+02:00 VoronBlue systemd-networkd[612]: wlan0: Gained carrier
+2026-07-13T21:16:39+02:00 VoronBlue systemd-timesyncd[320]: Network configuration changed, trying to establish connection.
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.2227] device (wlan0): supplicant interface state: associating -> completed
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.2274] device (wlan0): ip:dhcp4: restarting
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.2278] dhcp4 (wlan0): canceled DHCP transaction
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.2278] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.2279] dhcp4 (wlan0): state changed no lease
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.2282] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+2026-07-13T21:16:39+02:00 VoronBlue NetworkManager[675]: <info>  [1783970199.2286] device (p2p-dev-wlan0): supplicant management interface state: associating -> completed
+2026-07-13T21:16:41+02:00 VoronBlue NetworkManager[675]: <info>  [1783970201.2467] dhcp4 (wlan0): state changed new lease, address=10.1.0.137, acd pending
+2026-07-13T21:16:41+02:00 VoronBlue NetworkManager[675]: <info>  [1783970201.2477] dhcp4 (wlan0): state changed new lease, address=10.1.0.137
+2026-07-13T21:16:41+02:00 VoronBlue dbus-daemon[625]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.6' (uid=0 pid=675 comm="/usr/sbin/NetworkManager --no-daemon")
+2026-07-13T21:16:41+02:00 VoronBlue systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+2026-07-13T21:16:41+02:00 VoronBlue dbus-daemon[625]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-07-13T21:16:41+02:00 VoronBlue systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-07-13T21:17:23+02:00 VoronBlue systemd-timesyncd[320]: Contacted time server 185.45.112.121:123 (0.debian.pool.ntp.org).
+2026-07-13T21:17:23+02:00 VoronBlue systemd-timesyncd[320]: Initial clock synchronization to Mon 2026-07-13 21:17:23.277635 CEST.
+2026-07-13T21:17:29+02:00 VoronBlue systemd[1]: crowsnest.service: Scheduled restart job, restart counter is at 1.
+2026-07-13T21:17:29+02:00 VoronBlue systemd[1]: Started crowsnest.service - crowsnest - Multi Webcam/Streamer Control Deamon.
+2026-07-13T21:17:30+02:00 VoronBlue systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-07-13T21:17:30+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] crowsnest - A webcam Service for multiple Cams and Stream Services.
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] Version: v5.0.5-1-g0d233f0
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] Prepare Startup ...
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] INFO: Host Information:
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       Distribution: Debian GNU/Linux 13 (trixie)
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       Release: MainsailOS release 3.0.0 (trixie)
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       Available CPU Cores: 4
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       Available Memory: 876612 kB
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       Diskspace (avail. / total): 104G / 117G
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] INFO: Found Streamer:
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       ustreamer: /usr/bin/ustreamer
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       spyglass: /usr/bin/spyglass
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       camera-streamer: /usr/bin/camera-streamer
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       [crowsnest]
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       log_level: verbose
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       rollover_on_start: false
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       no_proxy: false
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       [cam 1]
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       mode: ustreamer
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       port: 8080
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       device: /dev/video0
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       resolution: 640x480
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35]       max_fps: 15
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] INFO: Detect available Devices
+2026-07-13T21:17:35+02:00 VoronBlue python3[1264]: [13/07/26 21:17:35] ERROR: No usable Devices Found. Stopping
+2026-07-13T21:17:35+02:00 VoronBlue systemd[1]: crowsnest.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T21:17:35+02:00 VoronBlue systemd[1]: crowsnest.service: Failed with result 'exit-code'.
+2026-07-13T21:17:40+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:17:40+02:00 VoronBlue CRON[1278]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-07-13T21:17:40+02:00 VoronBlue CRON[1282]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+2026-07-13T21:17:40+02:00 VoronBlue CRON[1278]: pam_unix(cron:session): session closed for user root
+2026-07-13T21:17:45+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:17:55+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:18:05+02:00 VoronBlue KlipperScreen-start.sh[1166]: 20260713 21:18:05,376 [base_panel.py:battery_percentage] - Battery information not available.
+2026-07-13T21:18:05+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:18:05+02:00 VoronBlue systemd[1]: crowsnest.service: Scheduled restart job, restart counter is at 2.
+2026-07-13T21:18:05+02:00 VoronBlue systemd[1]: Started crowsnest.service - crowsnest - Multi Webcam/Streamer Control Deamon.
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] crowsnest - A webcam Service for multiple Cams and Stream Services.
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] Version: v5.0.5-1-g0d233f0
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] Prepare Startup ...
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] INFO: Host Information:
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       Distribution: Debian GNU/Linux 13 (trixie)
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       Release: MainsailOS release 3.0.0 (trixie)
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       Kernel: Linux 6.12.75+rpt-rpi-v8 aarch64
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       Available CPU Cores: 4
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       Available Memory: 876612 kB
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       Diskspace (avail. / total): 104G / 117G
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] INFO: Found Streamer:
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       ustreamer: /usr/bin/ustreamer
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       spyglass: /usr/bin/spyglass
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       camera-streamer: /usr/bin/camera-streamer
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] INFO: Print Configfile: '/home/voron/printer_data/config/crowsnest.conf'
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       [crowsnest]
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       log_level: verbose
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       rollover_on_start: false
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       no_proxy: false
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       [cam 1]
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       mode: ustreamer
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       port: 8080
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       device: /dev/video0
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       resolution: 640x480
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11]       max_fps: 15
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] INFO: Detect available Devices
+2026-07-13T21:18:11+02:00 VoronBlue python3[1298]: [13/07/26 21:18:11] ERROR: No usable Devices Found. Stopping
+2026-07-13T21:18:11+02:00 VoronBlue systemd[1]: crowsnest.service: Main process exited, code=exited, status=1/FAILURE
+2026-07-13T21:18:11+02:00 VoronBlue systemd[1]: crowsnest.service: Failed with result 'exit-code'.
+2026-07-13T21:18:15+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:18:20+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:18:30+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:18:40+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:18:41+02:00 VoronBlue systemd[1]: crowsnest.service: Scheduled restart job, restart counter is at 3.
+2026-07-13T21:18:41+02:00 VoronBlue systemd[1]: crowsnest.service: Start request repeated too quickly.
+2026-07-13T21:18:41+02:00 VoronBlue systemd[1]: crowsnest.service: Failed with result 'exit-code'.
+2026-07-13T21:18:41+02:00 VoronBlue systemd[1]: Failed to start crowsnest.service - crowsnest - Multi Webcam/Streamer Control Deamon.
+2026-07-13T21:18:50+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:19:40+02:00 VoronBlue wpa_supplicant[664]: wlan0: WPA: Group rekeying completed with e8:9c:25:d7:d8:04 [GTK=CCMP]
+2026-07-13T21:19:40+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:19:50+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:19:55+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:19:59+02:00 VoronBlue sshd-session[1373]: Accepted password for voron from 10.1.1.217 port 52123 ssh2
+2026-07-13T21:19:59+02:00 VoronBlue sshd-session[1373]: pam_unix(sshd:session): session opened for user voron(uid=1000) by voron(uid=0)
+2026-07-13T21:19:59+02:00 VoronBlue systemd-logind[636]: New session 3 of user voron.
+2026-07-13T21:19:59+02:00 VoronBlue systemd[1]: Started session-3.scope - Session 3 of User voron.
+2026-07-13T21:20:00+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:20:06+02:00 VoronBlue sudo[1405]:    voron : TTY=pts/1 ; PWD=/home/voron ; USER=root ; COMMAND=/bin/bash
+2026-07-13T21:20:06+02:00 VoronBlue sudo[1405]: pam_unix(sudo:session): session opened for user root(uid=0) by voron(uid=1000)
+2026-07-13T21:20:10+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:20:20+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network
+2026-07-13T21:20:55+02:00 VoronBlue wpa_supplicant[664]: RRM: Ignoring radio measurement request: Not RRM network

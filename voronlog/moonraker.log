@@ -1,0 +1,2416 @@
+-------------------- Log Start | Mon Jul 13 15:49:16 2026 --------------------
+platform: Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41
+data_path: /home/voron/printer_data
+is_default_data_path: False
+config_file: /home/voron/printer_data/config/moonraker.conf
+backup_config: None
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: True
+instance_uuid: 23242515760f49fd84889e50d3668107
+unix_socket_path: /home/voron/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.10.0-19-g1ed102e
+git_branch: master
+git_remote: origin
+git_repo_url: https://github.com/Arksine/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/voron/printer_data/logs/moonraker.log
+python_version: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+launch_args: /home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/__main__.py
+msgspec_enabled: True
+uvloop_enabled: True
+2026-07-13 17:49:16,152 [confighelper.py:read_file()] - Configuration File '/home/voron/printer_data/config/moonraker.conf' parsed, total size: 2249 B
+2026-07-13 17:49:16,153 [server.py:add_log_rollover_item()] - 
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+max_upload_size = 1024
+klippy_uds_address = ~/printer_data/comms/klippy.sock
+
+[file_manager]
+enable_object_processing = False
+
+[authorization]
+cors_domains = 
+	https://my.mainsail.xyz
+	http://my.mainsail.xyz
+	http://*.local
+	http://*.lan
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+
+[octoprint_compat]
+
+[history]
+
+[announcements]
+subscriptions = 
+	mainsail
+
+[update_manager]
+refresh_interval = 168
+enable_auto_refresh = True
+
+[update_manager mainsail]
+type = web
+channel = stable
+repo = mainsail-crew/mainsail
+path = ~/mainsail
+
+[update_manager mainsail-config]
+type = git_repo
+primary_branch = master
+path = ~/mainsail-config
+origin = https://github.com/mainsail-crew/mainsail-config.git
+managed_services = klipper
+
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+primary_branch = v5
+managed_services = crowsnest
+system_dependencies = system-dependencies.json
+virtualenv = ~/crowsnest-env
+requirements = requirements.txt
+
+[update_manager sonar]
+type = git_repo
+path = ~/sonar
+origin = https://github.com/mainsail-crew/sonar.git
+primary_branch = main
+managed_services = sonar
+system_dependencies = resources/system-dependencies.json
+
+#################################################################
+All Configuration Files:
+/home/voron/printer_data/config/moonraker.conf
+#################################################################
+2026-07-13 17:49:17,000 [server.py:load_component()] - Component (secrets) loaded
+2026-07-13 17:49:17,050 [server.py:load_component()] - Component (template) loaded
+2026-07-13 17:49:17,061 [server.py:load_component()] - Component (klippy_connection) loaded
+2026-07-13 17:49:20,505 [application.py:__init__()] - Detected Tornado Version 6.5.5
+2026-07-13 17:49:20,508 [server.py:load_component()] - Component (application) loaded
+2026-07-13 17:49:20,700 [server.py:load_component()] - Component (websockets) loaded
+2026-07-13 17:49:21,145 [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.46.1
+2026-07-13 17:49:22,985 [server.py:add_log_rollover_item()] - Created default SQL table namespace_store
+2026-07-13 17:49:23,048 [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 0
+2026-07-13 17:49:23,206 [server.py:load_component()] - Component (database) loaded
+2026-07-13 17:49:23,483 [server.py:load_component()] - Component (dbus_manager) loaded
+-------------------- Log Start | Mon Jul 13 15:49:56 2026 --------------------
+platform: Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41
+data_path: /home/voron/printer_data
+is_default_data_path: False
+config_file: /home/voron/printer_data/config/moonraker.conf
+backup_config: None
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: True
+instance_uuid: 23242515760f49fd84889e50d3668107
+unix_socket_path: /home/voron/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.10.0-19-g1ed102e
+git_branch: master
+git_remote: origin
+git_repo_url: https://github.com/Arksine/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/voron/printer_data/logs/moonraker.log
+python_version: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+launch_args: /home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/__main__.py
+msgspec_enabled: True
+uvloop_enabled: True
+2026-07-13 17:49:56,247 [confighelper.py:read_file()] - Configuration File '/home/voron/printer_data/config/moonraker.conf' parsed, total size: 2249 B
+2026-07-13 17:49:56,248 [server.py:add_log_rollover_item()] - 
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+max_upload_size = 1024
+klippy_uds_address = ~/printer_data/comms/klippy.sock
+
+[file_manager]
+enable_object_processing = False
+
+[authorization]
+cors_domains = 
+	https://my.mainsail.xyz
+	http://my.mainsail.xyz
+	http://*.local
+	http://*.lan
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+
+[octoprint_compat]
+
+[history]
+
+[announcements]
+subscriptions = 
+	mainsail
+
+[update_manager]
+refresh_interval = 168
+enable_auto_refresh = True
+
+[update_manager mainsail]
+type = web
+channel = stable
+repo = mainsail-crew/mainsail
+path = ~/mainsail
+
+[update_manager mainsail-config]
+type = git_repo
+primary_branch = master
+path = ~/mainsail-config
+origin = https://github.com/mainsail-crew/mainsail-config.git
+managed_services = klipper
+
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+primary_branch = v5
+managed_services = crowsnest
+system_dependencies = system-dependencies.json
+virtualenv = ~/crowsnest-env
+requirements = requirements.txt
+
+[update_manager sonar]
+type = git_repo
+path = ~/sonar
+origin = https://github.com/mainsail-crew/sonar.git
+primary_branch = main
+managed_services = sonar
+system_dependencies = resources/system-dependencies.json
+
+#################################################################
+All Configuration Files:
+/home/voron/printer_data/config/moonraker.conf
+#################################################################
+2026-07-13 17:49:56,482 [server.py:load_component()] - Component (secrets) loaded
+2026-07-13 17:49:56,496 [server.py:load_component()] - Component (template) loaded
+2026-07-13 17:49:56,506 [server.py:load_component()] - Component (klippy_connection) loaded
+2026-07-13 17:49:58,446 [application.py:__init__()] - Detected Tornado Version 6.5.5
+2026-07-13 17:49:58,449 [server.py:load_component()] - Component (application) loaded
+2026-07-13 17:49:58,497 [server.py:load_component()] - Component (websockets) loaded
+2026-07-13 17:49:58,602 [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.46.1
+2026-07-13 17:49:58,605 [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 0
+2026-07-13 17:49:58,609 [server.py:load_component()] - Component (database) loaded
+2026-07-13 17:49:58,891 [server.py:load_component()] - Component (dbus_manager) loaded
+2026-07-13 17:49:59,160 [file_manager.py:__init__()] - Using File System Observer: inotify
+2026-07-13 17:49:59,238 [server.py:load_component()] - Component (file_manager) loaded
+2026-07-13 17:49:59,405 [database.py:register_table()] - Creating table authorized_users...
+2026-07-13 17:49:59,509 [authorization.py:__init__()] - Authorization Configuration Loaded
+Trusted Clients:
+10.0.0.0/8
+127.0.0.0/8
+169.254.0.0/16
+172.16.0.0/12
+192.168.0.0/16
+fe80::/10
+::1/128
+CORS Domains:
+https://my\.mainsail\.xyz
+http://my\.mainsail\.xyz
+http://.*\.local
+http://.*\.lan
+2026-07-13 17:49:59,513 [server.py:load_component()] - Component (authorization) loaded
+2026-07-13 17:49:59,537 [server.py:load_component()] - Component (klippy_apis) loaded
+2026-07-13 17:50:00,173 [server.py:add_log_rollover_item()] - 
+System Info:
+
+***python***
+  version: (3, 13, 5, 'final', 0)
+  version_string: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+
+***cpu_info***
+  cpu_count: 4
+  bits: 64bit
+  processor: aarch64
+  cpu_desc: 
+  serial_number: cc36b433
+  hardware_desc: 
+  model: Raspberry Pi 3 Model B Plus Rev 1.3
+  total_memory: 876612
+  memory_units: kB
+
+***sd_info***
+  manufacturer_id: 03
+  manufacturer: Sandisk
+  oem_id: 5344
+  product_name: SM128
+  product_revision: 8.7
+  serial_number: ad7eaf47
+  manufacturer_date: 1/2026
+  capacity: 119.2 GiB
+  total_bytes: 127999672320
+
+***distribution***
+  name: Debian GNU/Linux 13 (trixie)
+  id: debian
+  version: 13
+  version_parts: {'major': '13', 'minor': '', 'build_number': ''}
+  like: 
+  codename: trixie
+  release_info: {'name': 'MainsailOS', 'version_id': '3.0.0', 'codename': 'trixie', 'id': 'mainsailos'}
+  kernel_version: 6.12.75+rpt-rpi-v8
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+2026-07-13 17:50:00,199 [server.py:load_component()] - Component (shell_command) loaded
+2026-07-13 17:50:00,199 [machine.py:__init__()] - Using System Provider: systemd_dbus
+2026-07-13 17:50:01,213 [server.py:add_log_rollover_item()] - Found libcamera Python module, version: v0.7.0+rpt20260205
+2026-07-13 17:50:01,214 [server.py:load_component()] - Component (machine) loaded
+2026-07-13 17:50:01,236 [server.py:load_component()] - Component (data_store) loaded
+2026-07-13 17:50:01,267 [proc_stats.py:__init__()] - Detected 'vcgencmd', throttle checking enabled
+2026-07-13 17:50:01,268 [proc_stats.py:_get_cpu_thermal_file()] - Monitoring temperature for Raspberry Pi CPU
+2026-07-13 17:50:01,270 [server.py:load_component()] - Component (proc_stats) loaded
+2026-07-13 17:50:01,282 [server.py:load_component()] - Component (job_state) loaded
+2026-07-13 17:50:01,317 [server.py:load_component()] - Component (job_queue) loaded
+2026-07-13 17:50:01,366 [database.py:register_table()] - Creating table job_history...
+2026-07-13 17:50:01,646 [database.py:register_table()] - Creating table job_totals...
+2026-07-13 17:50:01,738 [history.py:migrate()] - Migrating history totals from moonraker namespace...
+2026-07-13 17:50:01,825 [server.py:load_component()] - Component (history) loaded
+2026-07-13 17:50:01,910 [server.py:load_component()] - Component (http_client) loaded
+2026-07-13 17:50:02,027 [server.py:load_component()] - Component (announcements) loaded
+2026-07-13 17:50:02,063 [server.py:load_component()] - Component (webcam) loaded
+2026-07-13 17:50:02,087 [server.py:load_component()] - Component (extensions) loaded
+2026-07-13 17:50:02,110 [server.py:load_component()] - Component (octoprint_compat) loaded
+2026-07-13 17:50:02,623 [base_deploy.py:log_info()] - Git Repo moonraker: Detected virtualenv: /home/voron/moonraker-env
+2026-07-13 17:50:02,629 [base_deploy.py:log_info()] - Git Repo klipper: Detected virtualenv: /home/voron/klippy-env
+2026-07-13 17:50:02,646 [base_deploy.py:log_info()] - Git Repo crowsnest: Detected virtualenv: /home/voron/crowsnest-env
+2026-07-13 17:50:02,664 [server.py:load_component()] - Component (update_manager) loaded
+2026-07-13 17:50:02,665 [server.py:_initialize_component()] - Performing Component Post Init: [database]
+2026-07-13 17:50:02,734 [server.py:_initialize_component()] - Performing Component Post Init: [dbus_manager]
+2026-07-13 17:50:03,327 [server.py:_initialize_component()] - Performing Component Post Init: [authorization]
+2026-07-13 17:50:03,329 [server.py:_initialize_component()] - Performing Component Post Init: [machine]
+2026-07-13 17:50:03,331 [machine.py:update_usb_ids()] - Fetching latest usb.ids file...
+2026-07-13 17:50:03,400 [machine.py:validation_init()] - Installation version in database up to date
+2026-07-13 17:50:03,929 [machine.py:check_virt_status()] - No Virtualization Detected
+2026-07-13 17:50:03,955 [machine.py:_find_public_ip()] - Detected Local IP: 10.1.0.137
+2026-07-13 17:50:03,957 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 17:50:04,032 [server.py:add_log_rollover_item()] - 
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['network-online.target', 'system.slice', 'sysinit.target']
+**After=['systemd-journald.socket', 'basic.target', 'network-online.target', 'klipper.service', 'system.slice', 'sysinit.target']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/voron/printer_data/systemd/moonraker.env
+**ExecStart=/home/voron/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=voron
+2026-07-13 17:50:04,033 [server.py:_initialize_component()] - Performing Component Post Init: [proc_stats]
+2026-07-13 17:50:04,033 [server.py:_initialize_component()] - Performing Component Post Init: [history]
+2026-07-13 17:50:04,042 [server.py:_initialize_component()] - Performing Component Post Init: [announcements]
+2026-07-13 17:50:04,072 [server.py:_initialize_component()] - Performing Component Post Init: [webcam]
+2026-07-13 17:50:04,073 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 17:50:04,077 [server.py:_initialize_component()] - Performing Component Post Init: [klippy_connection]
+2026-07-13 17:50:04,078 [server.py:_initialize_component()] - Performing Component Post Init: [update_manager]
+2026-07-13 17:50:05,103 [machine.py:update_usb_ids()] - Writing usb.ids file...
+2026-07-13 17:50:05,474 [base_deploy.py:log_info()] - PackageDeploy: PackageKit Provider Configured
+2026-07-13 17:50:05,581 [confighelper.py:create_backup()] - Backing up last working configuration to '/home/voron/printer_data/config/.moonraker.conf.bkp'
+2026-07-13 17:50:05,587 [extensions.py:start_unix_server()] - Creating Unix Domain Socket at '/home/voron/printer_data/comms/moonraker.sock'
+2026-07-13 17:50:05,591 [server.py:start_server()] - Starting Moonraker on (0.0.0.0, 7125), Hostname: VoronBlue
+2026-07-13 17:50:05,595 [application.py:listen()] - SSL Certificate/Key not configured, aborting HTTPS Server startup
+2026-07-13 17:50:18,349 [base_deploy.py:log_info()] - PackageKit: Detected 0 package updates:
+
+2026-07-13 17:50:18,395 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker status --porcelain -b) successfully finished
+2026-07-13 17:50:18,425 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker branch --list --no-color) successfully finished
+2026-07-13 17:50:18,477 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker remote get-url origin) successfully finished
+2026-07-13 17:50:19,941 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker fetch origin --prune --progress) successfully finished
+2026-07-13 17:50:19,976 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker merge-base --is-ancestor HEAD origin/master) successfully finished
+2026-07-13 17:50:20,002 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker rev-parse HEAD) successfully finished
+2026-07-13 17:50:20,033 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker describe --always --tags --long --dirty --abbrev=8) successfully finished
+2026-07-13 17:50:20,063 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker rev-parse origin/master) successfully finished
+2026-07-13 17:50:20,092 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker describe origin/master --always --tags --long --abbrev=8) successfully finished
+2026-07-13 17:50:20,121 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker rev-list HEAD..d5ee17128bb88434aacdab90c2e9e990e2b64e4a --count) successfully finished
+2026-07-13 17:50:20,157 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker log 1ed102edfb34906115bfeb02712d4c839b93a7a9..origin/master --format="sha:%H%x1Dauthor:%an%x1Ddate:%ct%x1Dsubject:%s%x1Dmessage:%b%x1E" --max-count=100) successfully finished
+2026-07-13 17:50:20,272 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/moonraker for-each-ref --count=100 --sort='-creatordate' --contains=HEAD --merged=origin/master --format='%(if)%(*objecttype)%(then)%(*objecttype) %(*objectname)%(else)%(objecttype) %(objectname)%(end) %(refname)' 'refs/tags') successfully finished
+2026-07-13 17:50:20,273 [git_deploy.py:log_repo_info()] - Git Repo moonraker Detected:
+Owner: Arksine
+Repository Name: moonraker
+Path: /home/voron/moonraker
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Arksine/moonraker.git
+Recovery URL: https://github.com/Arksine/moonraker.git
+Current Commit SHA: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Upstream Commit SHA: d5ee17128bb88434aacdab90c2e9e990e2b64e4a
+Current Version: v0.10.0-19-g1ed102ed
+Upstream Version: v0.10.0-31-gd5ee1712
+Rollback Commit: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Rollback Branch: master
+Rollback Version: v0.10.0-19-g1ed102ed
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 12
+Diverged: False
+Pinned Commit: None
+Repo Warnings:
+  Repo has untracked source files: ['moonraker/components/timelapse.py']
+2026-07-13 17:50:20,274 [base_deploy.py:log_info()] - Git Repo moonraker: Channel: dev
+2026-07-13 17:50:20,274 [base_deploy.py:log_info()] - Git Repo moonraker: Validity check for git repo passed
+2026-07-13 17:50:20,333 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper status --porcelain -b) successfully finished
+2026-07-13 17:50:20,361 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper branch --list --no-color) successfully finished
+2026-07-13 17:50:20,415 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper remote get-url origin) successfully finished
+2026-07-13 17:50:35,750 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper fetch origin --prune --progress) successfully finished
+2026-07-13 17:50:35,782 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper merge-base --is-ancestor HEAD origin/master) successfully finished
+2026-07-13 17:50:35,813 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper rev-parse HEAD) successfully finished
+2026-07-13 17:50:36,063 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper describe --always --tags --long --dirty --abbrev=8) successfully finished
+2026-07-13 17:50:36,095 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper rev-parse origin/master) successfully finished
+2026-07-13 17:50:36,331 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper describe origin/master --always --tags --long --abbrev=8) successfully finished
+2026-07-13 17:50:36,368 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper rev-list HEAD..f604aeeea3398b70df0456851931f955d981cfc4 --count) successfully finished
+2026-07-13 17:50:36,407 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper log 77d5d942ed2fb6d3f688114f68d236ccd391bda7..origin/master --format="sha:%H%x1Dauthor:%an%x1Ddate:%ct%x1Dsubject:%s%x1Dmessage:%b%x1E" --max-count=100) successfully finished
+2026-07-13 17:50:36,660 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/klipper for-each-ref --count=100 --sort='-creatordate' --contains=HEAD --merged=origin/master --format='%(if)%(*objecttype)%(then)%(*objecttype) %(*objectname)%(else)%(objecttype) %(objectname)%(end) %(refname)' 'refs/tags') successfully finished
+2026-07-13 17:50:36,661 [git_deploy.py:log_repo_info()] - Git Repo klipper Detected:
+Owner: Klipper3d
+Repository Name: klipper
+Path: /home/voron/klipper
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Klipper3d/klipper.git
+Recovery URL: https://github.com/Klipper3d/klipper.git
+Current Commit SHA: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Upstream Commit SHA: f604aeeea3398b70df0456851931f955d981cfc4
+Current Version: v0.13.0-642-g77d5d942
+Upstream Version: v0.13.0-707-gf604aeee
+Rollback Commit: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Rollback Branch: master
+Rollback Version: v0.13.0-642-g77d5d942
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 65
+Diverged: False
+Pinned Commit: None
+2026-07-13 17:50:36,662 [base_deploy.py:log_info()] - Git Repo klipper: Channel: dev
+2026-07-13 17:50:36,662 [base_deploy.py:log_info()] - Git Repo klipper: Validity check for git repo passed
+2026-07-13 17:50:36,953 [base_deploy.py:log_info()] - Web Client mainsail: Detected
+Repo: mainsail-crew/mainsail
+Channel: stable
+Path: /home/voron/mainsail
+Local Version: v2.17.0
+Remote Version: v2.18.2
+Valid: True
+Fallback Detected: False
+Pre-release: False
+Download Url: https://github.com/mainsail-crew/mainsail/releases/download/v2.18.2/mainsail.zip
+Download Size: 3133520
+Content Type: application/zip
+Rollback Version: v2.17.0
+Rollback Repo: mainsail-crew/mainsail
+2026-07-13 17:50:37,143 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config status --porcelain -b) successfully finished
+2026-07-13 17:50:37,175 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config branch --list --no-color) successfully finished
+2026-07-13 17:50:37,239 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config remote get-url origin) successfully finished
+2026-07-13 17:50:38,109 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config fetch origin --prune --progress) successfully finished
+2026-07-13 17:50:38,137 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config merge-base --is-ancestor HEAD origin/master) successfully finished
+2026-07-13 17:50:38,167 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config rev-parse HEAD) successfully finished
+2026-07-13 17:50:38,198 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config describe --always --tags --long --dirty --abbrev=8) successfully finished
+2026-07-13 17:50:38,224 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config rev-parse origin/master) successfully finished
+2026-07-13 17:50:38,254 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config describe origin/master --always --tags --long --abbrev=8) successfully finished
+2026-07-13 17:50:38,282 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/mainsail-config rev-list HEAD..ff3869a621db17ce3ef660adbbd3fa321995ac42 --count) successfully finished
+2026-07-13 17:50:38,285 [git_deploy.py:log_repo_info()] - Git Repo mainsail-config Detected:
+Owner: mainsail-crew
+Repository Name: mainsail-config
+Path: /home/voron/mainsail-config
+Remote: origin
+Branch: master
+Remote URL: https://github.com/mainsail-crew/mainsail-config.git
+Recovery URL: https://github.com/mainsail-crew/mainsail-config.git
+Current Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Upstream Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Current Version: v1.2.1-1-gff3869a6
+Upstream Version: v1.2.1-1-gff3869a6
+Rollback Commit: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Rollback Branch: master
+Rollback Version: v1.2.1-1-gff3869a6
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 17:50:38,285 [base_deploy.py:log_info()] - Git Repo mainsail-config: Channel: dev
+2026-07-13 17:50:38,285 [base_deploy.py:log_info()] - Git Repo mainsail-config: Validity check for git repo passed
+2026-07-13 17:50:38,406 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest status --porcelain -b) successfully finished
+2026-07-13 17:50:38,434 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest branch --list --no-color) successfully finished
+2026-07-13 17:50:38,484 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest remote get-url origin) successfully finished
+2026-07-13 17:50:39,661 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest fetch origin --prune --progress) successfully finished
+2026-07-13 17:50:39,692 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest merge-base --is-ancestor HEAD origin/v5) successfully finished
+2026-07-13 17:50:39,718 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest rev-parse HEAD) successfully finished
+2026-07-13 17:50:39,754 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest describe --always --tags --long --dirty --abbrev=8) successfully finished
+2026-07-13 17:50:39,780 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest rev-parse origin/v5) successfully finished
+2026-07-13 17:50:39,817 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest describe origin/v5 --always --tags --long --abbrev=8) successfully finished
+2026-07-13 17:50:39,846 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest rev-list HEAD..f92045ac36ab42c9d3770251dcffbaabc6e1fdf2 --count) successfully finished
+2026-07-13 17:50:39,875 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest log 0d233f0580a7d2d088ce43f6185a28ca7d642de1..origin/v5 --format="sha:%H%x1Dauthor:%an%x1Ddate:%ct%x1Dsubject:%s%x1Dmessage:%b%x1E" --max-count=100) successfully finished
+2026-07-13 17:50:39,934 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/crowsnest for-each-ref --count=100 --sort='-creatordate' --contains=HEAD --merged=origin/v5 --format='%(if)%(*objecttype)%(then)%(*objecttype) %(*objectname)%(else)%(objecttype) %(objectname)%(end) %(refname)' 'refs/tags') successfully finished
+2026-07-13 17:50:39,936 [git_deploy.py:log_repo_info()] - Git Repo crowsnest Detected:
+Owner: mainsail-crew
+Repository Name: crowsnest
+Path: /home/voron/crowsnest
+Remote: origin
+Branch: v5
+Remote URL: https://github.com/mainsail-crew/crowsnest.git
+Recovery URL: https://github.com/mainsail-crew/crowsnest.git
+Current Commit SHA: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Upstream Commit SHA: f92045ac36ab42c9d3770251dcffbaabc6e1fdf2
+Current Version: v5.0.5-1-g0d233f05
+Upstream Version: v5.0.9-1-gf92045ac
+Rollback Commit: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Rollback Branch: v5
+Rollback Version: v5.0.5-1-g0d233f05
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 8
+Diverged: False
+Pinned Commit: None
+2026-07-13 17:50:39,936 [base_deploy.py:log_info()] - Git Repo crowsnest: Channel: dev
+2026-07-13 17:50:39,936 [base_deploy.py:log_info()] - Git Repo crowsnest: Validity check for git repo passed
+2026-07-13 17:50:40,034 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar status --porcelain -b) successfully finished
+2026-07-13 17:50:40,060 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar branch --list --no-color) successfully finished
+2026-07-13 17:50:40,112 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar remote get-url origin) successfully finished
+2026-07-13 17:50:40,950 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar fetch origin --prune --progress) successfully finished
+2026-07-13 17:50:40,981 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar merge-base --is-ancestor HEAD origin/main) successfully finished
+2026-07-13 17:50:41,007 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar rev-parse HEAD) successfully finished
+2026-07-13 17:50:41,037 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar describe --always --tags --long --dirty --abbrev=8) successfully finished
+2026-07-13 17:50:41,064 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar rev-parse origin/main) successfully finished
+2026-07-13 17:50:41,093 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar describe origin/main --always --tags --long --abbrev=8) successfully finished
+2026-07-13 17:50:41,120 [shell_command.py:_check_proc_success()] - Command (git -C /home/voron/sonar rev-list HEAD..0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45 --count) successfully finished
+2026-07-13 17:50:41,121 [git_deploy.py:log_repo_info()] - Git Repo sonar Detected:
+Owner: mainsail-crew
+Repository Name: sonar
+Path: /home/voron/sonar
+Remote: origin
+Branch: main
+Remote URL: https://github.com/mainsail-crew/sonar.git
+Recovery URL: https://github.com/mainsail-crew/sonar.git
+Current Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Upstream Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Current Version: v0.2.0-1-g0d1d7c89
+Upstream Version: v0.2.0-1-g0d1d7c89
+Rollback Commit: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Rollback Branch: main
+Rollback Version: v0.2.0-1-g0d1d7c89
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 17:50:41,121 [base_deploy.py:log_info()] - Git Repo sonar: Channel: dev
+2026-07-13 17:50:41,121 [base_deploy.py:log_info()] - Git Repo sonar: Validity check for git repo passed
+2026-07-13 17:50:52,567 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13 17:50:52,642 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', 'system.slice', '-.mount']
+**After=['sysinit.target', 'network-online.target', '-.mount', 'system.slice', 'systemd-journald.socket', 'basic.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 17:50:52,895 [server.py:add_log_rollover_item()] - Klipper Version: v0.13.0-642-g77d5d942e
+2026-07-13 17:50:52,911 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13 17:50:52,913 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13 17:50:52,915 [klippy_connection.py:_check_ready()] - 
+Unable to open config file /home/voron/printer_data/config/printer.cfg
+
+Once the underlying issue is corrected, use the "RESTART"
+command to reload the config and restart the host software.
+Printer is halted
+
+2026-07-13 17:52:18,735 [machine.py:_parse_network_interfaces()] - Error processing network update
+Traceback (most recent call last):
+  File "/home/voron/moonraker/moonraker/components/machine.py", line 674, in _parse_network_interfaces
+    resp = await self.addr_cmd.run_with_response(log_complete=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/voron/moonraker/moonraker/components/shell_command.py", line 278, in run_with_response
+    raise ShellCommandError(
+        f"Error running shell command: '{self.name}'",
+        self.return_code, stdout, stderr)
+moonraker.components.shell_command.ShellCommandError: Error running shell command: 'ip -json -det address'
+2026-07-13 17:53:59,816 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 10.1.1.217
+2026-07-13 17:53:59,821 [application.py:log_request()] - 101 GET /websocket (10.1.1.217) [_TRUSTED_USER_] 8.35ms
+2026-07-13 17:53:59,822 [websockets.py:open()] - Websocket Opened: ID: 547702819536, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0, Host Name: 10.1.0.137
+2026-07-13 17:53:59,843 [websockets.py:_handle_identify()] - Websocket 547702819536 Client Identified - Name: mainsail, Version: 2.18.2, Type: web
+2026-07-13 17:54:00,112 [application.py:log_request()] - 404 GET /server/files/config/.theme/default.json?time=1783958041615 (10.1.1.217) [_TRUSTED_USER_] 40.63ms
+2026-07-13 17:54:00,122 [application.py:log_request()] - 404 GET /server/files/config/.theme/maintenance.json?time=1783958041615 (10.1.1.217) [_TRUSTED_USER_] 6.93ms
+2026-07-13 17:54:28,224 [application.py:log_request()] - 404 GET /server/files/config/printer-20260712_015050.cfg?1783958069764 (10.1.1.217) [_TRUSTED_USER_] 7.93ms
+2026-07-13 17:54:29,766 [application.py:log_request()] - 404 GET /server/files/config/printer-20260712_015050.cfg?1783958071307 (10.1.1.217) [_TRUSTED_USER_] 6.35ms
+2026-07-13 17:55:00,656 [application.py:log_request()] - 404 GET /server/files/config/onlyfans.cfg?1783958102199 (10.1.1.217) [_TRUSTED_USER_] 7.75ms
+2026-07-13 17:55:02,473 [application.py:log_request()] - 404 GET /server/files/config/onlyfans.cfg?1783958104018 (10.1.1.217) [_TRUSTED_USER_] 5.99ms
+2026-07-13 17:55:04,729 [websockets.py:on_close()] - Websocket Closed: ID: 547702819536 Close Code: 1001, Close Reason: None, Pong Time Elapsed: 4.89
+2026-07-13 17:55:05,417 [application.py:log_request()] - 101 GET /websocket (10.1.1.217) [_TRUSTED_USER_] 2.89ms
+2026-07-13 17:55:05,418 [websockets.py:open()] - Websocket Opened: ID: 547702926672, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0, Host Name: 10.1.0.137
+2026-07-13 17:55:05,428 [websockets.py:_handle_identify()] - Websocket 547702926672 Client Identified - Name: mainsail, Version: 2.17.0, Type: web
+2026-07-13 17:55:08,267 [server.py:add_log_rollover_item()] - CPU Throttled Flags: ['Previously Temperature Limited']
+2026-07-13 17:55:21,036 [websockets.py:on_close()] - Websocket Closed: ID: 547702926672 Close Code: 1001, Close Reason: None, Pong Time Elapsed: 5.61
+2026-07-13 17:55:21,618 [application.py:log_request()] - 101 GET /websocket (10.1.1.217) [_TRUSTED_USER_] 2.85ms
+2026-07-13 17:55:21,619 [websockets.py:open()] - Websocket Opened: ID: 547702926672, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0, Host Name: 10.1.0.137
+2026-07-13 17:55:21,627 [websockets.py:_handle_identify()] - Websocket 547702926672 Client Identified - Name: mainsail, Version: 2.17.0, Type: web
+2026-07-13 17:55:38,388 [server.py:add_log_rollover_item()] - CPU Throttled Flags: ['Temperature Limit Active', 'Previously Temperature Limited']
+2026-07-13 18:01:43,102 [server.py:_handle_term_signal()] - Exiting with signal SIGTERM
+2026-07-13 18:01:43,221 [websockets.py:on_close()] - Websocket Closed: ID: 547702926672 Close Code: 1001, Close Reason: Server Shutdown, Pong Time Elapsed: 1.56
+2026-07-13 18:01:43,227 [klippy_connection.py:_on_connection_closed()] - Klippy Connection Removed
+2026-07-13 18:01:43,433 [server.py:main()] - Server Shutdown
+-------------------- Log Start | Mon Jul 13 16:02:18 2026 --------------------
+platform: Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41
+data_path: /home/voron/printer_data
+is_default_data_path: False
+config_file: /home/voron/printer_data/config/moonraker.conf
+backup_config: /home/voron/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: True
+instance_uuid: 23242515760f49fd84889e50d3668107
+unix_socket_path: /home/voron/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.10.0-19-g1ed102e
+git_branch: master
+git_remote: origin
+git_repo_url: https://github.com/Arksine/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/voron/printer_data/logs/moonraker.log
+python_version: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+launch_args: /home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/__main__.py
+msgspec_enabled: True
+uvloop_enabled: True
+2026-07-13 18:02:18,614 [confighelper.py:read_file()] - Configuration File '/home/voron/printer_data/config/moonraker.conf' parsed, total size: 2249 B
+2026-07-13 18:02:18,615 [server.py:add_log_rollover_item()] - 
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+max_upload_size = 1024
+klippy_uds_address = ~/printer_data/comms/klippy.sock
+
+[file_manager]
+enable_object_processing = False
+
+[authorization]
+cors_domains = 
+	https://my.mainsail.xyz
+	http://my.mainsail.xyz
+	http://*.local
+	http://*.lan
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+
+[octoprint_compat]
+
+[history]
+
+[announcements]
+subscriptions = 
+	mainsail
+
+[update_manager]
+refresh_interval = 168
+enable_auto_refresh = True
+
+[update_manager mainsail]
+type = web
+channel = stable
+repo = mainsail-crew/mainsail
+path = ~/mainsail
+
+[update_manager mainsail-config]
+type = git_repo
+primary_branch = master
+path = ~/mainsail-config
+origin = https://github.com/mainsail-crew/mainsail-config.git
+managed_services = klipper
+
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+primary_branch = v5
+managed_services = crowsnest
+system_dependencies = system-dependencies.json
+virtualenv = ~/crowsnest-env
+requirements = requirements.txt
+
+[update_manager sonar]
+type = git_repo
+path = ~/sonar
+origin = https://github.com/mainsail-crew/sonar.git
+primary_branch = main
+managed_services = sonar
+system_dependencies = resources/system-dependencies.json
+
+#################################################################
+All Configuration Files:
+/home/voron/printer_data/config/moonraker.conf
+#################################################################
+2026-07-13 18:02:19,126 [server.py:load_component()] - Component (secrets) loaded
+2026-07-13 18:02:19,149 [server.py:load_component()] - Component (template) loaded
+2026-07-13 18:02:19,161 [server.py:load_component()] - Component (klippy_connection) loaded
+2026-07-13 18:02:22,309 [application.py:__init__()] - Detected Tornado Version 6.5.5
+2026-07-13 18:02:22,312 [server.py:load_component()] - Component (application) loaded
+2026-07-13 18:02:22,382 [server.py:load_component()] - Component (websockets) loaded
+2026-07-13 18:02:22,472 [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.46.1
+2026-07-13 18:02:22,479 [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 0
+2026-07-13 18:02:22,483 [server.py:load_component()] - Component (database) loaded
+2026-07-13 18:02:23,244 [server.py:load_component()] - Component (dbus_manager) loaded
+2026-07-13 18:02:23,300 [file_manager.py:__init__()] - Using File System Observer: inotify
+2026-07-13 18:02:23,461 [server.py:load_component()] - Component (file_manager) loaded
+2026-07-13 18:02:23,651 [database.py:register_table()] - Found registered table authorized_users
+2026-07-13 18:02:23,654 [authorization.py:__init__()] - Authorization Configuration Loaded
+Trusted Clients:
+10.0.0.0/8
+127.0.0.0/8
+169.254.0.0/16
+172.16.0.0/12
+192.168.0.0/16
+fe80::/10
+::1/128
+CORS Domains:
+https://my\.mainsail\.xyz
+http://my\.mainsail\.xyz
+http://.*\.local
+http://.*\.lan
+2026-07-13 18:02:23,659 [server.py:load_component()] - Component (authorization) loaded
+2026-07-13 18:02:23,681 [server.py:load_component()] - Component (klippy_apis) loaded
+2026-07-13 18:02:24,461 [server.py:add_log_rollover_item()] - 
+System Info:
+
+***python***
+  version: (3, 13, 5, 'final', 0)
+  version_string: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+
+***cpu_info***
+  cpu_count: 4
+  bits: 64bit
+  processor: aarch64
+  cpu_desc: 
+  serial_number: cc36b433
+  hardware_desc: 
+  model: Raspberry Pi 3 Model B Plus Rev 1.3
+  total_memory: 876612
+  memory_units: kB
+
+***sd_info***
+  manufacturer_id: 03
+  manufacturer: Sandisk
+  oem_id: 5344
+  product_name: SM128
+  product_revision: 8.7
+  serial_number: ad7eaf47
+  manufacturer_date: 1/2026
+  capacity: 119.2 GiB
+  total_bytes: 127999672320
+
+***distribution***
+  name: Debian GNU/Linux 13 (trixie)
+  id: debian
+  version: 13
+  version_parts: {'major': '13', 'minor': '', 'build_number': ''}
+  like: 
+  codename: trixie
+  release_info: {'name': 'MainsailOS', 'version_id': '3.0.0', 'codename': 'trixie', 'id': 'mainsailos'}
+  kernel_version: 6.12.75+rpt-rpi-v8
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+2026-07-13 18:02:24,474 [server.py:load_component()] - Component (shell_command) loaded
+2026-07-13 18:02:24,475 [machine.py:__init__()] - Using System Provider: systemd_dbus
+2026-07-13 18:02:24,761 [server.py:add_log_rollover_item()] - Found libcamera Python module, version: v0.7.0+rpt20260205
+2026-07-13 18:02:24,762 [server.py:load_component()] - Component (machine) loaded
+2026-07-13 18:02:24,767 [server.py:load_component()] - Component (data_store) loaded
+2026-07-13 18:02:24,775 [proc_stats.py:__init__()] - Detected 'vcgencmd', throttle checking enabled
+2026-07-13 18:02:24,776 [proc_stats.py:_get_cpu_thermal_file()] - Monitoring temperature for Raspberry Pi CPU
+2026-07-13 18:02:24,778 [server.py:load_component()] - Component (proc_stats) loaded
+2026-07-13 18:02:24,781 [server.py:load_component()] - Component (job_state) loaded
+2026-07-13 18:02:24,789 [server.py:load_component()] - Component (job_queue) loaded
+2026-07-13 18:02:24,795 [database.py:register_table()] - Found registered table job_history
+2026-07-13 18:02:24,796 [database.py:register_table()] - Found registered table job_totals
+2026-07-13 18:02:24,800 [server.py:load_component()] - Component (history) loaded
+2026-07-13 18:02:24,823 [server.py:load_component()] - Component (http_client) loaded
+2026-07-13 18:02:24,833 [server.py:load_component()] - Component (announcements) loaded
+2026-07-13 18:02:24,840 [server.py:load_component()] - Component (webcam) loaded
+2026-07-13 18:02:24,846 [server.py:load_component()] - Component (extensions) loaded
+2026-07-13 18:02:24,856 [server.py:load_component()] - Component (octoprint_compat) loaded
+2026-07-13 18:02:25,011 [base_deploy.py:log_info()] - Git Repo moonraker: Detected virtualenv: /home/voron/moonraker-env
+2026-07-13 18:02:25,017 [base_deploy.py:log_info()] - Git Repo klipper: Detected virtualenv: /home/voron/klippy-env
+2026-07-13 18:02:25,058 [base_deploy.py:log_info()] - Git Repo crowsnest: Detected virtualenv: /home/voron/crowsnest-env
+2026-07-13 18:02:25,070 [server.py:load_component()] - Component (update_manager) loaded
+2026-07-13 18:02:25,073 [server.py:_initialize_component()] - Performing Component Post Init: [database]
+2026-07-13 18:02:25,092 [server.py:_initialize_component()] - Performing Component Post Init: [dbus_manager]
+2026-07-13 18:02:25,474 [server.py:_initialize_component()] - Performing Component Post Init: [authorization]
+2026-07-13 18:02:25,478 [server.py:_initialize_component()] - Performing Component Post Init: [machine]
+2026-07-13 18:02:25,480 [machine.py:validation_init()] - Installation version in database up to date
+2026-07-13 18:02:25,962 [machine.py:check_virt_status()] - No Virtualization Detected
+2026-07-13 18:02:25,992 [machine.py:_find_public_ip()] - Detected Local IP: 10.1.0.137
+2026-07-13 18:02:25,995 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 18:02:26,080 [server.py:add_log_rollover_item()] - 
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['system.slice', 'sysinit.target', 'network-online.target']
+**After=['sysinit.target', 'system.slice', 'basic.target', 'klipper.service', 'systemd-journald.socket', 'network-online.target']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/voron/printer_data/systemd/moonraker.env
+**ExecStart=/home/voron/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=voron
+2026-07-13 18:02:26,080 [server.py:_initialize_component()] - Performing Component Post Init: [proc_stats]
+2026-07-13 18:02:26,081 [server.py:_initialize_component()] - Performing Component Post Init: [history]
+2026-07-13 18:02:26,089 [server.py:_initialize_component()] - Performing Component Post Init: [announcements]
+2026-07-13 18:02:26,101 [server.py:add_log_rollover_item()] - CPU Throttled Flags: ['Temperature Limit Active', 'Previously Temperature Limited']
+2026-07-13 18:02:26,129 [server.py:_initialize_component()] - Performing Component Post Init: [webcam]
+2026-07-13 18:02:26,129 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 18:02:26,136 [server.py:_initialize_component()] - Performing Component Post Init: [klippy_connection]
+2026-07-13 18:02:26,137 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', 'system.slice', '-.mount']
+**After=['sysinit.target', 'network-online.target', '-.mount', 'system.slice', 'systemd-journald.socket', 'basic.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 18:02:26,137 [server.py:_initialize_component()] - Performing Component Post Init: [update_manager]
+2026-07-13 18:02:26,913 [base_deploy.py:log_info()] - PackageDeploy: PackageKit Provider Configured
+2026-07-13 18:02:26,917 [git_deploy.py:log_repo_info()] - Git Repo moonraker Detected:
+Owner: Arksine
+Repository Name: moonraker
+Path: /home/voron/moonraker
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Arksine/moonraker.git
+Recovery URL: https://github.com/Arksine/moonraker.git
+Current Commit SHA: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Upstream Commit SHA: d5ee17128bb88434aacdab90c2e9e990e2b64e4a
+Current Version: v0.10.0-19-g1ed102ed
+Upstream Version: v0.10.0-31-gd5ee1712
+Rollback Commit: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Rollback Branch: master
+Rollback Version: v0.10.0-19-g1ed102ed
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 12
+Diverged: False
+Pinned Commit: None
+Repo Warnings:
+  Repo has untracked source files: ['moonraker/components/timelapse.py']
+2026-07-13 18:02:26,920 [git_deploy.py:log_repo_info()] - Git Repo klipper Detected:
+Owner: Klipper3d
+Repository Name: klipper
+Path: /home/voron/klipper
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Klipper3d/klipper.git
+Recovery URL: https://github.com/Klipper3d/klipper.git
+Current Commit SHA: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Upstream Commit SHA: f604aeeea3398b70df0456851931f955d981cfc4
+Current Version: v0.13.0-642-g77d5d942
+Upstream Version: v0.13.0-707-gf604aeee
+Rollback Commit: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Rollback Branch: master
+Rollback Version: v0.13.0-642-g77d5d942
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 65
+Diverged: False
+Pinned Commit: None
+2026-07-13 18:02:26,931 [base_deploy.py:log_info()] - Web Client mainsail: Detected
+Repo: mainsail-crew/mainsail
+Channel: stable
+Path: /home/voron/mainsail
+Local Version: v2.17.0
+Remote Version: v2.18.2
+Valid: True
+Fallback Detected: False
+Pre-release: False
+Download Url: https://github.com/mainsail-crew/mainsail/releases/download/v2.18.2/mainsail.zip
+Download Size: 3133520
+Content Type: application/zip
+Rollback Version: v2.17.0
+Rollback Repo: mainsail-crew/mainsail
+2026-07-13 18:02:26,936 [git_deploy.py:log_repo_info()] - Git Repo mainsail-config Detected:
+Owner: mainsail-crew
+Repository Name: mainsail-config
+Path: /home/voron/mainsail-config
+Remote: origin
+Branch: master
+Remote URL: https://github.com/mainsail-crew/mainsail-config.git
+Recovery URL: https://github.com/mainsail-crew/mainsail-config.git
+Current Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Upstream Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Current Version: v1.2.1-1-gff3869a6
+Upstream Version: v1.2.1-1-gff3869a6
+Rollback Commit: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Rollback Branch: master
+Rollback Version: v1.2.1-1-gff3869a6
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 18:02:26,938 [git_deploy.py:log_repo_info()] - Git Repo crowsnest Detected:
+Owner: mainsail-crew
+Repository Name: crowsnest
+Path: /home/voron/crowsnest
+Remote: origin
+Branch: v5
+Remote URL: https://github.com/mainsail-crew/crowsnest.git
+Recovery URL: https://github.com/mainsail-crew/crowsnest.git
+Current Commit SHA: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Upstream Commit SHA: f92045ac36ab42c9d3770251dcffbaabc6e1fdf2
+Current Version: v5.0.5-1-g0d233f05
+Upstream Version: v5.0.9-1-gf92045ac
+Rollback Commit: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Rollback Branch: v5
+Rollback Version: v5.0.5-1-g0d233f05
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 8
+Diverged: False
+Pinned Commit: None
+2026-07-13 18:02:26,942 [git_deploy.py:log_repo_info()] - Git Repo sonar Detected:
+Owner: mainsail-crew
+Repository Name: sonar
+Path: /home/voron/sonar
+Remote: origin
+Branch: main
+Remote URL: https://github.com/mainsail-crew/sonar.git
+Recovery URL: https://github.com/mainsail-crew/sonar.git
+Current Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Upstream Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Current Version: v0.2.0-1-g0d1d7c89
+Upstream Version: v0.2.0-1-g0d1d7c89
+Rollback Commit: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Rollback Branch: main
+Rollback Version: v0.2.0-1-g0d1d7c89
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 18:02:26,943 [base_deploy.py:log_info()] - PackageKit: Next refresh in: 6 Days, 23 Hours, 47 Minutes, 51 Seconds
+2026-07-13 18:02:26,944 [base_deploy.py:log_info()] - Git Repo moonraker: Next refresh in: 6 Days, 23 Hours, 47 Minutes, 53 Seconds
+2026-07-13 18:02:26,944 [base_deploy.py:log_info()] - Git Repo klipper: Next refresh in: 6 Days, 23 Hours, 48 Minutes, 10 Seconds
+2026-07-13 18:02:26,944 [base_deploy.py:log_info()] - Web Client mainsail: Next refresh in: 6 Days, 23 Hours, 48 Minutes, 10 Seconds
+2026-07-13 18:02:26,944 [base_deploy.py:log_info()] - Git Repo mainsail-config: Next refresh in: 6 Days, 23 Hours, 48 Minutes, 11 Seconds
+2026-07-13 18:02:26,944 [base_deploy.py:log_info()] - Git Repo crowsnest: Next refresh in: 6 Days, 23 Hours, 48 Minutes, 13 Seconds
+2026-07-13 18:02:26,944 [base_deploy.py:log_info()] - Git Repo sonar: Next refresh in: 6 Days, 23 Hours, 48 Minutes, 14 Seconds
+2026-07-13 18:02:26,955 [extensions.py:start_unix_server()] - Creating Unix Domain Socket at '/home/voron/printer_data/comms/moonraker.sock'
+2026-07-13 18:02:26,956 [server.py:start_server()] - Starting Moonraker on (0.0.0.0, 7125), Hostname: VoronBlue
+2026-07-13 18:02:26,957 [application.py:listen()] - SSL Certificate/Key not configured, aborting HTTPS Server startup
+2026-07-13 18:02:27,210 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13 18:02:27,304 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['-.mount', 'sysinit.target', 'system.slice']
+**After=['systemd-journald.socket', 'system.slice', '-.mount', 'basic.target', 'sysinit.target', 'network-online.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 18:02:27,559 [server.py:add_log_rollover_item()] - Klipper Version: v0.13.0-642-g77d5d942e
+2026-07-13 18:02:27,579 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13 18:02:27,581 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13 18:02:27,583 [klippy_connection.py:_check_ready()] - 
+Unable to open config file /home/voron/printer_data/config/printer.cfg
+
+Once the underlying issue is corrected, use the "RESTART"
+command to reload the config and restart the host software.
+Printer is halted
+
+2026-07-13 18:02:32,248 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 127.0.0.1
+2026-07-13 18:02:32,255 [application.py:log_request()] - 101 GET /websocket?token= (127.0.0.1) [_TRUSTED_USER_] 9.08ms
+2026-07-13 18:02:32,256 [websockets.py:open()] - Websocket Opened: ID: 548373183664, Proxied: False, User Agent: , Host Name: 127.0.0.1
+2026-07-13 18:02:32,337 [websockets.py:_handle_identify()] - Websocket 548373183664 Client Identified - Name: KlipperScreen, Version: v0.4.7-126-g625fe79, Type: display
+2026-07-13 18:03:42,378 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 10.1.1.217
+2026-07-13 18:03:42,382 [application.py:log_request()] - 101 GET /websocket (10.1.1.217) [_TRUSTED_USER_] 7.19ms
+2026-07-13 18:03:42,383 [websockets.py:open()] - Websocket Opened: ID: 548371059152, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0, Host Name: 10.1.0.137
+2026-07-13 18:03:42,428 [websockets.py:_handle_identify()] - Websocket 548371059152 Client Identified - Name: mainsail, Version: 2.17.0, Type: web
+2026-07-13 18:05:22,786 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary9d815ae9d15ea736e5ea72d55d42fecc
+2026-07-13 18:05:22,807 [application.py:post()] - Processing Uploaded File: bed.cfg
+2026-07-13 18:05:22,830 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 46.26ms
+2026-07-13 18:05:28,653 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary2008462cdd93fa49f22d93c857970df1
+2026-07-13 18:05:28,674 [application.py:post()] - Processing Uploaded File: bed.cfg
+2026-07-13 18:05:28,694 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 42.48ms
+2026-07-13 18:05:38,262 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryacd30bd880ad6e9a2f7775e3f90a549
+2026-07-13 18:05:38,281 [application.py:post()] - Processing Uploaded File: custom_macros.cfg
+2026-07-13 18:05:38,302 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 42.63ms
+2026-07-13 18:05:40,941 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary3fe53f748cbed38918e1079debf913a6
+2026-07-13 18:05:40,979 [application.py:post()] - Processing Uploaded File: custom_macros.cfg
+2026-07-13 18:05:40,990 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 49.42ms
+2026-07-13 18:05:52,085 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary83100244c7ee74a256269382d249fcdf
+2026-07-13 18:05:52,104 [application.py:post()] - Processing Uploaded File: extruder.cfg
+2026-07-13 18:05:52,126 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 43.20ms
+2026-07-13 18:05:57,780 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary247dba6e91b36f3cdab36ee5bc915ef8
+2026-07-13 18:05:57,802 [application.py:post()] - Processing Uploaded File: extruder.cfg
+2026-07-13 18:05:57,821 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 43.09ms
+2026-07-13 18:06:42,531 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary99e8f4891511315cac82b526098109e9
+2026-07-13 18:06:42,560 [application.py:post()] - Processing Uploaded File: moonraker.conf
+2026-07-13 18:06:42,579 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 50.16ms
+2026-07-13 18:07:18,311 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundarya0aa001fe88dd77225471813be393440
+2026-07-13 18:07:18,335 [application.py:post()] - Processing Uploaded File: motion_XY.cfg
+2026-07-13 18:07:18,360 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 50.34ms
+2026-07-13 18:07:22,806 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary22d921fa2d2caa709feef07d30ce306a
+2026-07-13 18:07:22,821 [application.py:post()] - Processing Uploaded File: motion_XY.cfg
+2026-07-13 18:07:22,832 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 27.14ms
+2026-07-13 18:07:30,917 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryeb0ce1ef65185b8679e5f50323d36e15
+2026-07-13 18:07:30,936 [application.py:post()] - Processing Uploaded File: motion_Z.cfg
+2026-07-13 18:07:30,958 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 43.69ms
+2026-07-13 18:07:33,977 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundarye99bb5e5fe361f69e67b2ca954875e68
+2026-07-13 18:07:33,989 [application.py:post()] - Processing Uploaded File: motion_Z.cfg
+2026-07-13 18:07:33,999 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 23.64ms
+2026-07-13 18:08:04,553 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary9714d4d40b7bcad48782b66fd965d979
+2026-07-13 18:08:04,572 [application.py:post()] - Processing Uploaded File: onlyfans.cfg
+2026-07-13 18:08:04,594 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 43.43ms
+2026-07-13 18:08:07,039 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryed08b6810e6ada4ba3724f62679f0fa2
+2026-07-13 18:08:07,063 [application.py:post()] - Processing Uploaded File: onlyfans.cfg
+2026-07-13 18:08:07,083 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 45.42ms
+2026-07-13 18:08:17,140 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryc9067d60b0b4062b9c873ec2b7064089
+2026-07-13 18:08:17,161 [application.py:post()] - Processing Uploaded File: probe.cfg
+2026-07-13 18:08:17,182 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 43.98ms
+2026-07-13 18:08:22,913 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary7c7c47b78d87d7885a8886b08d986736
+2026-07-13 18:08:22,937 [application.py:post()] - Processing Uploaded File: probe.cfg
+2026-07-13 18:08:22,959 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 47.63ms
+2026-07-13 18:08:31,614 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryb04900cd24f0eb57c6f9cb821c9975bf
+2026-07-13 18:08:31,633 [application.py:post()] - Processing Uploaded File: startstop.cfg
+2026-07-13 18:08:31,651 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 39.55ms
+2026-07-13 18:08:36,040 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryb80238cda69aeae767240cacba04227
+2026-07-13 18:08:36,062 [application.py:post()] - Processing Uploaded File: startstop.cfg
+2026-07-13 18:08:36,081 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 42.52ms
+2026-07-13 18:08:41,207 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryf9cd6500eb149920f58bdb6a91274ee0
+2026-07-13 18:08:41,226 [application.py:post()] - Processing Uploaded File: printer.cfg
+2026-07-13 18:08:41,246 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 41.33ms
+2026-07-13 18:08:49,132 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryb0f6d2ec2fdf9285efb721422df110b1
+2026-07-13 18:08:49,155 [application.py:post()] - Processing Uploaded File: printer.cfg
+2026-07-13 18:08:49,177 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 46.42ms
+2026-07-13 18:09:13,250 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary7ce730d92c4097c44949faddcd68be3
+2026-07-13 18:09:13,274 [application.py:post()] - Processing Uploaded File: printer.cfg
+2026-07-13 18:09:13,294 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 46.67ms
+2026-07-13 18:09:13,315 [klippy_connection.py:_on_connection_closed()] - Klippy Connection Removed
+2026-07-13 18:09:14,576 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13 18:09:14,906 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13 18:09:14,907 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13 18:09:14,909 [klippy_connection.py:_check_ready()] - 
+Include file '/home/voron/printer_data/config/KAMP_Settings.cfg' does not exist
+
+Once the underlying issue is corrected, use the "RESTART"
+command to reload the config and restart the host software.
+Printer is halted
+
+2026-07-13 18:10:23,461 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundaryd805bbb5fbcea5985587de2bee7e45fe
+2026-07-13 18:10:23,489 [application.py:post()] - Processing Uploaded File: Adaptive_Meshing.cfg
+2026-07-13 18:10:23,507 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 48.36ms
+2026-07-13 18:10:23,525 [klippy_connection.py:_on_connection_closed()] - Klippy Connection Removed
+2026-07-13 18:10:24,785 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13 18:10:28,750 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13 18:10:28,751 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13 18:10:29,001 [job_state.py:_handle_started()] - Job state initialized: standby
+2026-07-13 18:10:29,260 [klippy_connection.py:_check_ready()] - Klippy ready
+2026-07-13 18:10:29,766 [data_store.py:_init_sensors()] - Configuring available sensors: ['heater_bed', 'extruder']
+2026-07-13 18:10:30,017 [file_manager.py:get_file_list()] - Updating File List <gcodes>...
+2026-07-13 18:13:11,203 [application.py:prepare()] - Upload Request Received from 10.1.1.217
+Content-Type: multipart/form-data; boundary=----geckoformboundary4d5b0d66b06ad4d5d2aed30e3a261cc7
+2026-07-13 18:13:11,495 [application.py:post()] - Processing Uploaded File: Voron-Dual.gcode
+2026-07-13 18:13:12,528 [shell_command.py:pipe_data_received()] - INFO:metadata:Processor preprocess_cancellation is disabled
+
+2026-07-13 18:13:13,465 [shell_command.py:_check_proc_success()] - Command (/home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/components/file_manager/metadata.py -c /tmp/metacfg-ihcdywvx.json) successfully finished
+2026-07-13 18:13:13,475 [application.py:log_request()] - 201 POST /server/files/upload (10.1.1.217) [_TRUSTED_USER_] 2273.18ms
+2026-07-13 18:13:16,645 [klippy_apis.py:start_print()] - Requesting Job Start, filename = Voron-Dual.gcode
+2026-07-13 18:13:16,711 [job_state.py:_send_job_event()] - Job Started: Voron-Dual.gcode
+2026-07-13 18:14:24,075 [klippy_connection.py:wait()] - Request 'gcode/script' pending: 60.00 seconds
+2026-07-13 18:15:24,077 [klippy_connection.py:wait()] - Request 'gcode/script' pending: 120.00 seconds
+2026-07-13 18:16:24,078 [klippy_connection.py:wait()] - Request 'gcode/script' pending: 180.00 seconds
+2026-07-13 18:17:24,079 [klippy_connection.py:wait()] - Request 'gcode/script' pending: 240.00 seconds
+2026-07-13 19:02:38,514 [authorization.py:_prune_conn_handler()] - Trusted Connection Expired, IP: 127.0.0.1
+2026-07-13 19:03:08,561 [common.py:build_error()] - JSON-RPC Request Error - Requested Method: machine.device_power.off, Code: -32601, Message: Method not found
+2026-07-13 19:17:38,515 [authorization.py:_prune_conn_handler()] - Trusted Connection Expired, IP: 10.1.1.217
+-------------------- Log Start | Mon Jul 13 17:22:46 2026 --------------------
+platform: Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41
+data_path: /home/voron/printer_data
+is_default_data_path: False
+config_file: /home/voron/printer_data/config/moonraker.conf
+backup_config: /home/voron/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: True
+instance_uuid: 23242515760f49fd84889e50d3668107
+unix_socket_path: /home/voron/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.10.0-19-g1ed102e
+git_branch: master
+git_remote: origin
+git_repo_url: https://github.com/Arksine/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/voron/printer_data/logs/moonraker.log
+python_version: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+launch_args: /home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/__main__.py
+msgspec_enabled: True
+uvloop_enabled: True
+2026-07-13 19:22:46,666 [confighelper.py:read_file()] - Configuration File '/home/voron/printer_data/config/moonraker.conf' parsed, total size: 2248 B
+2026-07-13 19:22:46,667 [server.py:add_log_rollover_item()] - 
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+max_upload_size = 1024
+klippy_uds_address = ~/printer_data/comms/klippy.sock
+
+[file_manager]
+enable_object_processing = true
+
+[authorization]
+cors_domains = 
+	https://my.mainsail.xyz
+	http://my.mainsail.xyz
+	http://*.local
+	http://*.lan
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+
+[octoprint_compat]
+
+[history]
+
+[announcements]
+subscriptions = 
+	mainsail
+
+[update_manager]
+refresh_interval = 168
+enable_auto_refresh = True
+
+[update_manager mainsail]
+type = web
+channel = stable
+repo = mainsail-crew/mainsail
+path = ~/mainsail
+
+[update_manager mainsail-config]
+type = git_repo
+primary_branch = master
+path = ~/mainsail-config
+origin = https://github.com/mainsail-crew/mainsail-config.git
+managed_services = klipper
+
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+primary_branch = v5
+managed_services = crowsnest
+system_dependencies = system-dependencies.json
+virtualenv = ~/crowsnest-env
+requirements = requirements.txt
+
+[update_manager sonar]
+type = git_repo
+path = ~/sonar
+origin = https://github.com/mainsail-crew/sonar.git
+primary_branch = main
+managed_services = sonar
+system_dependencies = resources/system-dependencies.json
+
+#################################################################
+All Configuration Files:
+/home/voron/printer_data/config/moonraker.conf
+#################################################################
+2026-07-13 19:22:47,061 [server.py:load_component()] - Component (secrets) loaded
+2026-07-13 19:22:47,078 [server.py:load_component()] - Component (template) loaded
+2026-07-13 19:22:47,088 [server.py:load_component()] - Component (klippy_connection) loaded
+2026-07-13 19:22:50,219 [application.py:__init__()] - Detected Tornado Version 6.5.5
+2026-07-13 19:22:50,227 [server.py:load_component()] - Component (application) loaded
+2026-07-13 19:22:50,302 [server.py:load_component()] - Component (websockets) loaded
+2026-07-13 19:22:50,447 [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.46.1
+2026-07-13 19:22:50,477 [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 1
+2026-07-13 19:22:50,482 [server.py:load_component()] - Component (database) loaded
+2026-07-13 19:22:51,162 [server.py:load_component()] - Component (dbus_manager) loaded
+2026-07-13 19:22:51,240 [file_manager.py:__init__()] - Using File System Observer: inotify
+2026-07-13 19:22:51,347 [server.py:load_component()] - Component (file_manager) loaded
+2026-07-13 19:22:51,468 [database.py:register_table()] - Found registered table authorized_users
+2026-07-13 19:22:51,471 [authorization.py:__init__()] - Authorization Configuration Loaded
+Trusted Clients:
+10.0.0.0/8
+127.0.0.0/8
+169.254.0.0/16
+172.16.0.0/12
+192.168.0.0/16
+fe80::/10
+::1/128
+CORS Domains:
+https://my\.mainsail\.xyz
+http://my\.mainsail\.xyz
+http://.*\.local
+http://.*\.lan
+2026-07-13 19:22:51,476 [server.py:load_component()] - Component (authorization) loaded
+2026-07-13 19:22:51,488 [server.py:load_component()] - Component (klippy_apis) loaded
+2026-07-13 19:22:52,234 [server.py:add_log_rollover_item()] - 
+System Info:
+
+***python***
+  version: (3, 13, 5, 'final', 0)
+  version_string: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+
+***cpu_info***
+  cpu_count: 4
+  bits: 64bit
+  processor: aarch64
+  cpu_desc: 
+  serial_number: cc36b433
+  hardware_desc: 
+  model: Raspberry Pi 3 Model B Plus Rev 1.3
+  total_memory: 876612
+  memory_units: kB
+
+***sd_info***
+  manufacturer_id: 03
+  manufacturer: Sandisk
+  oem_id: 5344
+  product_name: SM128
+  product_revision: 8.7
+  serial_number: ad7eaf47
+  manufacturer_date: 1/2026
+  capacity: 119.2 GiB
+  total_bytes: 127999672320
+
+***distribution***
+  name: Debian GNU/Linux 13 (trixie)
+  id: debian
+  version: 13
+  version_parts: {'major': '13', 'minor': '', 'build_number': ''}
+  like: 
+  codename: trixie
+  release_info: {'name': 'MainsailOS', 'version_id': '3.0.0', 'codename': 'trixie', 'id': 'mainsailos'}
+  kernel_version: 6.12.75+rpt-rpi-v8
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+2026-07-13 19:22:52,242 [server.py:load_component()] - Component (shell_command) loaded
+2026-07-13 19:22:52,242 [machine.py:__init__()] - Using System Provider: systemd_dbus
+2026-07-13 19:22:52,577 [server.py:add_log_rollover_item()] - Found libcamera Python module, version: v0.7.0+rpt20260205
+2026-07-13 19:22:52,578 [server.py:load_component()] - Component (machine) loaded
+2026-07-13 19:22:52,585 [server.py:load_component()] - Component (data_store) loaded
+2026-07-13 19:22:52,592 [proc_stats.py:__init__()] - Detected 'vcgencmd', throttle checking enabled
+2026-07-13 19:22:52,594 [proc_stats.py:_get_cpu_thermal_file()] - Monitoring temperature for Raspberry Pi CPU
+2026-07-13 19:22:52,595 [server.py:load_component()] - Component (proc_stats) loaded
+2026-07-13 19:22:52,600 [server.py:load_component()] - Component (job_state) loaded
+2026-07-13 19:22:52,617 [server.py:load_component()] - Component (job_queue) loaded
+2026-07-13 19:22:52,626 [database.py:register_table()] - Found registered table job_history
+2026-07-13 19:22:52,627 [database.py:register_table()] - Found registered table job_totals
+2026-07-13 19:22:52,632 [server.py:load_component()] - Component (history) loaded
+2026-07-13 19:22:52,675 [server.py:load_component()] - Component (http_client) loaded
+2026-07-13 19:22:52,695 [server.py:load_component()] - Component (announcements) loaded
+2026-07-13 19:22:52,714 [server.py:load_component()] - Component (webcam) loaded
+2026-07-13 19:22:52,727 [server.py:load_component()] - Component (extensions) loaded
+2026-07-13 19:22:52,743 [server.py:load_component()] - Component (octoprint_compat) loaded
+2026-07-13 19:22:52,952 [base_deploy.py:log_info()] - Git Repo moonraker: Detected virtualenv: /home/voron/moonraker-env
+2026-07-13 19:22:52,957 [base_deploy.py:log_info()] - Git Repo klipper: Detected virtualenv: /home/voron/klippy-env
+2026-07-13 19:22:52,966 [base_deploy.py:log_info()] - Git Repo crowsnest: Detected virtualenv: /home/voron/crowsnest-env
+2026-07-13 19:22:52,988 [server.py:load_component()] - Component (update_manager) loaded
+2026-07-13 19:22:52,992 [server.py:_initialize_component()] - Performing Component Post Init: [database]
+2026-07-13 19:22:53,049 [server.py:_initialize_component()] - Performing Component Post Init: [dbus_manager]
+2026-07-13 19:22:53,423 [server.py:_initialize_component()] - Performing Component Post Init: [authorization]
+2026-07-13 19:22:53,427 [server.py:_initialize_component()] - Performing Component Post Init: [machine]
+2026-07-13 19:22:53,431 [machine.py:validation_init()] - Installation version in database up to date
+2026-07-13 19:22:53,892 [machine.py:check_virt_status()] - No Virtualization Detected
+2026-07-13 19:22:53,920 [machine.py:_find_public_ip()] - Detected Local IP: 10.1.0.137
+2026-07-13 19:22:53,922 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 19:22:54,007 [server.py:add_log_rollover_item()] - 
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['system.slice', 'network-online.target', 'sysinit.target']
+**After=['klipper.service', 'network-online.target', 'sysinit.target', 'basic.target', 'systemd-journald.socket', 'system.slice']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/voron/printer_data/systemd/moonraker.env
+**ExecStart=/home/voron/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=voron
+2026-07-13 19:22:54,007 [server.py:_initialize_component()] - Performing Component Post Init: [proc_stats]
+2026-07-13 19:22:54,007 [server.py:_initialize_component()] - Performing Component Post Init: [history]
+2026-07-13 19:22:54,049 [server.py:add_log_rollover_item()] - The following jobs were detected as interrupted: [1]
+2026-07-13 19:22:54,050 [server.py:_initialize_component()] - Performing Component Post Init: [announcements]
+2026-07-13 19:22:54,058 [server.py:_initialize_component()] - Performing Component Post Init: [webcam]
+2026-07-13 19:22:54,058 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 19:22:54,065 [server.py:_initialize_component()] - Performing Component Post Init: [klippy_connection]
+2026-07-13 19:22:54,065 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['-.mount', 'sysinit.target', 'system.slice']
+**After=['systemd-journald.socket', 'system.slice', '-.mount', 'basic.target', 'sysinit.target', 'network-online.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 19:22:54,065 [server.py:_initialize_component()] - Performing Component Post Init: [update_manager]
+2026-07-13 19:22:54,735 [base_deploy.py:log_info()] - PackageDeploy: PackageKit Provider Configured
+2026-07-13 19:22:54,738 [git_deploy.py:log_repo_info()] - Git Repo moonraker Detected:
+Owner: Arksine
+Repository Name: moonraker
+Path: /home/voron/moonraker
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Arksine/moonraker.git
+Recovery URL: https://github.com/Arksine/moonraker.git
+Current Commit SHA: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Upstream Commit SHA: d5ee17128bb88434aacdab90c2e9e990e2b64e4a
+Current Version: v0.10.0-19-g1ed102ed
+Upstream Version: v0.10.0-31-gd5ee1712
+Rollback Commit: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Rollback Branch: master
+Rollback Version: v0.10.0-19-g1ed102ed
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 12
+Diverged: False
+Pinned Commit: None
+Repo Warnings:
+  Repo has untracked source files: ['moonraker/components/timelapse.py']
+2026-07-13 19:22:54,741 [git_deploy.py:log_repo_info()] - Git Repo klipper Detected:
+Owner: Klipper3d
+Repository Name: klipper
+Path: /home/voron/klipper
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Klipper3d/klipper.git
+Recovery URL: https://github.com/Klipper3d/klipper.git
+Current Commit SHA: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Upstream Commit SHA: f604aeeea3398b70df0456851931f955d981cfc4
+Current Version: v0.13.0-642-g77d5d942
+Upstream Version: v0.13.0-707-gf604aeee
+Rollback Commit: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Rollback Branch: master
+Rollback Version: v0.13.0-642-g77d5d942
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 65
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:22:54,760 [base_deploy.py:log_info()] - Web Client mainsail: Detected
+Repo: mainsail-crew/mainsail
+Channel: stable
+Path: /home/voron/mainsail
+Local Version: v2.17.0
+Remote Version: v2.18.2
+Valid: True
+Fallback Detected: False
+Pre-release: False
+Download Url: https://github.com/mainsail-crew/mainsail/releases/download/v2.18.2/mainsail.zip
+Download Size: 3133520
+Content Type: application/zip
+Rollback Version: v2.17.0
+Rollback Repo: mainsail-crew/mainsail
+2026-07-13 19:22:54,763 [git_deploy.py:log_repo_info()] - Git Repo mainsail-config Detected:
+Owner: mainsail-crew
+Repository Name: mainsail-config
+Path: /home/voron/mainsail-config
+Remote: origin
+Branch: master
+Remote URL: https://github.com/mainsail-crew/mainsail-config.git
+Recovery URL: https://github.com/mainsail-crew/mainsail-config.git
+Current Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Upstream Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Current Version: v1.2.1-1-gff3869a6
+Upstream Version: v1.2.1-1-gff3869a6
+Rollback Commit: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Rollback Branch: master
+Rollback Version: v1.2.1-1-gff3869a6
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:22:54,766 [git_deploy.py:log_repo_info()] - Git Repo crowsnest Detected:
+Owner: mainsail-crew
+Repository Name: crowsnest
+Path: /home/voron/crowsnest
+Remote: origin
+Branch: v5
+Remote URL: https://github.com/mainsail-crew/crowsnest.git
+Recovery URL: https://github.com/mainsail-crew/crowsnest.git
+Current Commit SHA: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Upstream Commit SHA: f92045ac36ab42c9d3770251dcffbaabc6e1fdf2
+Current Version: v5.0.5-1-g0d233f05
+Upstream Version: v5.0.9-1-gf92045ac
+Rollback Commit: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Rollback Branch: v5
+Rollback Version: v5.0.5-1-g0d233f05
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 8
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:22:54,770 [git_deploy.py:log_repo_info()] - Git Repo sonar Detected:
+Owner: mainsail-crew
+Repository Name: sonar
+Path: /home/voron/sonar
+Remote: origin
+Branch: main
+Remote URL: https://github.com/mainsail-crew/sonar.git
+Recovery URL: https://github.com/mainsail-crew/sonar.git
+Current Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Upstream Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Current Version: v0.2.0-1-g0d1d7c89
+Upstream Version: v0.2.0-1-g0d1d7c89
+Rollback Commit: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Rollback Branch: main
+Rollback Version: v0.2.0-1-g0d1d7c89
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:22:54,770 [base_deploy.py:log_info()] - PackageKit: Next refresh in: 6 Days, 22 Hours, 27 Minutes, 24 Seconds
+2026-07-13 19:22:54,771 [base_deploy.py:log_info()] - Git Repo moonraker: Next refresh in: 6 Days, 22 Hours, 27 Minutes, 26 Seconds
+2026-07-13 19:22:54,771 [base_deploy.py:log_info()] - Git Repo klipper: Next refresh in: 6 Days, 22 Hours, 27 Minutes, 42 Seconds
+2026-07-13 19:22:54,771 [base_deploy.py:log_info()] - Web Client mainsail: Next refresh in: 6 Days, 22 Hours, 27 Minutes, 42 Seconds
+2026-07-13 19:22:54,771 [base_deploy.py:log_info()] - Git Repo mainsail-config: Next refresh in: 6 Days, 22 Hours, 27 Minutes, 44 Seconds
+2026-07-13 19:22:54,771 [base_deploy.py:log_info()] - Git Repo crowsnest: Next refresh in: 6 Days, 22 Hours, 27 Minutes, 45 Seconds
+2026-07-13 19:22:54,771 [base_deploy.py:log_info()] - Git Repo sonar: Next refresh in: 6 Days, 22 Hours, 27 Minutes, 46 Seconds
+2026-07-13 19:22:54,796 [confighelper.py:create_backup()] - Backing up last working configuration to '/home/voron/printer_data/config/.moonraker.conf.bkp'
+2026-07-13 19:22:54,802 [extensions.py:start_unix_server()] - Creating Unix Domain Socket at '/home/voron/printer_data/comms/moonraker.sock'
+2026-07-13 19:22:54,803 [server.py:start_server()] - Starting Moonraker on (0.0.0.0, 7125), Hostname: VoronBlue
+2026-07-13 19:22:54,805 [application.py:listen()] - SSL Certificate/Key not configured, aborting HTTPS Server startup
+2026-07-13 19:22:55,057 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13 19:22:55,139 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', '-.mount', 'system.slice']
+**After=['network-online.target', 'systemd-journald.socket', 'basic.target', '-.mount', 'sysinit.target', 'system.slice']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 19:22:55,392 [server.py:add_log_rollover_item()] - Klipper Version: v0.13.0-642-g77d5d942e
+2026-07-13 19:22:55,414 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13 19:22:55,416 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13 19:22:55,666 [job_state.py:_handle_started()] - Job state initialized: standby
+2026-07-13 19:22:55,931 [klippy_connection.py:_check_ready()] - Klippy ready
+2026-07-13 19:22:56,419 [data_store.py:_init_sensors()] - Configuring available sensors: ['heater_bed', 'extruder']
+2026-07-13 19:22:58,773 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 127.0.0.1
+2026-07-13 19:22:58,777 [application.py:log_request()] - 101 GET /websocket?token= (127.0.0.1) [_TRUSTED_USER_] 6.25ms
+2026-07-13 19:22:58,778 [websockets.py:open()] - Websocket Opened: ID: 547886448128, Proxied: False, User Agent: , Host Name: 127.0.0.1
+2026-07-13 19:22:58,865 [websockets.py:_handle_identify()] - Websocket 547886448128 Client Identified - Name: KlipperScreen, Version: v0.4.7-126-g625fe79, Type: display
+2026-07-13 19:22:59,614 [file_manager.py:get_file_list()] - Updating File List <gcodes>...
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 -------------------- Log Start | Mon Jul 13 17:27:22 2026 --------------------
+platform: Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41
+data_path: /home/voron/printer_data
+is_default_data_path: False
+config_file: /home/voron/printer_data/config/moonraker.conf
+backup_config: /home/voron/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: True
+instance_uuid: 23242515760f49fd84889e50d3668107
+unix_socket_path: /home/voron/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.10.0-19-g1ed102e
+git_branch: master
+git_remote: origin
+git_repo_url: https://github.com/Arksine/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/voron/printer_data/logs/moonraker.log
+python_version: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+launch_args: /home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/__main__.py
+msgspec_enabled: True
+uvloop_enabled: True
+2026-07-13 19:27:22,622 [confighelper.py:read_file()] - Configuration File '/home/voron/printer_data/config/moonraker.conf' parsed, total size: 2248 B
+2026-07-13 19:27:22,623 [server.py:add_log_rollover_item()] - 
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+max_upload_size = 1024
+klippy_uds_address = ~/printer_data/comms/klippy.sock
+
+[file_manager]
+enable_object_processing = true
+
+[authorization]
+cors_domains = 
+	https://my.mainsail.xyz
+	http://my.mainsail.xyz
+	http://*.local
+	http://*.lan
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+
+[octoprint_compat]
+
+[history]
+
+[announcements]
+subscriptions = 
+	mainsail
+
+[update_manager]
+refresh_interval = 168
+enable_auto_refresh = True
+
+[update_manager mainsail]
+type = web
+channel = stable
+repo = mainsail-crew/mainsail
+path = ~/mainsail
+
+[update_manager mainsail-config]
+type = git_repo
+primary_branch = master
+path = ~/mainsail-config
+origin = https://github.com/mainsail-crew/mainsail-config.git
+managed_services = klipper
+
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+primary_branch = v5
+managed_services = crowsnest
+system_dependencies = system-dependencies.json
+virtualenv = ~/crowsnest-env
+requirements = requirements.txt
+
+[update_manager sonar]
+type = git_repo
+path = ~/sonar
+origin = https://github.com/mainsail-crew/sonar.git
+primary_branch = main
+managed_services = sonar
+system_dependencies = resources/system-dependencies.json
+
+#################################################################
+All Configuration Files:
+/home/voron/printer_data/config/moonraker.conf
+#################################################################
+2026-07-13 19:27:23,004 [server.py:load_component()] - Component (secrets) loaded
+2026-07-13 19:27:23,019 [server.py:load_component()] - Component (template) loaded
+2026-07-13 19:27:23,029 [server.py:load_component()] - Component (klippy_connection) loaded
+2026-07-13 19:27:25,960 [application.py:__init__()] - Detected Tornado Version 6.5.5
+2026-07-13 19:27:25,963 [server.py:load_component()] - Component (application) loaded
+2026-07-13 19:27:26,045 [server.py:load_component()] - Component (websockets) loaded
+2026-07-13 19:27:26,245 [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.46.1
+2026-07-13 19:27:26,262 [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 2
+2026-07-13 19:27:26,265 [server.py:load_component()] - Component (database) loaded
+2026-07-13 19:27:26,791 [server.py:load_component()] - Component (dbus_manager) loaded
+2026-07-13 19:27:26,853 [file_manager.py:__init__()] - Using File System Observer: inotify
+2026-07-13 19:27:26,993 [server.py:load_component()] - Component (file_manager) loaded
+2026-07-13 19:27:27,113 [database.py:register_table()] - Found registered table authorized_users
+2026-07-13 19:27:27,116 [authorization.py:__init__()] - Authorization Configuration Loaded
+Trusted Clients:
+10.0.0.0/8
+127.0.0.0/8
+169.254.0.0/16
+172.16.0.0/12
+192.168.0.0/16
+fe80::/10
+::1/128
+CORS Domains:
+https://my\.mainsail\.xyz
+http://my\.mainsail\.xyz
+http://.*\.local
+http://.*\.lan
+2026-07-13 19:27:27,123 [server.py:load_component()] - Component (authorization) loaded
+2026-07-13 19:27:27,133 [server.py:load_component()] - Component (klippy_apis) loaded
+2026-07-13 19:27:27,903 [server.py:add_log_rollover_item()] - 
+System Info:
+
+***python***
+  version: (3, 13, 5, 'final', 0)
+  version_string: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+
+***cpu_info***
+  cpu_count: 4
+  bits: 64bit
+  processor: aarch64
+  cpu_desc: 
+  serial_number: cc36b433
+  hardware_desc: 
+  model: Raspberry Pi 3 Model B Plus Rev 1.3
+  total_memory: 876612
+  memory_units: kB
+
+***sd_info***
+  manufacturer_id: 03
+  manufacturer: Sandisk
+  oem_id: 5344
+  product_name: SM128
+  product_revision: 8.7
+  serial_number: ad7eaf47
+  manufacturer_date: 1/2026
+  capacity: 119.2 GiB
+  total_bytes: 127999672320
+
+***distribution***
+  name: Debian GNU/Linux 13 (trixie)
+  id: debian
+  version: 13
+  version_parts: {'major': '13', 'minor': '', 'build_number': ''}
+  like: 
+  codename: trixie
+  release_info: {'name': 'MainsailOS', 'version_id': '3.0.0', 'codename': 'trixie', 'id': 'mainsailos'}
+  kernel_version: 6.12.75+rpt-rpi-v8
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+2026-07-13 19:27:27,911 [server.py:load_component()] - Component (shell_command) loaded
+2026-07-13 19:27:27,911 [machine.py:__init__()] - Using System Provider: systemd_dbus
+2026-07-13 19:27:28,192 [server.py:add_log_rollover_item()] - Found libcamera Python module, version: v0.7.0+rpt20260205
+2026-07-13 19:27:28,193 [server.py:load_component()] - Component (machine) loaded
+2026-07-13 19:27:28,204 [server.py:load_component()] - Component (data_store) loaded
+2026-07-13 19:27:28,210 [proc_stats.py:__init__()] - Detected 'vcgencmd', throttle checking enabled
+2026-07-13 19:27:28,212 [proc_stats.py:_get_cpu_thermal_file()] - Monitoring temperature for Raspberry Pi CPU
+2026-07-13 19:27:28,213 [server.py:load_component()] - Component (proc_stats) loaded
+2026-07-13 19:27:28,218 [server.py:load_component()] - Component (job_state) loaded
+2026-07-13 19:27:28,227 [server.py:load_component()] - Component (job_queue) loaded
+2026-07-13 19:27:28,239 [database.py:register_table()] - Found registered table job_history
+2026-07-13 19:27:28,240 [database.py:register_table()] - Found registered table job_totals
+2026-07-13 19:27:28,244 [server.py:load_component()] - Component (history) loaded
+2026-07-13 19:27:28,273 [server.py:load_component()] - Component (http_client) loaded
+2026-07-13 19:27:28,284 [server.py:load_component()] - Component (announcements) loaded
+2026-07-13 19:27:28,293 [server.py:load_component()] - Component (webcam) loaded
+2026-07-13 19:27:28,300 [server.py:load_component()] - Component (extensions) loaded
+2026-07-13 19:27:28,311 [server.py:load_component()] - Component (octoprint_compat) loaded
+2026-07-13 19:27:28,450 [base_deploy.py:log_info()] - Git Repo moonraker: Detected virtualenv: /home/voron/moonraker-env
+2026-07-13 19:27:28,455 [base_deploy.py:log_info()] - Git Repo klipper: Detected virtualenv: /home/voron/klippy-env
+2026-07-13 19:27:28,463 [base_deploy.py:log_info()] - Git Repo crowsnest: Detected virtualenv: /home/voron/crowsnest-env
+2026-07-13 19:27:28,476 [server.py:load_component()] - Component (update_manager) loaded
+2026-07-13 19:27:28,479 [server.py:_initialize_component()] - Performing Component Post Init: [database]
+2026-07-13 19:27:28,505 [server.py:_initialize_component()] - Performing Component Post Init: [dbus_manager]
+2026-07-13 19:27:28,883 [server.py:_initialize_component()] - Performing Component Post Init: [authorization]
+2026-07-13 19:27:28,890 [server.py:_initialize_component()] - Performing Component Post Init: [machine]
+2026-07-13 19:27:28,893 [machine.py:validation_init()] - Installation version in database up to date
+2026-07-13 19:27:29,363 [machine.py:check_virt_status()] - No Virtualization Detected
+2026-07-13 19:27:29,392 [machine.py:_find_public_ip()] - Detected Local IP: 10.1.0.137
+2026-07-13 19:27:29,395 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 19:27:29,470 [server.py:add_log_rollover_item()] - 
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', 'system.slice', 'network-online.target']
+**After=['basic.target', 'klipper.service', 'network-online.target', 'system.slice', 'sysinit.target', 'systemd-journald.socket']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/voron/printer_data/systemd/moonraker.env
+**ExecStart=/home/voron/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=voron
+2026-07-13 19:27:29,470 [server.py:_initialize_component()] - Performing Component Post Init: [proc_stats]
+2026-07-13 19:27:29,470 [server.py:_initialize_component()] - Performing Component Post Init: [history]
+2026-07-13 19:27:29,479 [server.py:_initialize_component()] - Performing Component Post Init: [announcements]
+2026-07-13 19:27:29,487 [server.py:_initialize_component()] - Performing Component Post Init: [webcam]
+2026-07-13 19:27:29,488 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 19:27:29,493 [server.py:_initialize_component()] - Performing Component Post Init: [klippy_connection]
+2026-07-13 19:27:29,494 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', '-.mount', 'system.slice']
+**After=['network-online.target', 'systemd-journald.socket', 'basic.target', '-.mount', 'sysinit.target', 'system.slice']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 19:27:29,494 [server.py:_initialize_component()] - Performing Component Post Init: [update_manager]
+2026-07-13 19:27:30,231 [base_deploy.py:log_info()] - PackageDeploy: PackageKit Provider Configured
+2026-07-13 19:27:30,236 [git_deploy.py:log_repo_info()] - Git Repo moonraker Detected:
+Owner: Arksine
+Repository Name: moonraker
+Path: /home/voron/moonraker
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Arksine/moonraker.git
+Recovery URL: https://github.com/Arksine/moonraker.git
+Current Commit SHA: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Upstream Commit SHA: d5ee17128bb88434aacdab90c2e9e990e2b64e4a
+Current Version: v0.10.0-19-g1ed102ed
+Upstream Version: v0.10.0-31-gd5ee1712
+Rollback Commit: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Rollback Branch: master
+Rollback Version: v0.10.0-19-g1ed102ed
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 12
+Diverged: False
+Pinned Commit: None
+Repo Warnings:
+  Repo has untracked source files: ['moonraker/components/timelapse.py']
+2026-07-13 19:27:30,240 [git_deploy.py:log_repo_info()] - Git Repo klipper Detected:
+Owner: Klipper3d
+Repository Name: klipper
+Path: /home/voron/klipper
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Klipper3d/klipper.git
+Recovery URL: https://github.com/Klipper3d/klipper.git
+Current Commit SHA: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Upstream Commit SHA: f604aeeea3398b70df0456851931f955d981cfc4
+Current Version: v0.13.0-642-g77d5d942
+Upstream Version: v0.13.0-707-gf604aeee
+Rollback Commit: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Rollback Branch: master
+Rollback Version: v0.13.0-642-g77d5d942
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 65
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:27:30,252 [base_deploy.py:log_info()] - Web Client mainsail: Detected
+Repo: mainsail-crew/mainsail
+Channel: stable
+Path: /home/voron/mainsail
+Local Version: v2.17.0
+Remote Version: v2.18.2
+Valid: True
+Fallback Detected: False
+Pre-release: False
+Download Url: https://github.com/mainsail-crew/mainsail/releases/download/v2.18.2/mainsail.zip
+Download Size: 3133520
+Content Type: application/zip
+Rollback Version: v2.17.0
+Rollback Repo: mainsail-crew/mainsail
+2026-07-13 19:27:30,255 [git_deploy.py:log_repo_info()] - Git Repo mainsail-config Detected:
+Owner: mainsail-crew
+Repository Name: mainsail-config
+Path: /home/voron/mainsail-config
+Remote: origin
+Branch: master
+Remote URL: https://github.com/mainsail-crew/mainsail-config.git
+Recovery URL: https://github.com/mainsail-crew/mainsail-config.git
+Current Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Upstream Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Current Version: v1.2.1-1-gff3869a6
+Upstream Version: v1.2.1-1-gff3869a6
+Rollback Commit: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Rollback Branch: master
+Rollback Version: v1.2.1-1-gff3869a6
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:27:30,257 [git_deploy.py:log_repo_info()] - Git Repo crowsnest Detected:
+Owner: mainsail-crew
+Repository Name: crowsnest
+Path: /home/voron/crowsnest
+Remote: origin
+Branch: v5
+Remote URL: https://github.com/mainsail-crew/crowsnest.git
+Recovery URL: https://github.com/mainsail-crew/crowsnest.git
+Current Commit SHA: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Upstream Commit SHA: f92045ac36ab42c9d3770251dcffbaabc6e1fdf2
+Current Version: v5.0.5-1-g0d233f05
+Upstream Version: v5.0.9-1-gf92045ac
+Rollback Commit: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Rollback Branch: v5
+Rollback Version: v5.0.5-1-g0d233f05
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 8
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:27:30,261 [git_deploy.py:log_repo_info()] - Git Repo sonar Detected:
+Owner: mainsail-crew
+Repository Name: sonar
+Path: /home/voron/sonar
+Remote: origin
+Branch: main
+Remote URL: https://github.com/mainsail-crew/sonar.git
+Recovery URL: https://github.com/mainsail-crew/sonar.git
+Current Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Upstream Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Current Version: v0.2.0-1-g0d1d7c89
+Upstream Version: v0.2.0-1-g0d1d7c89
+Rollback Commit: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Rollback Branch: main
+Rollback Version: v0.2.0-1-g0d1d7c89
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 19:27:30,262 [base_deploy.py:log_info()] - PackageKit: Next refresh in: 6 Days, 22 Hours, 22 Minutes, 48 Seconds
+2026-07-13 19:27:30,262 [base_deploy.py:log_info()] - Git Repo moonraker: Next refresh in: 6 Days, 22 Hours, 22 Minutes, 50 Seconds
+2026-07-13 19:27:30,262 [base_deploy.py:log_info()] - Git Repo klipper: Next refresh in: 6 Days, 22 Hours, 23 Minutes, 6 Seconds
+2026-07-13 19:27:30,262 [base_deploy.py:log_info()] - Web Client mainsail: Next refresh in: 6 Days, 22 Hours, 23 Minutes, 7 Seconds
+2026-07-13 19:27:30,262 [base_deploy.py:log_info()] - Git Repo mainsail-config: Next refresh in: 6 Days, 22 Hours, 23 Minutes, 8 Seconds
+2026-07-13 19:27:30,262 [base_deploy.py:log_info()] - Git Repo crowsnest: Next refresh in: 6 Days, 22 Hours, 23 Minutes, 10 Seconds
+2026-07-13 19:27:30,262 [base_deploy.py:log_info()] - Git Repo sonar: Next refresh in: 6 Days, 22 Hours, 23 Minutes, 11 Seconds
+2026-07-13 19:27:30,286 [extensions.py:start_unix_server()] - Creating Unix Domain Socket at '/home/voron/printer_data/comms/moonraker.sock'
+2026-07-13 19:27:30,287 [server.py:start_server()] - Starting Moonraker on (0.0.0.0, 7125), Hostname: VoronBlue
+2026-07-13 19:27:30,288 [application.py:listen()] - SSL Certificate/Key not configured, aborting HTTPS Server startup
+2026-07-13 19:27:30,541 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13 19:27:30,618 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', 'system.slice', '-.mount']
+**After=['systemd-journald.socket', 'basic.target', 'sysinit.target', '-.mount', 'system.slice', 'network-online.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 19:27:30,871 [server.py:add_log_rollover_item()] - Klipper Version: v0.13.0-642-g77d5d942e
+2026-07-13 19:27:30,898 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13 19:27:30,902 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13 19:27:31,149 [job_state.py:_handle_started()] - Job state initialized: standby
+2026-07-13 19:27:31,409 [klippy_connection.py:_check_ready()] - Klippy ready
+2026-07-13 19:27:31,904 [data_store.py:_init_sensors()] - Configuring available sensors: ['heater_bed', 'extruder']
+2026-07-13 19:27:34,081 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 127.0.0.1
+2026-07-13 19:27:34,087 [application.py:log_request()] - 101 GET /websocket?token= (127.0.0.1) [_TRUSTED_USER_] 8.19ms
+2026-07-13 19:27:34,088 [websockets.py:open()] - Websocket Opened: ID: 547812326912, Proxied: False, User Agent: , Host Name: 127.0.0.1
+2026-07-13 19:27:34,165 [websockets.py:_handle_identify()] - Websocket 547812326912 Client Identified - Name: KlipperScreen, Version: v0.4.7-126-g625fe79, Type: display
+2026-07-13 19:27:34,859 [file_manager.py:get_file_list()] - Updating File List <gcodes>...
+2026-07-13 19:42:22,022 [server.py:add_log_rollover_item()] - CPU Throttled Flags: ['Previously Temperature Limited']
+2026-07-13 19:46:22,107 [server.py:add_log_rollover_item()] - CPU Throttled Flags: ['Temperature Limit Active', 'Previously Temperature Limited']
+2026-07-13 19:52:18,182 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 10.1.1.217
+2026-07-13 19:52:18,186 [application.py:log_request()] - 101 GET /websocket (10.1.1.217) [_TRUSTED_USER_] 5.92ms
+2026-07-13 19:52:18,187 [websockets.py:open()] - Websocket Opened: ID: 547733673040, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0, Host Name: 10.1.0.137
+2026-07-13 19:52:18,197 [websockets.py:_handle_identify()] - Websocket 547733673040 Client Identified - Name: mainsail, Version: 2.17.0, Type: web
+2026-07-13 19:53:02,280 [server.py:add_log_rollover_item()] - CPU Throttled Flags: ['Frequency Capped', 'Previously Frequency Capped', 'Previously Temperature Limited']
+2026-07-13 20:10:59,356 [klippy_connection.py:wait()] - Request 'gcode/script' pending: 60.00 seconds
+2026-07-13 20:31:41,312 [authorization.py:_prune_conn_handler()] - Trusted Connection Expired, IP: 127.0.0.1
+2026-07-13 20:36:47,488 [common.py:build_error()] - JSON-RPC Request Error - Requested Method: machine.device_power.off, Code: -32601, Message: Method not found
+2026-07-13 20:38:36,968 [websockets.py:on_close()] - Websocket Closed: ID: 547733673040 Close Code: 1001, Close Reason: None, Pong Time Elapsed: 8.48
+2026-07-13 20:38:37,441 [application.py:log_request()] - 101 GET /websocket (10.1.1.217) [_TRUSTED_USER_] 2.98ms
+2026-07-13 20:38:37,442 [websockets.py:open()] - Websocket Opened: ID: 547812540112, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0, Host Name: 10.1.0.137
+2026-07-13 20:38:37,472 [websockets.py:_handle_identify()] - Websocket 547812540112 Client Identified - Name: mainsail, Version: 2.17.0, Type: web
+2026-07-13 20:38:52,452 [common.py:build_error()] - JSON-RPC Request Error - Requested Method: machine.device_power.on, Code: -32601, Message: Method not found
+2026-07-13 20:38:53,008 [common.py:build_error()] - JSON-RPC Request Error - Requested Method: machine.device_power.on, Code: -32601, Message: Method not found
+2026-07-13 20:46:56,688 [klippy_apis.py:start_print()] - Requesting Job Start, filename = Voron-Dual.gcode
+2026-07-13 20:46:56,805 [job_state.py:_send_job_event()] - Job Started: Voron-Dual.gcode
+-------------------- Log Start | Mon Jul 13 19:16:14 2026 --------------------
+platform: Linux-6.12.75+rpt-rpi-v8-aarch64-with-glibc2.41
+data_path: /home/voron/printer_data
+is_default_data_path: False
+config_file: /home/voron/printer_data/config/moonraker.conf
+backup_config: /home/voron/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: True
+instance_uuid: 23242515760f49fd84889e50d3668107
+unix_socket_path: /home/voron/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.10.0-19-g1ed102e
+git_branch: master
+git_remote: origin
+git_repo_url: https://github.com/Arksine/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/voron/printer_data/logs/moonraker.log
+python_version: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+launch_args: /home/voron/moonraker-env/bin/python /home/voron/moonraker/moonraker/__main__.py
+msgspec_enabled: True
+uvloop_enabled: True
+2026-07-13 21:16:14,827 [confighelper.py:read_file()] - Configuration File '/home/voron/printer_data/config/moonraker.conf' parsed, total size: 2248 B
+2026-07-13 21:16:14,828 [server.py:add_log_rollover_item()] - 
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+max_upload_size = 1024
+klippy_uds_address = ~/printer_data/comms/klippy.sock
+
+[file_manager]
+enable_object_processing = true
+
+[authorization]
+cors_domains = 
+	https://my.mainsail.xyz
+	http://my.mainsail.xyz
+	http://*.local
+	http://*.lan
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+
+[octoprint_compat]
+
+[history]
+
+[announcements]
+subscriptions = 
+	mainsail
+
+[update_manager]
+refresh_interval = 168
+enable_auto_refresh = True
+
+[update_manager mainsail]
+type = web
+channel = stable
+repo = mainsail-crew/mainsail
+path = ~/mainsail
+
+[update_manager mainsail-config]
+type = git_repo
+primary_branch = master
+path = ~/mainsail-config
+origin = https://github.com/mainsail-crew/mainsail-config.git
+managed_services = klipper
+
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+primary_branch = v5
+managed_services = crowsnest
+system_dependencies = system-dependencies.json
+virtualenv = ~/crowsnest-env
+requirements = requirements.txt
+
+[update_manager sonar]
+type = git_repo
+path = ~/sonar
+origin = https://github.com/mainsail-crew/sonar.git
+primary_branch = main
+managed_services = sonar
+system_dependencies = resources/system-dependencies.json
+
+#################################################################
+All Configuration Files:
+/home/voron/printer_data/config/moonraker.conf
+#################################################################
+2026-07-13 21:16:15,190 [server.py:load_component()] - Component (secrets) loaded
+2026-07-13 21:16:15,218 [server.py:load_component()] - Component (template) loaded
+2026-07-13 21:16:15,228 [server.py:load_component()] - Component (klippy_connection) loaded
+2026-07-13 21:16:18,196 [application.py:__init__()] - Detected Tornado Version 6.5.5
+2026-07-13 21:16:18,200 [server.py:load_component()] - Component (application) loaded
+2026-07-13 21:16:18,262 [server.py:load_component()] - Component (websockets) loaded
+2026-07-13 21:16:18,458 [server.py:add_log_rollover_item()] - Loading Sqlite database provider. Sqlite Version: 3.46.1
+2026-07-13 21:16:18,474 [server.py:add_log_rollover_item()] - Unsafe Shutdown Count: 3
+2026-07-13 21:16:18,478 [server.py:load_component()] - Component (database) loaded
+2026-07-13 21:16:19,018 [server.py:load_component()] - Component (dbus_manager) loaded
+2026-07-13 21:16:19,084 [file_manager.py:__init__()] - Using File System Observer: inotify
+2026-07-13 21:16:19,182 [server.py:load_component()] - Component (file_manager) loaded
+2026-07-13 21:16:19,306 [database.py:register_table()] - Found registered table authorized_users
+2026-07-13 21:16:19,309 [authorization.py:__init__()] - Authorization Configuration Loaded
+Trusted Clients:
+10.0.0.0/8
+127.0.0.0/8
+169.254.0.0/16
+172.16.0.0/12
+192.168.0.0/16
+fe80::/10
+::1/128
+CORS Domains:
+https://my\.mainsail\.xyz
+http://my\.mainsail\.xyz
+http://.*\.local
+http://.*\.lan
+2026-07-13 21:16:19,313 [server.py:load_component()] - Component (authorization) loaded
+2026-07-13 21:16:19,324 [server.py:load_component()] - Component (klippy_apis) loaded
+2026-07-13 21:16:20,098 [server.py:add_log_rollover_item()] - 
+System Info:
+
+***python***
+  version: (3, 13, 5, 'final', 0)
+  version_string: 3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]
+
+***cpu_info***
+  cpu_count: 4
+  bits: 64bit
+  processor: aarch64
+  cpu_desc: 
+  serial_number: cc36b433
+  hardware_desc: 
+  model: Raspberry Pi 3 Model B Plus Rev 1.3
+  total_memory: 876612
+  memory_units: kB
+
+***sd_info***
+  manufacturer_id: 03
+  manufacturer: Sandisk
+  oem_id: 5344
+  product_name: SM128
+  product_revision: 8.7
+  serial_number: ad7eaf47
+  manufacturer_date: 1/2026
+  capacity: 119.2 GiB
+  total_bytes: 127999672320
+
+***distribution***
+  name: Debian GNU/Linux 13 (trixie)
+  id: debian
+  version: 13
+  version_parts: {'major': '13', 'minor': '', 'build_number': ''}
+  like: 
+  codename: trixie
+  release_info: {'name': 'MainsailOS', 'version_id': '3.0.0', 'codename': 'trixie', 'id': 'mainsailos'}
+  kernel_version: 6.12.75+rpt-rpi-v8
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+2026-07-13 21:16:20,112 [server.py:load_component()] - Component (shell_command) loaded
+2026-07-13 21:16:20,112 [machine.py:__init__()] - Using System Provider: systemd_dbus
+2026-07-13 21:16:20,435 [server.py:add_log_rollover_item()] - Found libcamera Python module, version: v0.7.0+rpt20260205
+2026-07-13 21:16:20,436 [server.py:load_component()] - Component (machine) loaded
+2026-07-13 21:16:20,442 [server.py:load_component()] - Component (data_store) loaded
+2026-07-13 21:16:20,450 [proc_stats.py:__init__()] - Detected 'vcgencmd', throttle checking enabled
+2026-07-13 21:16:20,452 [proc_stats.py:_get_cpu_thermal_file()] - Monitoring temperature for Raspberry Pi CPU
+2026-07-13 21:16:20,454 [server.py:load_component()] - Component (proc_stats) loaded
+2026-07-13 21:16:20,458 [server.py:load_component()] - Component (job_state) loaded
+2026-07-13 21:16:20,467 [server.py:load_component()] - Component (job_queue) loaded
+2026-07-13 21:16:20,474 [database.py:register_table()] - Found registered table job_history
+2026-07-13 21:16:20,475 [database.py:register_table()] - Found registered table job_totals
+2026-07-13 21:16:20,479 [server.py:load_component()] - Component (history) loaded
+2026-07-13 21:16:20,505 [server.py:load_component()] - Component (http_client) loaded
+2026-07-13 21:16:20,522 [server.py:load_component()] - Component (announcements) loaded
+2026-07-13 21:16:20,533 [server.py:load_component()] - Component (webcam) loaded
+2026-07-13 21:16:20,540 [server.py:load_component()] - Component (extensions) loaded
+2026-07-13 21:16:20,555 [server.py:load_component()] - Component (octoprint_compat) loaded
+2026-07-13 21:16:20,692 [base_deploy.py:log_info()] - Git Repo moonraker: Detected virtualenv: /home/voron/moonraker-env
+2026-07-13 21:16:20,698 [base_deploy.py:log_info()] - Git Repo klipper: Detected virtualenv: /home/voron/klippy-env
+2026-07-13 21:16:20,707 [base_deploy.py:log_info()] - Git Repo crowsnest: Detected virtualenv: /home/voron/crowsnest-env
+2026-07-13 21:16:20,719 [server.py:load_component()] - Component (update_manager) loaded
+2026-07-13 21:16:20,723 [server.py:_initialize_component()] - Performing Component Post Init: [database]
+2026-07-13 21:16:20,742 [server.py:_initialize_component()] - Performing Component Post Init: [dbus_manager]
+2026-07-13 21:16:21,117 [server.py:_initialize_component()] - Performing Component Post Init: [authorization]
+2026-07-13 21:16:21,123 [server.py:_initialize_component()] - Performing Component Post Init: [machine]
+2026-07-13 21:16:21,125 [machine.py:validation_init()] - Installation version in database up to date
+2026-07-13 21:16:21,597 [machine.py:check_virt_status()] - No Virtualization Detected
+2026-07-13 21:16:21,626 [machine.py:_find_public_ip()] - Detected Local IP: 10.1.0.137
+2026-07-13 21:16:21,628 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 21:16:21,710 [server.py:add_log_rollover_item()] - 
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['network-online.target', 'sysinit.target', 'system.slice']
+**After=['network-online.target', 'basic.target', 'sysinit.target', 'klipper.service', 'system.slice', 'systemd-journald.socket']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/voron/printer_data/systemd/moonraker.env
+**ExecStart=/home/voron/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=voron
+2026-07-13 21:16:21,710 [server.py:_initialize_component()] - Performing Component Post Init: [proc_stats]
+2026-07-13 21:16:21,710 [server.py:_initialize_component()] - Performing Component Post Init: [history]
+2026-07-13 21:16:21,760 [server.py:add_log_rollover_item()] - The following jobs were detected as interrupted: [2]
+2026-07-13 21:16:21,761 [server.py:_initialize_component()] - Performing Component Post Init: [announcements]
+2026-07-13 21:16:21,764 [server.py:_initialize_component()] - Performing Component Post Init: [webcam]
+2026-07-13 21:16:21,765 [webcam.py:_set_default_host_ip()] - Default public webcam address set: http://10.1.0.137
+2026-07-13 21:16:21,769 [server.py:_initialize_component()] - Performing Component Post Init: [klippy_connection]
+2026-07-13 21:16:21,769 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['sysinit.target', 'system.slice', '-.mount']
+**After=['systemd-journald.socket', 'basic.target', 'sysinit.target', '-.mount', 'system.slice', 'network-online.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 21:16:21,769 [server.py:_initialize_component()] - Performing Component Post Init: [update_manager]
+2026-07-13 21:16:22,444 [base_deploy.py:log_info()] - PackageDeploy: PackageKit Provider Configured
+2026-07-13 21:16:22,447 [git_deploy.py:log_repo_info()] - Git Repo moonraker Detected:
+Owner: Arksine
+Repository Name: moonraker
+Path: /home/voron/moonraker
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Arksine/moonraker.git
+Recovery URL: https://github.com/Arksine/moonraker.git
+Current Commit SHA: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Upstream Commit SHA: d5ee17128bb88434aacdab90c2e9e990e2b64e4a
+Current Version: v0.10.0-19-g1ed102ed
+Upstream Version: v0.10.0-31-gd5ee1712
+Rollback Commit: 1ed102edfb34906115bfeb02712d4c839b93a7a9
+Rollback Branch: master
+Rollback Version: v0.10.0-19-g1ed102ed
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 12
+Diverged: False
+Pinned Commit: None
+Repo Warnings:
+  Repo has untracked source files: ['moonraker/components/timelapse.py']
+2026-07-13 21:16:22,450 [git_deploy.py:log_repo_info()] - Git Repo klipper Detected:
+Owner: Klipper3d
+Repository Name: klipper
+Path: /home/voron/klipper
+Remote: origin
+Branch: master
+Remote URL: https://github.com/Klipper3d/klipper.git
+Recovery URL: https://github.com/Klipper3d/klipper.git
+Current Commit SHA: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Upstream Commit SHA: f604aeeea3398b70df0456851931f955d981cfc4
+Current Version: v0.13.0-642-g77d5d942
+Upstream Version: v0.13.0-707-gf604aeee
+Rollback Commit: 77d5d942ed2fb6d3f688114f68d236ccd391bda7
+Rollback Branch: master
+Rollback Version: v0.13.0-642-g77d5d942
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 65
+Diverged: False
+Pinned Commit: None
+2026-07-13 21:16:22,458 [base_deploy.py:log_info()] - Web Client mainsail: Detected
+Repo: mainsail-crew/mainsail
+Channel: stable
+Path: /home/voron/mainsail
+Local Version: v2.17.0
+Remote Version: v2.18.2
+Valid: True
+Fallback Detected: False
+Pre-release: False
+Download Url: https://github.com/mainsail-crew/mainsail/releases/download/v2.18.2/mainsail.zip
+Download Size: 3133520
+Content Type: application/zip
+Rollback Version: v2.17.0
+Rollback Repo: mainsail-crew/mainsail
+2026-07-13 21:16:22,463 [git_deploy.py:log_repo_info()] - Git Repo mainsail-config Detected:
+Owner: mainsail-crew
+Repository Name: mainsail-config
+Path: /home/voron/mainsail-config
+Remote: origin
+Branch: master
+Remote URL: https://github.com/mainsail-crew/mainsail-config.git
+Recovery URL: https://github.com/mainsail-crew/mainsail-config.git
+Current Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Upstream Commit SHA: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Current Version: v1.2.1-1-gff3869a6
+Upstream Version: v1.2.1-1-gff3869a6
+Rollback Commit: ff3869a621db17ce3ef660adbbd3fa321995ac42
+Rollback Branch: master
+Rollback Version: v1.2.1-1-gff3869a6
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 21:16:22,467 [git_deploy.py:log_repo_info()] - Git Repo crowsnest Detected:
+Owner: mainsail-crew
+Repository Name: crowsnest
+Path: /home/voron/crowsnest
+Remote: origin
+Branch: v5
+Remote URL: https://github.com/mainsail-crew/crowsnest.git
+Recovery URL: https://github.com/mainsail-crew/crowsnest.git
+Current Commit SHA: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Upstream Commit SHA: f92045ac36ab42c9d3770251dcffbaabc6e1fdf2
+Current Version: v5.0.5-1-g0d233f05
+Upstream Version: v5.0.9-1-gf92045ac
+Rollback Commit: 0d233f0580a7d2d088ce43f6185a28ca7d642de1
+Rollback Branch: v5
+Rollback Version: v5.0.5-1-g0d233f05
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 8
+Diverged: False
+Pinned Commit: None
+2026-07-13 21:16:22,470 [git_deploy.py:log_repo_info()] - Git Repo sonar Detected:
+Owner: mainsail-crew
+Repository Name: sonar
+Path: /home/voron/sonar
+Remote: origin
+Branch: main
+Remote URL: https://github.com/mainsail-crew/sonar.git
+Recovery URL: https://github.com/mainsail-crew/sonar.git
+Current Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Upstream Commit SHA: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Current Version: v0.2.0-1-g0d1d7c89
+Upstream Version: v0.2.0-1-g0d1d7c89
+Rollback Commit: 0d1d7c89bbb97fb5f54c80f7814ef322c24d6e45
+Rollback Branch: main
+Rollback Version: v0.2.0-1-g0d1d7c89
+Is Dirty: False
+Is Detached: False
+Is Shallow: False
+Commits Behind Count: 0
+Diverged: False
+Pinned Commit: None
+2026-07-13 21:16:22,471 [base_deploy.py:log_info()] - PackageKit: Next refresh in: 6 Days, 20 Hours, 33 Minutes, 56 Seconds
+2026-07-13 21:16:22,471 [base_deploy.py:log_info()] - Git Repo moonraker: Next refresh in: 6 Days, 20 Hours, 33 Minutes, 58 Seconds
+2026-07-13 21:16:22,472 [base_deploy.py:log_info()] - Git Repo klipper: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 14 Seconds
+2026-07-13 21:16:22,472 [base_deploy.py:log_info()] - Web Client mainsail: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 14 Seconds
+2026-07-13 21:16:22,472 [base_deploy.py:log_info()] - Git Repo mainsail-config: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 16 Seconds
+2026-07-13 21:16:22,472 [base_deploy.py:log_info()] - Git Repo crowsnest: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 17 Seconds
+2026-07-13 21:16:22,472 [base_deploy.py:log_info()] - Git Repo sonar: Next refresh in: 6 Days, 20 Hours, 34 Minutes, 19 Seconds
+2026-07-13 21:16:22,497 [extensions.py:start_unix_server()] - Creating Unix Domain Socket at '/home/voron/printer_data/comms/moonraker.sock'
+2026-07-13 21:16:22,498 [server.py:start_server()] - Starting Moonraker on (0.0.0.0, 7125), Hostname: VoronBlue
+2026-07-13 21:16:22,500 [application.py:listen()] - SSL Certificate/Key not configured, aborting HTTPS Server startup
+2026-07-13 21:16:22,752 [klippy_connection.py:_do_connect()] - Klippy Connection Established
+2026-07-13 21:16:22,847 [server.py:add_log_rollover_item()] - 
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['system.slice', '-.mount', 'sysinit.target']
+**After=['basic.target', 'sysinit.target', '-.mount', 'network-online.target', 'system.slice', 'systemd-journald.socket']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/voron/printer_data/systemd/klipper.env
+**ExecStart=/home/voron/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/voron/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=voron
+2026-07-13 21:16:23,100 [server.py:add_log_rollover_item()] - Klipper Version: v0.13.0-642-g77d5d942e
+2026-07-13 21:16:23,122 [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+2026-07-13 21:16:23,124 [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+2026-07-13 21:16:23,126 [klippy_connection.py:_check_ready()] - 
+Can not update MCU 'mcu' config as it is shutdown
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+2026-07-13 21:16:26,444 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 127.0.0.1
+2026-07-13 21:16:26,449 [application.py:log_request()] - 101 GET /websocket?token= (127.0.0.1) [_TRUSTED_USER_] 6.90ms
+2026-07-13 21:16:26,449 [websockets.py:open()] - Websocket Opened: ID: 547780328960, Proxied: False, User Agent: , Host Name: 127.0.0.1
+2026-07-13 21:16:26,532 [websockets.py:_handle_identify()] - Websocket 547780328960 Client Identified - Name: KlipperScreen, Version: v0.4.7-126-g625fe79, Type: display

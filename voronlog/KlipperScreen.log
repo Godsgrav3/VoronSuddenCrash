@@ -1,0 +1,405 @@
+2026-07-13 18:02:30,297 [functions.py:log_start()] - --------------------KlipperScreen Log Start--------------------
+2026-07-13 18:02:30,297 [functions.py:log_start()] - KlipperScreen Version: v0.4.7-126-g625fe79
+2026-07-13 18:02:30,297 [functions.py:log_start()] - Python version: 3.13
+2026-07-13 18:02:30,543 [config.py:get_config_file_location()] - Passed config (-c): .
+2026-07-13 18:02:30,544 [config.py:__init__()] - Config path location: /home/voron/KlipperScreen/config/defaults.conf
+2026-07-13 18:02:30,601 [config.py:__init__()] - Configured printers: [
+  {
+    "Printer": {
+      "moonraker_host": "127.0.0.1",
+      "moonraker_port": "7125",
+      "moonraker_path": "",
+      "moonraker_ssl": null,
+      "moonraker_api_key": ""
+    }
+  }
+]
+2026-07-13 18:02:30,754 [config.py:create_translations()] - Selected lang: system_lang OS lang: en_GB
+2026-07-13 18:02:30,755 [config.py:install_language()] - Using lang en
+2026-07-13 18:02:30,784 [screen.py:__init__()] - Display for xset: :0
+2026-07-13 18:02:30,786 [screen.py:__init__()] - Screen 0: 800x480
+2026-07-13 18:02:30,787 [screen.py:__init__()] - Monitors: 1 using number: 0
+2026-07-13 18:02:30,787 [screen.py:__init__()] - Wayland: False Display name: :0
+2026-07-13 18:02:30,790 [screen.py:__init__()] - Screen resolution: 800x480
+2026-07-13 18:02:31,075 [KlippyGtk.py:update_layout()] - Font size: 17.8 (medium)
+2026-07-13 18:02:31,626 [base_panel.py:battery_percentage()] - Battery information not available.
+2026-07-13 18:02:31,941 [config.py:save_user_config_options()] - Creating a new config file in /home/voron/printer_data/config/KlipperScreen.conf
+2026-07-13 18:02:31,963 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 18:02:31,963 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 18:02:31,964 [screen.py:initial_connection()] - Default printer: None
+2026-07-13 18:02:31,964 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 18:02:32,058 [screen.py:_load_panel()] - Loading panel: splash_screen
+2026-07-13 18:02:32,129 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen
+2026-07-13 18:02:32,140 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 18:02:32,146 [screen.py:printer_initializing()] - Initializing KlipperScreen
+2026-07-13 18:02:32,236 [screen.py:printer_initializing()] - Connecting to Printer
+2026-07-13 18:02:32,237 [KlippyWebsocket.py:initial_connect()] - Starting connection
+2026-07-13 18:02:32,237 [KlippyWebsocket.py:connect()] - Attempting to connect
+2026-07-13 18:02:32,237 [KlippyWebsocket.py:connect()] - Starting websocket thread
+2026-07-13 18:02:32,255 [_logging.py:info()] - Websocket connected
+2026-07-13 18:02:32,265 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 18:02:32,266 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 18:02:32,287 [screen.py:printer_initializing()] - Moonraker Connected
+2026-07-13 18:02:32,335 [MoonrakerApi.py:identify_client()] - Sending server.connection.identify
+2026-07-13 18:02:32,606 [screen.py:printer_initializing()] - Initializing Klipper Connection
+2026-07-13 18:02:32,607 [printer.py:configure_cameras()] - Cameras: []
+2026-07-13 18:02:32,843 [printer.py:log_counts()] - Klipper version: v0.13.0-642-g77d5d942e
+2026-07-13 18:02:32,843 [printer.py:log_counts()] - # Extruders: 0
+2026-07-13 18:02:32,844 [printer.py:log_counts()] - # Temperature devices: 0
+2026-07-13 18:02:32,844 [printer.py:log_counts()] - # Fans: 0
+2026-07-13 18:02:32,844 [printer.py:log_counts()] - # Output pins: 0
+2026-07-13 18:02:32,844 [printer.py:log_counts()] - # PWM tools: 0
+2026-07-13 18:02:32,844 [printer.py:log_counts()] - # Leds: 0
+2026-07-13 18:02:33,095 [printer.py:change_state()] - Changing state from 'disconnected' to 'error'
+2026-07-13 18:02:33,095 [printer.py:change_state()] - Adding callback for state: error
+2026-07-13 18:02:33,098 [MoonrakerApi.py:object_subscription()] - Sending printer.objects.subscribe
+2026-07-13 18:02:33,099 [files.py:set_gcodes_path()] - Gcodes path: None
+2026-07-13 18:02:33,099 [screen.py:_finish_init()] - Printer initialized
+2026-07-13 18:02:33,124 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 18:02:33,124 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 18:02:33,124 [screen.py:show_panel()] - Panel is already is in view
+2026-07-13 18:02:33,134 [screen.py:printer_initializing()] - Klipper has encountered an error.
+Unable to open config file /home/voron/printer_data/config/printer.cfg
+Once the underlying issue is corrected, use the "RESTART"
+command to reload the config and restart the host software.
+Printer is halted
+
+2026-07-13 18:02:33,135 [screen.py:set_server_config()] - Temperature store size: 1200
+2026-07-13 18:03:06,800 [screen.py:_go_to_submenu()] - #### Go to submenu 
+2026-07-13 18:03:06,801 [screen.py:_go_to_submenu()] - #### Menu __splashscreen
+2026-07-13 18:03:06,806 [screen.py:_load_panel()] - Loading panel: menu
+2026-07-13 18:03:06,855 [menu.py:evaluate_enable()] - moonraker connected True
+2026-07-13 18:03:06,859 [menu.py:evaluate_enable()] - moonraker connected True
+2026-07-13 18:03:06,931 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen > 
+2026-07-13 18:03:06,935 [menu.py:arrangeMenuItems()] - X > power
+2026-07-13 18:03:06,938 [menu.py:evaluate_enable()] - moonraker connected True
+2026-07-13 18:03:06,940 [menu.py:evaluate_enable()] - moonraker connected True
+2026-07-13 18:03:06,956 [screen.py:_go_to_submenu()] - menu, {{ gettext('Menu') }}, panel_name=, items=[{'power': {'name': "{{ gettext('Power') }}", 'icon': 'shutdown', 'panel': 'power', 'method': None, 'confirm': None, 'enable': '{{ moonraker.power_devices.count > 0 }}', 'params': '{}', 'style': None}}, {'network': {'name': "{{ gettext('Network') }}", 'icon': 'network', 'panel': 'network', 'method': None, 'confirm': None, 'enable': 'True', 'params': '{}', 'style': None}}, {'updater': {'name': "{{ gettext('Update') }}", 'icon': 'refresh', 'panel': 'updater', 'method': None, 'confirm': None, 'enable': '{{ moonraker_connected }}', 'params': '{}', 'style': None}}, {'settings': {'name': 'KlipperScreen', 'icon': 'settings', 'panel': 'settings', 'method': None, 'confirm': None, 'enable': 'True', 'params': '{}', 'style': None}}, {'system': {'name': "{{ gettext('System') }}", 'icon': 'info', 'panel': 'system', 'method': None, 'confirm': None, 'enable': '{{ moonraker_connected }}', 'params': '{}', 'style': None}}]
+2026-07-13 18:03:08,155 [screen.py:_load_panel()] - Loading panel: network
+2026-07-13 18:03:08,938 [network.py:__init__()] - Network interfaces: ['lo', 'eth0', 'wlan0', 'p2p-dev-wlan0']
+2026-07-13 18:03:08,951 [network.py:__init__()] - Network devices: [{'path': '/org/freedesktop/NetworkManager/Devices/2', 'interface': 'eth0', 'type': 1}, {'path': '/org/freedesktop/NetworkManager/Devices/3', 'interface': 'wlan0', 'type': 2}]
+2026-07-13 18:03:08,957 [network.py:__init__()] - Primary interface: wlan0
+2026-07-13 18:03:09,020 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen >  > network
+2026-07-13 18:03:11,193 [sdbus_nm.py:monitor_connection_status()] - State changed: 100 (100, 0)
+2026-07-13 18:03:11,193 [sdbus_nm.py:monitor_connection_status()] - Starting to monitor state
+2026-07-13 18:03:45,530 [base_panel.py:battery_percentage()] - Battery information not available.
+2026-07-13 18:09:13,319 [printer.py:change_state()] - Changing state from 'error' to 'disconnected'
+2026-07-13 18:09:13,320 [printer.py:change_state()] - Adding callback for state: disconnected
+2026-07-13 18:09:13,347 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 18:09:13,347 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 18:09:13,348 [screen.py:state_disconnected()] - ### Going to disconnected
+2026-07-13 18:09:13,348 [screen.py:_menu_go_back()] - #### Menu go home
+2026-07-13 18:09:13,354 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 18:09:13,483 [screen.py:show_panel()] - Reinitializing panel splash_screen
+2026-07-13 18:09:13,515 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen
+2026-07-13 18:09:13,525 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen > splash_screen
+2026-07-13 18:09:13,526 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 18:09:13,532 [screen.py:printer_initializing()] - Klipper has disconnected
+2026-07-13 18:09:13,533 [KlippyWebsocket.py:initial_connect()] - Starting connection
+2026-07-13 18:09:13,533 [KlippyWebsocket.py:connect()] - Already connected
+2026-07-13 18:10:29,269 [screen.py:printer_initializing()] - Initializing Klipper Connection
+2026-07-13 18:10:29,604 [printer.py:log_counts()] - Klipper version: v0.13.0-642-g77d5d942e
+2026-07-13 18:10:29,604 [printer.py:log_counts()] - # Extruders: 1
+2026-07-13 18:10:29,605 [printer.py:log_counts()] - # Temperature devices: 1
+2026-07-13 18:10:29,605 [printer.py:log_counts()] - # Fans: 4
+2026-07-13 18:10:29,605 [printer.py:log_counts()] - # Output pins: 0
+2026-07-13 18:10:29,605 [printer.py:log_counts()] - # PWM tools: 0
+2026-07-13 18:10:29,605 [printer.py:log_counts()] - # Leds: 0
+2026-07-13 18:10:29,931 [printer.py:change_state()] - Changing state from 'disconnected' to 'ready'
+2026-07-13 18:10:29,931 [printer.py:change_state()] - Adding callback for state: ready
+2026-07-13 18:10:29,934 [MoonrakerApi.py:object_subscription()] - Sending printer.objects.subscribe
+2026-07-13 18:10:29,936 [files.py:set_gcodes_path()] - Gcodes path: /home/voron/printer_data/gcodes
+2026-07-13 18:10:29,936 [screen.py:_finish_init()] - Printer initialized
+2026-07-13 18:10:29,967 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 18:10:29,967 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 18:10:29,969 [screen.py:show_popup_message()] - warning: Klipper:
+MCU 'mcu' has deprecated code (it is missing feature 'STEPPER_STEP_BOTH_EDGE'). Recompiling and flashing is recommended (MCU version 'v0.10.0-623-g5b1a6676', host version 'v0.13.0-642-g77d5d942e').
+2026-07-13 18:10:30,015 [MoonrakerApi.py:get_file_list()] - Sending server.files.list
+2026-07-13 18:10:30,017 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 18:10:30,114 [screen.py:_load_panel()] - Loading panel: main_menu
+2026-07-13 18:10:30,269 [main_menu.py:__init__()] - ### Making MainMenu
+2026-07-13 18:10:30,306 [main_menu.py:add_device()] - Adding device: extruder
+2026-07-13 18:10:30,325 [main_menu.py:add_device()] - Adding device: heater_bed
+2026-07-13 18:10:30,357 [menu.py:arrangeMenuItems()] - X > gcodes
+2026-07-13 18:10:30,363 [screen.py:attach_panel()] - Current panel hierarchy: main_menu
+2026-07-13 18:10:30,386 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 18:10:30,390 [screen.py:set_server_config()] - Temperature store size: 1200
+2026-07-13 18:10:30,391 [printer.py:init_temp_store()] - Temp store: ['heater_bed', 'extruder']
+2026-07-13 18:13:16,684 [screen.py:show_popup_message()] - error: // Unknown command:"RUN_SHELL_COMMAND"
+2026-07-13 18:13:16,762 [printer.py:change_state()] - Changing state from 'ready' to 'printing'
+2026-07-13 18:13:16,763 [printer.py:change_state()] - Adding callback for state: printing
+2026-07-13 18:13:16,838 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 18:13:16,838 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 18:13:16,839 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 18:13:16,944 [screen.py:_load_panel()] - Loading panel: job_status
+2026-07-13 18:13:17,176 [screen.py:attach_panel()] - Current panel hierarchy: job_status
+2026-07-13 18:13:17,191 [job_status.py:set_state()] - Changing job_status state from 'standby' to 'printing'
+2026-07-13 18:13:17,215 [job_status.py:update_filename()] - Updating filename to Voron-Dual.gcode
+2026-07-13 18:13:17,216 [job_status.py:_update_file_metadata()] - Update Metadata. File: Voron-Dual.gcode Size: 3685588
+2026-07-13 18:13:17,225 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 19:03:08,538 [screensaver.py:show()] - Showing Screensaver
+2026-07-13 19:03:08,559 [MoonrakerApi.py:power_device_off()] - Sending machine.device_power.off: {}
+2026-07-13 19:22:56,829 [functions.py:log_start()] - --------------------KlipperScreen Log Start--------------------
+2026-07-13 19:22:56,829 [functions.py:log_start()] - KlipperScreen Version: v0.4.7-126-g625fe79
+2026-07-13 19:22:56,830 [functions.py:log_start()] - Python version: 3.13
+2026-07-13 19:22:57,085 [config.py:get_config_file_location()] - Passed config (-c): .
+2026-07-13 19:22:57,086 [config.py:__init__()] - Config path location: /home/voron/printer_data/config/KlipperScreen.conf
+2026-07-13 19:22:57,149 [config.py:log_config()] - ===== Config File =====
+
+=======================
+2026-07-13 19:22:57,151 [config.py:__init__()] - 
+====== Saved ======
+
+
+
+
+2026-07-13 19:22:57,152 [config.py:__init__()] - Configured printers: [
+  {
+    "Printer": {
+      "moonraker_host": "127.0.0.1",
+      "moonraker_port": "7125",
+      "moonraker_path": "",
+      "moonraker_ssl": null,
+      "moonraker_api_key": ""
+    }
+  }
+]
+2026-07-13 19:22:57,354 [config.py:create_translations()] - Selected lang: system_lang OS lang: en_GB
+2026-07-13 19:22:57,354 [config.py:install_language()] - Using lang en
+2026-07-13 19:22:57,376 [screen.py:__init__()] - Display for xset: :0
+2026-07-13 19:22:57,378 [screen.py:__init__()] - Screen 0: 800x480
+2026-07-13 19:22:57,379 [screen.py:__init__()] - Monitors: 1 using number: 0
+2026-07-13 19:22:57,379 [screen.py:__init__()] - Wayland: False Display name: :0
+2026-07-13 19:22:57,382 [screen.py:__init__()] - Screen resolution: 800x480
+2026-07-13 19:22:57,649 [KlippyGtk.py:update_layout()] - Font size: 17.8 (medium)
+2026-07-13 19:22:58,156 [base_panel.py:battery_percentage()] - Battery information not available.
+2026-07-13 19:22:58,496 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 19:22:58,496 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 19:22:58,497 [screen.py:initial_connection()] - Default printer: None
+2026-07-13 19:22:58,497 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 19:22:58,588 [screen.py:_load_panel()] - Loading panel: splash_screen
+2026-07-13 19:22:58,657 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen
+2026-07-13 19:22:58,668 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 19:22:58,674 [screen.py:printer_initializing()] - Initializing KlipperScreen
+2026-07-13 19:22:58,763 [screen.py:printer_initializing()] - Connecting to Printer
+2026-07-13 19:22:58,763 [KlippyWebsocket.py:initial_connect()] - Starting connection
+2026-07-13 19:22:58,763 [KlippyWebsocket.py:connect()] - Attempting to connect
+2026-07-13 19:22:58,764 [KlippyWebsocket.py:connect()] - Starting websocket thread
+2026-07-13 19:22:58,779 [_logging.py:info()] - Websocket connected
+2026-07-13 19:22:58,791 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 19:22:58,792 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 19:22:58,813 [screen.py:printer_initializing()] - Moonraker Connected
+2026-07-13 19:22:58,862 [MoonrakerApi.py:identify_client()] - Sending server.connection.identify
+2026-07-13 19:22:59,037 [screen.py:printer_initializing()] - Initializing Klipper Connection
+2026-07-13 19:22:59,040 [printer.py:configure_cameras()] - Cameras: []
+2026-07-13 19:22:59,272 [printer.py:log_counts()] - Klipper version: v0.13.0-642-g77d5d942e
+2026-07-13 19:22:59,273 [printer.py:log_counts()] - # Extruders: 1
+2026-07-13 19:22:59,273 [printer.py:log_counts()] - # Temperature devices: 1
+2026-07-13 19:22:59,273 [printer.py:log_counts()] - # Fans: 4
+2026-07-13 19:22:59,273 [printer.py:log_counts()] - # Output pins: 0
+2026-07-13 19:22:59,273 [printer.py:log_counts()] - # PWM tools: 0
+2026-07-13 19:22:59,273 [printer.py:log_counts()] - # Leds: 0
+2026-07-13 19:22:59,544 [printer.py:change_state()] - Changing state from 'disconnected' to 'ready'
+2026-07-13 19:22:59,544 [printer.py:change_state()] - Adding callback for state: ready
+2026-07-13 19:22:59,548 [MoonrakerApi.py:object_subscription()] - Sending printer.objects.subscribe
+2026-07-13 19:22:59,550 [files.py:set_gcodes_path()] - Gcodes path: /home/voron/printer_data/gcodes
+2026-07-13 19:22:59,550 [screen.py:_finish_init()] - Printer initialized
+2026-07-13 19:22:59,579 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 19:22:59,579 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 19:22:59,581 [screen.py:show_popup_message()] - warning: Klipper:
+MCU 'mcu' has deprecated code (it is missing feature 'STEPPER_STEP_BOTH_EDGE'). Recompiling and flashing is recommended (MCU version 'v0.10.0-623-g5b1a6676', host version 'v0.13.0-642-g77d5d942e').
+2026-07-13 19:22:59,612 [MoonrakerApi.py:get_file_list()] - Sending server.files.list
+2026-07-13 19:22:59,615 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 19:22:59,700 [screen.py:_load_panel()] - Loading panel: main_menu
+2026-07-13 19:22:59,873 [main_menu.py:__init__()] - ### Making MainMenu
+2026-07-13 19:22:59,884 [main_menu.py:add_device()] - Adding device: extruder
+2026-07-13 19:22:59,894 [main_menu.py:add_device()] - Adding device: heater_bed
+2026-07-13 19:22:59,927 [menu.py:arrangeMenuItems()] - X > gcodes
+2026-07-13 19:22:59,934 [screen.py:attach_panel()] - Current panel hierarchy: main_menu
+2026-07-13 19:22:59,957 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 19:22:59,962 [screen.py:set_server_config()] - Temperature store size: 1200
+2026-07-13 19:22:59,963 [printer.py:init_temp_store()] - Temp store: ['heater_bed', 'extruder']
+2026-07-13 19:27:03,827 [base_panel.py:battery_percentage()] - Battery information not available.
+2026-07-13 19:27:32,140 [functions.py:log_start()] - --------------------KlipperScreen Log Start--------------------
+2026-07-13 19:27:32,140 [functions.py:log_start()] - KlipperScreen Version: v0.4.7-126-g625fe79
+2026-07-13 19:27:32,141 [functions.py:log_start()] - Python version: 3.13
+2026-07-13 19:27:32,392 [config.py:get_config_file_location()] - Passed config (-c): .
+2026-07-13 19:27:32,393 [config.py:__init__()] - Config path location: /home/voron/printer_data/config/KlipperScreen.conf
+2026-07-13 19:27:32,457 [config.py:log_config()] - ===== Config File =====
+
+=======================
+2026-07-13 19:27:32,459 [config.py:__init__()] - 
+====== Saved ======
+
+
+
+
+2026-07-13 19:27:32,460 [config.py:__init__()] - Configured printers: [
+  {
+    "Printer": {
+      "moonraker_host": "127.0.0.1",
+      "moonraker_port": "7125",
+      "moonraker_path": "",
+      "moonraker_ssl": null,
+      "moonraker_api_key": ""
+    }
+  }
+]
+2026-07-13 19:27:32,661 [config.py:create_translations()] - Selected lang: system_lang OS lang: en_GB
+2026-07-13 19:27:32,662 [config.py:install_language()] - Using lang en
+2026-07-13 19:27:32,684 [screen.py:__init__()] - Display for xset: :0
+2026-07-13 19:27:32,686 [screen.py:__init__()] - Screen 0: 800x480
+2026-07-13 19:27:32,686 [screen.py:__init__()] - Monitors: 1 using number: 0
+2026-07-13 19:27:32,687 [screen.py:__init__()] - Wayland: False Display name: :0
+2026-07-13 19:27:32,689 [screen.py:__init__()] - Screen resolution: 800x480
+2026-07-13 19:27:32,960 [KlippyGtk.py:update_layout()] - Font size: 17.8 (medium)
+2026-07-13 19:27:33,458 [base_panel.py:battery_percentage()] - Battery information not available.
+2026-07-13 19:27:33,803 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 19:27:33,803 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 19:27:33,804 [screen.py:initial_connection()] - Default printer: None
+2026-07-13 19:27:33,804 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 19:27:33,895 [screen.py:_load_panel()] - Loading panel: splash_screen
+2026-07-13 19:27:33,966 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen
+2026-07-13 19:27:33,977 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 19:27:33,983 [screen.py:printer_initializing()] - Initializing KlipperScreen
+2026-07-13 19:27:34,071 [screen.py:printer_initializing()] - Connecting to Printer
+2026-07-13 19:27:34,071 [KlippyWebsocket.py:initial_connect()] - Starting connection
+2026-07-13 19:27:34,071 [KlippyWebsocket.py:connect()] - Attempting to connect
+2026-07-13 19:27:34,072 [KlippyWebsocket.py:connect()] - Starting websocket thread
+2026-07-13 19:27:34,090 [_logging.py:info()] - Websocket connected
+2026-07-13 19:27:34,098 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 19:27:34,098 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 19:27:34,113 [screen.py:printer_initializing()] - Moonraker Connected
+2026-07-13 19:27:34,161 [MoonrakerApi.py:identify_client()] - Sending server.connection.identify
+2026-07-13 19:27:34,347 [screen.py:printer_initializing()] - Initializing Klipper Connection
+2026-07-13 19:27:34,349 [printer.py:configure_cameras()] - Cameras: []
+2026-07-13 19:27:34,517 [printer.py:log_counts()] - Klipper version: v0.13.0-642-g77d5d942e
+2026-07-13 19:27:34,517 [printer.py:log_counts()] - # Extruders: 1
+2026-07-13 19:27:34,518 [printer.py:log_counts()] - # Temperature devices: 1
+2026-07-13 19:27:34,518 [printer.py:log_counts()] - # Fans: 4
+2026-07-13 19:27:34,518 [printer.py:log_counts()] - # Output pins: 0
+2026-07-13 19:27:34,518 [printer.py:log_counts()] - # PWM tools: 0
+2026-07-13 19:27:34,518 [printer.py:log_counts()] - # Leds: 0
+2026-07-13 19:27:34,788 [printer.py:change_state()] - Changing state from 'disconnected' to 'ready'
+2026-07-13 19:27:34,789 [printer.py:change_state()] - Adding callback for state: ready
+2026-07-13 19:27:34,791 [MoonrakerApi.py:object_subscription()] - Sending printer.objects.subscribe
+2026-07-13 19:27:34,793 [files.py:set_gcodes_path()] - Gcodes path: /home/voron/printer_data/gcodes
+2026-07-13 19:27:34,793 [screen.py:_finish_init()] - Printer initialized
+2026-07-13 19:27:34,823 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 19:27:34,824 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 19:27:34,825 [screen.py:show_popup_message()] - warning: Klipper:
+MCU 'mcu' has deprecated code (it is missing feature 'STEPPER_STEP_BOTH_EDGE'). Recompiling and flashing is recommended (MCU version 'v0.10.0-623-g5b1a6676', host version 'v0.13.0-642-g77d5d942e').
+2026-07-13 19:27:34,857 [MoonrakerApi.py:get_file_list()] - Sending server.files.list
+2026-07-13 19:27:34,860 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 19:27:34,946 [screen.py:_load_panel()] - Loading panel: main_menu
+2026-07-13 19:27:35,120 [main_menu.py:__init__()] - ### Making MainMenu
+2026-07-13 19:27:35,131 [main_menu.py:add_device()] - Adding device: extruder
+2026-07-13 19:27:35,142 [main_menu.py:add_device()] - Adding device: heater_bed
+2026-07-13 19:27:35,177 [menu.py:arrangeMenuItems()] - X > gcodes
+2026-07-13 19:27:35,184 [screen.py:attach_panel()] - Current panel hierarchy: main_menu
+2026-07-13 19:27:35,206 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 19:27:35,211 [screen.py:set_server_config()] - Temperature store size: 1200
+2026-07-13 19:27:35,212 [printer.py:init_temp_store()] - Temp store: ['heater_bed', 'extruder']
+2026-07-13 19:37:46,195 [base_panel.py:battery_percentage()] - Battery information not available.
+2026-07-13 20:36:47,358 [screensaver.py:show()] - Showing Screensaver
+2026-07-13 20:36:47,486 [MoonrakerApi.py:power_device_off()] - Sending machine.device_power.off: {}
+2026-07-13 20:38:52,424 [screensaver.py:close()] - Closing Screensaver
+2026-07-13 20:38:52,425 [screen.py:wake_screen()] - Screen wake up
+2026-07-13 20:38:52,450 [MoonrakerApi.py:power_device_on()] - Sending machine.device_power.on: {}
+2026-07-13 20:38:52,987 [screensaver.py:close()] - Closing Screensaver
+2026-07-13 20:38:52,988 [screen.py:wake_screen()] - Screen wake up
+2026-07-13 20:38:53,006 [MoonrakerApi.py:power_device_on()] - Sending machine.device_power.on: {}
+2026-07-13 20:38:53,198 [screen.py:inhibit_idle()] - Idle inhibit acquired: 0
+2026-07-13 20:38:53,200 [screensaver.py:delayed_wake()] - Closed Screensaver
+2026-07-13 20:46:56,742 [screen.py:show_popup_message()] - error: // Unknown command:"RUN_SHELL_COMMAND"
+2026-07-13 20:46:56,839 [printer.py:change_state()] - Changing state from 'ready' to 'printing'
+2026-07-13 20:46:56,840 [printer.py:change_state()] - Adding callback for state: printing
+2026-07-13 20:46:56,923 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 20:46:56,923 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 20:46:56,923 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 20:46:57,030 [screen.py:_load_panel()] - Loading panel: job_status
+2026-07-13 20:46:57,448 [screen.py:attach_panel()] - Current panel hierarchy: job_status
+2026-07-13 20:46:57,459 [job_status.py:set_state()] - Changing job_status state from 'standby' to 'printing'
+2026-07-13 20:46:57,499 [job_status.py:update_filename()] - Updating filename to Voron-Dual.gcode
+2026-07-13 20:46:57,500 [job_status.py:_update_file_metadata()] - Update Metadata. File: Voron-Dual.gcode Size: 3685588
+2026-07-13 20:46:57,512 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 21:16:24,503 [functions.py:log_start()] - --------------------KlipperScreen Log Start--------------------
+2026-07-13 21:16:24,504 [functions.py:log_start()] - KlipperScreen Version: v0.4.7-126-g625fe79
+2026-07-13 21:16:24,504 [functions.py:log_start()] - Python version: 3.13
+2026-07-13 21:16:24,756 [config.py:get_config_file_location()] - Passed config (-c): .
+2026-07-13 21:16:24,757 [config.py:__init__()] - Config path location: /home/voron/printer_data/config/KlipperScreen.conf
+2026-07-13 21:16:24,821 [config.py:log_config()] - ===== Config File =====
+
+=======================
+2026-07-13 21:16:24,823 [config.py:__init__()] - 
+====== Saved ======
+
+
+
+
+2026-07-13 21:16:24,824 [config.py:__init__()] - Configured printers: [
+  {
+    "Printer": {
+      "moonraker_host": "127.0.0.1",
+      "moonraker_port": "7125",
+      "moonraker_path": "",
+      "moonraker_ssl": null,
+      "moonraker_api_key": ""
+    }
+  }
+]
+2026-07-13 21:16:25,028 [config.py:create_translations()] - Selected lang: system_lang OS lang: en_GB
+2026-07-13 21:16:25,028 [config.py:install_language()] - Using lang en
+2026-07-13 21:16:25,051 [screen.py:__init__()] - Display for xset: :0
+2026-07-13 21:16:25,053 [screen.py:__init__()] - Screen 0: 800x480
+2026-07-13 21:16:25,053 [screen.py:__init__()] - Monitors: 1 using number: 0
+2026-07-13 21:16:25,054 [screen.py:__init__()] - Wayland: False Display name: :0
+2026-07-13 21:16:25,057 [screen.py:__init__()] - Screen resolution: 800x480
+2026-07-13 21:16:25,324 [KlippyGtk.py:update_layout()] - Font size: 17.8 (medium)
+2026-07-13 21:16:25,831 [base_panel.py:battery_percentage()] - Battery information not available.
+2026-07-13 21:16:26,164 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 21:16:26,165 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 21:16:26,166 [screen.py:initial_connection()] - Default printer: None
+2026-07-13 21:16:26,166 [screen.py:_remove_all_panels()] - Removing all panels
+2026-07-13 21:16:26,257 [screen.py:_load_panel()] - Loading panel: splash_screen
+2026-07-13 21:16:26,327 [screen.py:attach_panel()] - Current panel hierarchy: splash_screen
+2026-07-13 21:16:26,337 [screen.py:set_titlebar_items()] - set_titlebar_items
+2026-07-13 21:16:26,344 [screen.py:printer_initializing()] - Initializing KlipperScreen
+2026-07-13 21:16:26,433 [screen.py:printer_initializing()] - Connecting to Printer
+2026-07-13 21:16:26,434 [KlippyWebsocket.py:initial_connect()] - Starting connection
+2026-07-13 21:16:26,434 [KlippyWebsocket.py:connect()] - Attempting to connect
+2026-07-13 21:16:26,434 [KlippyWebsocket.py:connect()] - Starting websocket thread
+2026-07-13 21:16:26,450 [_logging.py:info()] - Websocket connected
+2026-07-13 21:16:26,460 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 21:16:26,461 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 21:16:26,482 [screen.py:printer_initializing()] - Moonraker Connected
+2026-07-13 21:16:26,529 [MoonrakerApi.py:identify_client()] - Sending server.connection.identify
+2026-07-13 21:16:26,730 [screen.py:printer_initializing()] - Initializing Klipper Connection
+2026-07-13 21:16:26,731 [printer.py:configure_cameras()] - Cameras: []
+2026-07-13 21:16:26,973 [printer.py:log_counts()] - Klipper version: v0.13.0-642-g77d5d942e
+2026-07-13 21:16:26,973 [printer.py:log_counts()] - # Extruders: 1
+2026-07-13 21:16:26,973 [printer.py:log_counts()] - # Temperature devices: 1
+2026-07-13 21:16:26,973 [printer.py:log_counts()] - # Fans: 4
+2026-07-13 21:16:26,973 [printer.py:log_counts()] - # Output pins: 0
+2026-07-13 21:16:26,973 [printer.py:log_counts()] - # PWM tools: 0
+2026-07-13 21:16:26,973 [printer.py:log_counts()] - # Leds: 0
+2026-07-13 21:16:27,235 [printer.py:change_state()] - Changing state from 'disconnected' to 'error'
+2026-07-13 21:16:27,236 [printer.py:change_state()] - Adding callback for state: error
+2026-07-13 21:16:27,240 [MoonrakerApi.py:object_subscription()] - Sending printer.objects.subscribe
+2026-07-13 21:16:27,242 [files.py:set_gcodes_path()] - Gcodes path: /home/voron/printer_data/gcodes
+2026-07-13 21:16:27,243 [screen.py:_finish_init()] - Printer initialized
+2026-07-13 21:16:27,273 [screen.py:set_dpms_timeout()] - DPMS on :0 set to: 3600
+2026-07-13 21:16:27,273 [screen.py:set_screenblanking_timeout()] - Blanking timeout: 3600
+2026-07-13 21:16:27,273 [screen.py:show_panel()] - Panel is already is in view
+2026-07-13 21:16:27,280 [screen.py:printer_initializing()] - Klipper has encountered an error.
+A FIRMWARE_RESTART may fix the issue.
+Can not update MCU 'mcu' config as it is shutdown
+Once the underlying issue is corrected, use the
+"FIRMWARE_RESTART" command to reset the firmware, reload the
+config, and restart the host software.
+Error configuring printer
+
+2026-07-13 21:16:27,282 [screen.py:set_server_config()] - Temperature store size: 1200
+2026-07-13 21:16:27,282 [screen.py:set_tempstore()] - Moonraker tempstore not yet available
+2026-07-13 21:16:27,283 [printer.py:init_temp_store()] - Temp store: ['extruder', 'heater_bed']
+2026-07-13 21:18:05,376 [base_panel.py:battery_percentage()] - Battery information not available.
